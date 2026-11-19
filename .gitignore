@@ -1,0 +1,5 @@
+venv
+Resource
+memory.db
+memory.db-shm
+memory.db-war
