@@ -7,18 +7,25 @@ from langchain_core.runnables import RunnableLambda, RunnablePassthrough
 from langchain_core.output_parsers import StrOutputParser
 from langchain_core.prompts import ChatPromptTemplate, MessagesPlaceholder
 from langchain_chroma import Chroma
+from tqdm import tqdm
 from pathlib import Path
-
-SOURCE = Path("Resource/Source.pdf")
+import glob
+#TODO Deprications, Describe Sources Well, Pillow, Treaty or Conviction or What?
+#TODO Priotize Easeier Answer
+SOURCE = "Resource/Source/*.pdf"
 V_DB = Path("Resource/VDB")
 
 llm = ChatOllama(model = "llama3.2:3b",
-                 #temperature = 0
+                 temperature = 0.3
 )
 
-loader = PyMuPDFLoader(SOURCE)
+pdf_files = glob.glob(SOURCE)
 
-documents = loader.load()
+documents = []
+
+for pdf in pdf_files:
+    loader = PyMuPDFLoader(pdf)
+    documents.extend(loader.load())
 
 splitter = RecursiveCharacterTextSplitter(
     chunk_size=1000,
@@ -31,16 +38,21 @@ embeddings = OllamaEmbeddings(
     model="qllama/bge-small-en-v1.5"
 )
 
-#vectorstore = Chroma.from_documents(
-    #documents=chunks,
-    #embedding=embeddings,
-    #persist_directory=V_DB
-#)
-
 vectorstore = Chroma(
-    persist_directory=V_DB,
-    embedding_function=embeddings
+    embedding_function=embeddings,
+    persist_directory=V_DB
 )
+
+if False: #input("Confirm new embedding request: (Type ok): ") == 'ok':
+
+    # Embed in batches
+    #batch_size = 32
+
+    #for i in tqdm(range(0, len(chunks), batch_size), desc="Embedding"):
+        #batch = chunks[i:i + batch_size]
+        #vectorstore.add_documents(batch)
+        
+    vectorstore.add_documents(chunks)
 
 # 1. Retriever
 retriever = vectorstore.as_retriever(
@@ -194,3 +206,34 @@ while True:
 
     print("Pages:", pages)
 
+"""
+from PIL import Image, ImageDraw, ImageFont
+
+# Create a blank image
+img = Image.new("RGB", (800, 400), color="white")
+
+# Create drawing object
+draw = ImageDraw.Draw(img)
+
+# Load a font
+font = ImageFont.truetype(
+    "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf",
+    35
+)
+
+# Write text
+text = "I have the right to my own beliefs"
+
+draw.text(
+    (50, 150),
+    text,
+    fill="black",
+    font=font
+)
+
+# Save image
+img.save("my_image.png")
+
+# Display image
+img.show()
+"""
