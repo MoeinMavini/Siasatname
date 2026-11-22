@@ -7,19 +7,18 @@ from langchain_core.runnables import RunnableLambda, RunnablePassthrough
 from langchain_core.output_parsers import StrOutputParser
 from langchain_core.prompts import ChatPromptTemplate, MessagesPlaceholder
 from langchain_chroma import Chroma
+from PIL import Image, ImageDraw, ImageFont
 from tqdm import tqdm
-from pathlib import Path
 import glob
-#TODO Deprications, Describe Sources Well, Pillow, Treaty or Conviction or What?
-#TODO Priotize Easeier Answer
-SOURCE = "Resource/Source/*.pdf"
-V_DB = Path("Resource/VDB")
+#TODO Deprications, Describe Sources Well
+V_DB = "Resource/VDB"
 
-llm = ChatOllama(model = "llama3.2:3b",
-                 temperature = 0.3
+llm = ChatOllama(
+    model = "llama3.2:3b",
+    temperature = 0.3
 )
 
-pdf_files = glob.glob(SOURCE)
+pdf_files = glob.glob("Resource/Source/*.pdf")
 
 documents = []
 
@@ -43,24 +42,25 @@ vectorstore = Chroma(
     persist_directory=V_DB
 )
 
-if False: #input("Confirm new embedding request: (Type ok): ") == 'ok':
+def create_embedding():
+    if input("Confirm new embedding request: (Type ok): ") == 'ok':
+        print("Creating Vector Database")
 
-    # Embed in batches
-    #batch_size = 32
+        # Embed in batches
+        #batch_size = 32
 
-    #for i in tqdm(range(0, len(chunks), batch_size), desc="Embedding"):
-        #batch = chunks[i:i + batch_size]
-        #vectorstore.add_documents(batch)
-        
-    vectorstore.add_documents(chunks)
+        #for i in tqdm(range(0, len(chunks), batch_size), desc="Embedding"):
+            #batch = chunks[i:i + batch_size]
+            #vectorstore.add_documents(batch)
+            
+        vectorstore.add_documents(chunks)
 
-# 1. Retriever
+#create_embedding()
+
 retriever = vectorstore.as_retriever(
     search_kwargs={"k": 3}
 )
 
-
-# 2. Conversation history storage
 store = {}
 
 def get_session_history(session_id):
@@ -69,8 +69,6 @@ def get_session_history(session_id):
 
     return store[session_id]
 
-
-# 3. Question contextualization prompt
 contextualize_prompt = ChatPromptTemplate.from_messages([
     ("system", """
     Rewrite the latest question into a standalone question
@@ -83,16 +81,12 @@ contextualize_prompt = ChatPromptTemplate.from_messages([
     ("human", "{question}")
 ])
 
-
-# 4. Contextualization chain
 contextualize_chain = (
     contextualize_prompt
     | llm
     | StrOutputParser()
 )
 
-
-# 5. Answer generation prompt
 answer_prompt = ChatPromptTemplate.from_messages([
     ("system", """
     Answer the question using only the provided context.
@@ -107,8 +101,6 @@ answer_prompt = ChatPromptTemplate.from_messages([
     ("human", "{question}")
 ])
 
-
-# 6. Format retrieved documents
 def format_docs(docs):
     return "\n\n".join(
         f"""
@@ -121,18 +113,16 @@ def format_docs(docs):
         for doc in docs
     )
 
-
-# 7. RAG chain
 rag_chain = (
     RunnablePassthrough.assign(
-        source_documents=RunnableLambda(
+        source_documents = RunnableLambda(
             lambda x: retriever.invoke(
                 x["standalone_question"]
             )
         )
     )
     | RunnablePassthrough.assign(
-        context=RunnableLambda(
+        context = RunnableLambda(
             lambda x: format_docs(x["source_documents"])
         )
     )
@@ -144,16 +134,12 @@ rag_chain = (
     }
 )
 
-
-# 8. Add question contextualization
 preprocessing = RunnablePassthrough.assign(
     standalone_question=contextualize_chain
 )
 
 contextual_rag_chain = preprocessing | rag_chain
 
-
-# 9. Add conversation history
 conversational_chain = RunnableWithMessageHistory(
     contextual_rag_chain,
     get_session_history,
@@ -162,8 +148,6 @@ conversational_chain = RunnableWithMessageHistory(
     output_messages_key="answer"
 )
 
-
-# 10. Start chatting
 config = {
     "configurable": {
         "session_id": "my_book"
@@ -176,7 +160,7 @@ while True:
     if question.lower() in ["exit", "quit"]:
         break
 
-    print("\nAssistant: ", end="", flush=True)
+    print("\nAssistant -> ", end="", flush=True)
 
     result = {
         "answer": "",
@@ -187,12 +171,10 @@ while True:
         {"question": question},
         config=config
     ):
-        # Stream answer
         if "answer" in chunk:
             print(chunk["answer"], end="", flush=True)
             result["answer"] += chunk["answer"]
 
-        # Collect source documents
         if "source_documents" in chunk:
             result["source_documents"] = chunk["source_documents"]
 
@@ -206,34 +188,25 @@ while True:
 
     print("Pages:", pages)
 
-"""
-from PIL import Image, ImageDraw, ImageFont
+    if input("\nSave as image? (y/?) > ") == 'y':
+        img = Image.new("RGB", (800, 400), color="white")
 
-# Create a blank image
-img = Image.new("RGB", (800, 400), color="white")
+        draw = ImageDraw.Draw(img)
 
-# Create drawing object
-draw = ImageDraw.Draw(img)
+        font = ImageFont.truetype(
+            "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf",
+            35
+        )
 
-# Load a font
-font = ImageFont.truetype(
-    "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf",
-    35
-)
+        text = "I have the right to my own beliefs"
 
-# Write text
-text = "I have the right to my own beliefs"
+        draw.text(
+            (50, 150),
+            text,
+            fill="black",
+            font=font
+        )
 
-draw.text(
-    (50, 150),
-    text,
-    fill="black",
-    font=font
-)
+        img.save("Junk/image.png")
 
-# Save image
-img.save("my_image.png")
-
-# Display image
-img.show()
-"""
+        img.show()
