@@ -1,30 +1,45 @@
 from langchain_ollama import ChatOllama, OllamaEmbeddings
-from langchain_community.document_loaders import PyMuPDFLoader
+from langchain_core.documents import Document
 from langchain_text_splitters import RecursiveCharacterTextSplitter
-from langchain_core.chat_history import InMemoryChatMessageHistory
-from langchain_core.runnables.history import RunnableWithMessageHistory
 from langchain_core.runnables import RunnableLambda, RunnablePassthrough
 from langchain_core.output_parsers import StrOutputParser
 from langchain_core.prompts import ChatPromptTemplate, MessagesPlaceholder
+from langgraph.checkpoint.memory import InMemorySaver
+from langgraph.graph import START, StateGraph, MessagesState
+from langchain_core.messages import AIMessage
+from langgraph.config import get_stream_writer
 from langchain_chroma import Chroma
+import pymupdf
 from PIL import Image, ImageDraw, ImageFont
-from tqdm import tqdm
 import glob
-#TODO Deprications, Describe Sources Well
+
 V_DB = "Resource/VDB"
 
 llm = ChatOllama(
-    model = "llama3.2:3b",
-    temperature = 0.3
+    model = "qwen3.5:4b",
+    #model = "llama3.2:3b",
+    temperature = 0.3,
+    reasoning = False
 )
 
 pdf_files = glob.glob("Resource/Source/*.pdf")
 
 documents = []
 
-for pdf in pdf_files:
-    loader = PyMuPDFLoader(pdf)
-    documents.extend(loader.load())
+for file in pdf_files:
+    with pymupdf.open(file) as pdf:
+        for page_number, page in enumerate(pdf):
+            text = page.get_text()
+
+            documents.append(
+                Document(
+                    page_content=text,
+                    metadata={
+                        "source": file,
+                        "page": page_number
+                    }
+                )
+            )
 
 splitter = RecursiveCharacterTextSplitter(
     chunk_size=1000,
@@ -47,6 +62,7 @@ def create_embedding():
         print("Creating Vector Database")
 
         # Embed in batches
+        #from tqdm import tqdm
         #batch_size = 32
 
         #for i in tqdm(range(0, len(chunks), batch_size), desc="Embedding"):
@@ -55,19 +71,68 @@ def create_embedding():
             
         vectorstore.add_documents(chunks)
 
-#create_embedding()
+create_embedding()
 
 retriever = vectorstore.as_retriever(
     search_kwargs={"k": 3}
 )
 
-store = {}
+def format_docs(docs):
+    return "\n\n".join(
+        f"""
+        Source: {doc.metadata.get('source')}
+        Page: {doc.metadata.get('page', 'Unknown')}
 
-def get_session_history(session_id):
-    if session_id not in store:
-        store[session_id] = InMemoryChatMessageHistory()
+        Content:
+        {doc.page_content}
+        """
+        for doc in docs
+    )
 
-    return store[session_id]
+memory = InMemorySaver()
+
+class RAGState(MessagesState):
+    source_documents: list
+
+def chatbot(state: RAGState):
+
+    writer = get_stream_writer()
+
+    chat_history = state["messages"][:-1]
+    question = state["messages"][-1].content
+
+    standalone_question = contextualize_chain.invoke({
+        "question": question,
+        "chat_history": chat_history
+    })
+
+    source_documents = retriever.invoke(standalone_question)
+
+    context = format_docs(source_documents)
+
+    answer = ""
+
+    for chunk in answer_chain.stream({
+        "question": standalone_question,
+        "chat_history": chat_history,
+        "context": context
+        }):
+    
+        answer += chunk
+        writer(chunk)
+
+    return {
+        "messages": [AIMessage(content=answer)],
+        "source_documents": source_documents
+    }
+
+builder = StateGraph(RAGState)
+
+builder.add_node("chatbot", chatbot)
+
+builder.add_edge(START, "chatbot")
+
+graph = builder.compile(checkpointer=memory)
 
 contextualize_prompt = ChatPromptTemplate.from_messages([
     ("system", """
@@ -101,17 +166,7 @@ answer_prompt = ChatPromptTemplate.from_messages([
     ("human", "{question}")
 ])
 
-def format_docs(docs):
-    return "\n\n".join(
-        f"""
-        Source: {doc.metadata.get('source')}
-        Page: {doc.metadata.get('page', 'Unknown')}
-
-        Content:
-        {doc.page_content}
-        """
-        for doc in docs
-    )
+answer_chain = answer_prompt | llm | StrOutputParser()
 
 rag_chain = (
     RunnablePassthrough.assign(
@@ -134,27 +189,14 @@ rag_chain = (
     }
 )
 
-preprocessing = RunnablePassthrough.assign(
-    standalone_question=contextualize_chain
-)
-
-contextual_rag_chain = preprocessing | rag_chain
-
-conversational_chain = RunnableWithMessageHistory(
-    contextual_rag_chain,
-    get_session_history,
-    input_messages_key="question",
-    history_messages_key="chat_history",
-    output_messages_key="answer"
-)
-
 config = {
     "configurable": {
-        "session_id": "my_book"
+        "thread_id": "my_book"
     }
 }
 
 while True:
+    print("\n----------------------------")
     question = input("\nYou: ")
 
     if question.lower() in ["exit", "quit"]:
@@ -167,17 +209,17 @@ while True:
         "source_documents": []
     }
 
-    for chunk in conversational_chain.stream(
-        {"question": question},
-        config=config
+    for chunk in graph.stream(
+        {"messages": [("user", question)]},
+        config=config,
+        stream_mode="custom"
     ):
-        if "answer" in chunk:
-            print(chunk["answer"], end="", flush=True)
-            result["answer"] += chunk["answer"]
+        print(chunk, end="", flush=True)
+        result["answer"] += chunk
 
-        if "source_documents" in chunk:
-            result["source_documents"] = chunk["source_documents"]
-
+    result["source_documents"] = graph.get_state(config).values.get(
+        "source_documents", [])
+    
     print("\n\nSources:")
 
     pages = sorted(set(
