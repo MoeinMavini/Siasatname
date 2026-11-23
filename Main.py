@@ -10,15 +10,15 @@ from langchain_core.messages import AIMessage
 from langgraph.config import get_stream_writer
 from langchain_chroma import Chroma
 import pymupdf
-from PIL import Image, ImageDraw, ImageFont
 import glob
 
 V_DB = "Resource/VDB"
 
 llm = ChatOllama(
-    model = "qwen3.5:4b",
+    #model = "qwen3.5:4b",
+    model = "ibnsina/ibnsina-3b",
     #model = "llama3.2:3b",
-    temperature = 0.3,
+    #temperature = 0.3,
     reasoning = False
 )
 
@@ -28,7 +28,7 @@ documents = []
 
 for file in pdf_files:
     with pymupdf.open(file) as pdf:
-        for page_number, page in enumerate(pdf):
+        for _, page in enumerate(pdf):
             text = page.get_text()
 
             documents.append(
@@ -36,7 +36,6 @@ for file in pdf_files:
                     page_content=text,
                     metadata={
                         "source": file,
-                        "page": page_number
                     }
                 )
             )
@@ -58,7 +57,7 @@ vectorstore = Chroma(
 )
 
 def create_embedding():
-    if input("Confirm new embedding request: (Type ok): ") == 'ok':
+    if str.strip(input("Confirm new embedding request: (Type ok): ")) == 'ok':
         print("Creating Vector Database")
 
         # Embed in batches
@@ -71,17 +70,16 @@ def create_embedding():
             
         vectorstore.add_documents(chunks)
 
-create_embedding()
+#create_embedding()
 
 retriever = vectorstore.as_retriever(
-    search_kwargs={"k": 3}
+    #search_kwargs={"k": 3}
 )
 
 def format_docs(docs):
     return "\n\n".join(
         f"""
         Source: {doc.metadata.get('source')}
-        Page: {doc.metadata.get('page', 'Unknown')}
 
         Content:
         {doc.page_content}
@@ -138,9 +136,6 @@ contextualize_prompt = ChatPromptTemplate.from_messages([
     ("system", """
     Rewrite the latest question into a standalone question
     using the conversation history.
-
-    Do not answer the question.
-    If it is already standalone, return it unchanged.
     """),
     MessagesPlaceholder(variable_name="chat_history"),
     ("human", "{question}")
@@ -154,7 +149,12 @@ contextualize_chain = (
 
 answer_prompt = ChatPromptTemplate.from_messages([
     ("system", """
-    Answer the question using only the provided context.
+    You are an independent united nations human rights fact sheet assistant.
+
+    All answers must provide a source from documents you have access to.
+    Sources must not include path to file or extention like ".pdf".
+
+    User has no nationality unless explicitly mentioned.
 
     If the answer is not in the context,
     say you don't know based on this document.
@@ -196,7 +196,7 @@ config = {
 }
 
 while True:
-    print("\n----------------------------")
+    print("\n\n----------------------------")
     question = input("\nYou: ")
 
     if question.lower() in ["exit", "quit"]:
@@ -219,36 +219,4 @@ while True:
 
     result["source_documents"] = graph.get_state(config).values.get(
         "source_documents", [])
-    
-    print("\n\nSources:")
 
-    pages = sorted(set(
-        doc.metadata.get("page")
-        for doc in result["source_documents"]
-        if doc.metadata.get("page") is not None
-    ))
-
-    print("Pages:", pages)
-
-    if input("\nSave as image? (y/?) > ") == 'y':
-        img = Image.new("RGB", (800, 400), color="white")
-
-        draw = ImageDraw.Draw(img)
-
-        font = ImageFont.truetype(
-            "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf",
-            35
-        )
-
-        text = "I have the right to my own beliefs"
-
-        draw.text(
-            (50, 150),
-            text,
-            fill="black",
-            font=font
-        )
-
-        img.save("Junk/image.png")
-
-        img.show()
