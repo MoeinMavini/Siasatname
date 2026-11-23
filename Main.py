@@ -4,6 +4,7 @@ from langchain_text_splitters import RecursiveCharacterTextSplitter
 from langchain_core.runnables import RunnableLambda, RunnablePassthrough
 from langchain_core.output_parsers import StrOutputParser
 from langchain_core.prompts import ChatPromptTemplate, MessagesPlaceholder
+from langchain_core.messages import HumanMessage, AIMessage
 from langgraph.checkpoint.memory import InMemorySaver
 from langgraph.graph import START, StateGraph, MessagesState
 from langchain_core.messages import AIMessage
@@ -11,18 +12,20 @@ from langgraph.config import get_stream_writer
 from langchain_chroma import Chroma
 import pymupdf
 import glob
+import gradio as gr
 
 V_DB = "Resource/VDB"
+
+pdf_files = glob.glob("Resource/Source/*.pdf")
 
 llm = ChatOllama(
     #model = "qwen3.5:4b",
     model = "ibnsina/ibnsina-3b",
     #model = "llama3.2:3b",
+    #model = "gemma3:1b-it-q8_0",
     #temperature = 0.3,
     reasoning = False
 )
-
-pdf_files = glob.glob("Resource/Source/*.pdf")
 
 documents = []
 
@@ -189,34 +192,26 @@ rag_chain = (
     }
 )
 
-config = {
-    "configurable": {
-        "thread_id": "my_book"
-    }
-}
+def respond(message, history, request: gr.Request):
 
-while True:
-    print("\n\n----------------------------")
-    question = input("\nYou: ")
-
-    if question.lower() in ["exit", "quit"]:
-        break
-
-    print("\nAssistant -> ", end="", flush=True)
-
-    result = {
-        "answer": "",
-        "source_documents": []
+    config = {
+        "configurable": {
+            "thread_id": request.session_hash
+        }
     }
 
-    for chunk in graph.stream(
-        {"messages": [("user", question)]},
-        config=config,
-        stream_mode="custom"
-    ):
-        print(chunk, end="", flush=True)
-        result["answer"] += chunk
+    result = graph.invoke(
+        {"messages": [HumanMessage(content = message)]},
+        config = config
+    )
 
-    result["source_documents"] = graph.get_state(config).values.get(
-        "source_documents", [])
+    return result["messages"][-1].content
 
+
+interface = gr.ChatInterface(
+    fn = respond,
+    title = "UN Human Rights Fact Sheet Assistant",
+    description = "دستیار جزوه اطلاع‌رسانی حقوق بشر سازمان ملل"
+)
+
+interface.launch()
