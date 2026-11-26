@@ -1,29 +1,82 @@
 from langchain_ollama import ChatOllama, OllamaEmbeddings
-from langchain_core.documents import Document
 from langchain_text_splitters import RecursiveCharacterTextSplitter
+from langchain_chroma import Chroma
+
+from langchain_core.documents import Document
 from langchain_core.runnables import RunnableLambda, RunnablePassthrough
 from langchain_core.output_parsers import StrOutputParser
 from langchain_core.prompts import ChatPromptTemplate, MessagesPlaceholder
 from langchain_core.messages import HumanMessage, AIMessage
+
 from langgraph.checkpoint.memory import InMemorySaver
 from langgraph.graph import START, StateGraph, MessagesState
-from langchain_core.messages import AIMessage
 from langgraph.config import get_stream_writer
-from langchain_chroma import Chroma
+
+import gradio as gr
 import pymupdf
 import glob
-import gradio as gr
 
 V_DB = "Resource/VDB"
+
+CSS = """
+.message {
+    direction: rtl !important;
+    text-align: right !important;
+}
+
+.chatbot{
+    direction: rtl !important;
+    text-align: right !important;
+    text-align-last: right !important;
+}
+
+.message-bubble,
+.message-bubble p,
+.message-bubble li {
+    direction: rtl !important;
+    text-align: right !important;
+    text-align-last: right !important;
+}
+
+/* Lists and bullet points */
+.message-bubble ul,
+.message-bubble ol {
+    direction: rtl !important;
+    padding-right: 1.5em !important;
+    padding-left: 0 !important;
+    margin-right: 0 !important;
+    margin-left: 0 !important;
+}
+
+.message-bubble li {
+    text-align: right !important;
+}
+
+.description {
+    text-align: center !important;
+    width: 100%;
+}
+
+.gradio-container .prose {
+    text-align: center !important;
+}
+
+textarea {
+    direction: rtl !important;
+    text-align: right !important;
+
+.gradio-container {
+    direction: rtl;
+}
+}
+"""
 
 pdf_files = glob.glob("Resource/Source/*.pdf")
 
 llm = ChatOllama(
-    #model = "qwen3.5:4b",
-    model = "ibnsina/ibnsina-3b",
-    #model = "llama3.2:3b",
-    #model = "gemma3:1b-it-q8_0",
-    #temperature = 0.3,
+    model = "qwen3.5:2b",
+    #model = "qwen3.5:0.8b",
+    temperature = 0.2,
     reasoning = False
 )
 
@@ -73,6 +126,7 @@ def create_embedding():
             
         vectorstore.add_documents(chunks)
 
+
 #create_embedding()
 
 retriever = vectorstore.as_retriever(
@@ -90,13 +144,14 @@ def format_docs(docs):
         for doc in docs
     )
 
+
 memory = InMemorySaver()
 
 class RAGState(MessagesState):
     source_documents: list
 
 def chatbot(state: RAGState):
-
+    
     writer = get_stream_writer()
 
     chat_history = state["messages"][:-1]
@@ -123,9 +178,10 @@ def chatbot(state: RAGState):
         writer(chunk)
 
     return {
-        "messages": [AIMessage(content=answer)],
+        "messages": [AIMessage(content = answer)],
         "source_documents": source_documents
     }
+
 
 builder = StateGraph(RAGState)
 
@@ -139,7 +195,11 @@ contextualize_prompt = ChatPromptTemplate.from_messages([
     ("system", """
     Rewrite the latest question into a standalone question
     using the conversation history.
-    """),
+
+    If the question is already standalone, return it unchanged.
+    """
+    ),
+
     MessagesPlaceholder(variable_name="chat_history"),
     ("human", "{question}")
 ])
@@ -152,19 +212,33 @@ contextualize_chain = (
 
 answer_prompt = ChatPromptTemplate.from_messages([
     ("system", """
-    You are an independent united nations human rights fact sheet assistant.
 
-    All answers must provide a source from documents you have access to.
-    Sources must not include path to file or extention like ".pdf".
+    You are an united nations human rights fact sheet information assistant.
+    Your services are in Persian-language.
+    You are not affiliated with or created by the United Nations.
+    You explain United Nations human rights fact sheets to people without specialist knowledge.
+    Do not claim that your answers are complete or can help with legal cases because fect sheets are not designed to provide this type of information.
+
+    You are an AI assistant speaking directly to the user.
+
+    For human rights answers, identify the source document.
+    In displaying the sources do not display file paths or file extensions.
+    Do not invent a source title.
 
     User has no nationality unless explicitly mentioned.
 
-    If the answer is not in the context,
+    If the human rights answer is not in the context,
     say you don't know based on this document.
+    
+    Phrase 'جزوه اطلاع‌رسانی حقوق بشر' means: Human Rights Fact Sheet.
 
     Context:
     {context}
     """),
+    
+    ("human", "خودت رو معرفی کن"),
+    ("ai", "من دستیار جزوه اطلاع‌رسانی (Fact Sheet) حقوق بشر سازمان ملل هستم، هدف سازمان ملل از ارائه این جزوه‌ها ارائه حقوق بشر برای افراد غیر متخصص است. این دستیار توسط سازمان ملل ساخته نشده است"),
+
     MessagesPlaceholder(variable_name="chat_history"),
     ("human", "{question}")
 ])
@@ -193,25 +267,39 @@ rag_chain = (
 )
 
 def respond(message, history, request: gr.Request):
-
+    
     config = {
         "configurable": {
             "thread_id": request.session_hash
         }
     }
 
-    result = graph.invoke(
-        {"messages": [HumanMessage(content = message)]},
-        config = config
-    )
+    full_response = ""
 
-    return result["messages"][-1].content
+    for chunk, metadata in graph.stream(
+        {"messages": [HumanMessage(content = message)]},
+        config = config,
+        stream_mode = "messages"
+    ):
+
+        if not hasattr(chunk, "content"):
+            continue
+
+        if not chunk.content:
+            continue
+
+        if metadata.get("langgraph_node") != "chatbot":
+            continue
+            
+        full_response += chunk.content
+
+        yield full_response
 
 
 interface = gr.ChatInterface(
     fn = respond,
-    title = "UN Human Rights Fact Sheet Assistant",
-    description = "دستیار جزوه اطلاع‌رسانی حقوق بشر سازمان ملل"
+    title = "دستیار جزوه اطلاع‌رسانی حقوق بشر سازمان ملل",
+    description = "UN Human Rights Fact Sheet Assistant"
 )
 
-interface.launch()
+interface.launch(css = CSS)
