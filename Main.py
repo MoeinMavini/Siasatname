@@ -1,6 +1,7 @@
 from langchain_ollama import ChatOllama, OllamaEmbeddings
 from langchain_text_splitters import RecursiveCharacterTextSplitter
 from langchain_chroma import Chroma
+from langchain_openai import ChatOpenAI
 
 from langchain_core.documents import Document
 from langchain_core.runnables import RunnableLambda, RunnablePassthrough
@@ -73,12 +74,18 @@ textarea {
 
 pdf_files = glob.glob("Resource/Source/*.pdf")
 
-llm = ChatOllama(
-    model = "qwen3.5:2b",
-    #model = "qwen3.5:0.8b",
-    temperature = 0.2,
-    reasoning = False
+llm = ChatOpenAI(
+    model = "qwen3.8-27b:free",
+    api_key="***REMOVED***",
+    base_url="***REMOVED***",
 )
+
+#llm = ChatOllama(
+    #model = "qwen3.5:2b",
+    #model = "qwen3.5:0.8b",
+    #temperature = 0.2,
+    #reasoning = False
+#)
 
 documents = []
 
