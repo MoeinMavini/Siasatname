@@ -74,18 +74,18 @@ textarea {
 
 pdf_files = glob.glob("Resource/Source/*.pdf")
 
-llm = ChatOpenAI(
-    model = "qwen3.8-27b:free",
-    api_key="***REMOVED***",
-    base_url="***REMOVED***",
-)
-
-#llm = ChatOllama(
-    #model = "qwen3.5:2b",
-    #model = "qwen3.5:0.8b",
-    #temperature = 0.2,
-    #reasoning = False
+#llm = ChatOpenAI(
+    #model = "qwen3.8-27b:free",
+    #api_key="***REMOVED***",
+    #base_url="***REMOVED***",
 #)
+
+llm = ChatOllama(
+    #model = "qwen3.5:2b",
+    model = "qwen3.5:0.8b",
+    #temperature = 0.2,
+    reasoning = False
+)
 
 documents = []
 
@@ -134,7 +134,7 @@ def create_embedding():
         vectorstore.add_documents(chunks)
 
 
-#create_embedding()
+create_embedding()
 
 retriever = vectorstore.as_retriever(
     #search_kwargs={"k": 3}

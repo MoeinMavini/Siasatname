@@ -1,5 +1,5 @@
 venv
-Resource
+Resource/VDB
 memory.db
 memory.db-shm
 memory.db-war
