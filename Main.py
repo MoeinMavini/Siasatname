@@ -14,110 +14,36 @@ from langgraph.graph import START, StateGraph, MessagesState
 from langgraph.config import get_stream_writer
 
 import gradio as gr
-import pymupdf
-import glob
+
 
 V_DB = "Resource/VDB"
 
-CSS = """
-.message {
-    direction: rtl !important;
-    text-align: right !important;
-}
 
-.chatbot{
-    direction: rtl !important;
-    text-align: right !important;
-    text-align-last: right !important;
-}
+class RAGState(MessagesState):
+    source_documents: list
 
-.message-bubble,
-.message-bubble p,
-.message-bubble li {
-    direction: rtl !important;
-    text-align: right !important;
-    text-align-last: right !important;
-}
 
-/* Lists and bullet points */
-.message-bubble ul,
-.message-bubble ol {
-    direction: rtl !important;
-    padding-right: 1.5em !important;
-    padding-left: 0 !important;
-    margin-right: 0 !important;
-    margin-left: 0 !important;
-}
+def llm_choice(offline = True):
+    llm = None
 
-.message-bubble li {
-    text-align: right !important;
-}
+    if offline:
+        llm = ChatOllama(
+            #model = "qwen3.5:2b",
+            model = "qwen3.5:0.8b",
+            #temperature = 0.2,
+            reasoning = False
+        )
+    else:
+        llm = ChatOpenAI(
+        model = "qwen3.8-27b:free",
+        api_key="***REMOVED***",
+        base_url="***REMOVED***",
+    )
+        
+    print("Model name: ", llm.model_name)
 
-.description {
-    text-align: center !important;
-    width: 100%;
-}
+    return llm
 
-.gradio-container .prose {
-    text-align: center !important;
-}
-
-textarea {
-    direction: rtl !important;
-    text-align: right !important;
-
-.gradio-container {
-    direction: rtl;
-}
-}
-"""
-
-pdf_files = glob.glob("Resource/Source/*.pdf")
-
-#llm = ChatOpenAI(
-    #model = "qwen3.8-27b:free",
-    #api_key="***REMOVED***",
-    #base_url="***REMOVED***",
-#)
-
-llm = ChatOllama(
-    #model = "qwen3.5:2b",
-    model = "qwen3.5:0.8b",
-    #temperature = 0.2,
-    reasoning = False
-)
-
-documents = []
-
-for file in pdf_files:
-    with pymupdf.open(file) as pdf:
-        for _, page in enumerate(pdf):
-            text = page.get_text()
-
-            documents.append(
-                Document(
-                    page_content=text,
-                    metadata={
-                        "source": file,
-                    }
-                )
-            )
-
-splitter = RecursiveCharacterTextSplitter(
-    chunk_size=1000,
-    chunk_overlap=200
-)
-
-chunks = splitter.split_documents(documents)
-
-embeddings = OllamaEmbeddings(
-    model="qllama/bge-small-en-v1.5"
-)
-
-vectorstore = Chroma(
-    embedding_function=embeddings,
-    persist_directory=V_DB
-)
 
 def create_embedding():
     if str.strip(input("Confirm new embedding request: (Type ok): ")) == 'ok':
@@ -134,12 +60,6 @@ def create_embedding():
         vectorstore.add_documents(chunks)
 
 
-create_embedding()
-
-retriever = vectorstore.as_retriever(
-    #search_kwargs={"k": 3}
-)
-
 def format_docs(docs):
     return "\n\n".join(
         f"""
@@ -151,11 +71,6 @@ def format_docs(docs):
         for doc in docs
     )
 
-
-memory = InMemorySaver()
-
-class RAGState(MessagesState):
-    source_documents: list
 
 def chatbot(state: RAGState):
     
@@ -189,6 +104,64 @@ def chatbot(state: RAGState):
         "source_documents": source_documents
     }
 
+
+def respond(message, history, request: gr.Request):
+    
+    config = {
+        "configurable": {
+            "thread_id": request.session_hash
+        }
+    }
+
+    full_response = ""
+
+    for chunk, metadata in graph.stream(
+        {"messages": [HumanMessage(content = message)]},
+        config = config,
+        stream_mode = "messages"
+    ):
+
+        if not hasattr(chunk, "content"):
+            continue
+
+        if not chunk.content:
+            continue
+
+        if metadata.get("langgraph_node") != "chatbot":
+            continue
+            
+        full_response += chunk.content
+
+        yield full_response
+
+
+llm = llm_choice()
+
+documents = []
+
+splitter = RecursiveCharacterTextSplitter(
+    chunk_size=1000,
+    chunk_overlap=200
+)
+
+chunks = splitter.split_documents(documents)
+
+embeddings = OllamaEmbeddings(
+    model="qllama/bge-small-en-v1.5"
+)
+
+vectorstore = Chroma(
+    embedding_function=embeddings,
+    persist_directory=V_DB
+)
+
+create_embedding()
+
+retriever = vectorstore.as_retriever(
+    #search_kwargs={"k": 3}
+)
+
+memory = InMemorySaver()
 
 builder = StateGraph(RAGState)
 
@@ -273,40 +246,10 @@ rag_chain = (
     }
 )
 
-def respond(message, history, request: gr.Request):
-    
-    config = {
-        "configurable": {
-            "thread_id": request.session_hash
-        }
-    }
-
-    full_response = ""
-
-    for chunk, metadata in graph.stream(
-        {"messages": [HumanMessage(content = message)]},
-        config = config,
-        stream_mode = "messages"
-    ):
-
-        if not hasattr(chunk, "content"):
-            continue
-
-        if not chunk.content:
-            continue
-
-        if metadata.get("langgraph_node") != "chatbot":
-            continue
-            
-        full_response += chunk.content
-
-        yield full_response
-
-
 interface = gr.ChatInterface(
     fn = respond,
     title = "دستیار جزوه اطلاع‌رسانی حقوق بشر سازمان ملل",
     description = "UN Human Rights Fact Sheet Assistant"
 )
 
-interface.launch(css = CSS)
+interface.launch()

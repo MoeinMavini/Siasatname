@@ -1,4 +1,5 @@
 venv
+Temp
 Resource/VDB
 memory.db
 memory.db-shm
