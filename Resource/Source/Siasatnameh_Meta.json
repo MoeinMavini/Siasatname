@@ -5,384 +5,280 @@
     "Translator":"HUBERT DARKE",
     "Presented_By":"Yale University Press, Located at New Haven, At year 1960",
     "Edited_By":"DR. W. STARK",
+    "Original_Language": "Persian",
 
     "Sections": [
         {
-            "Is_Chapter": false,
             "Name": "Copy Right",
             "Start_Page": "0",
             "Start_blank": 0
         },
         {
-            "Is_Chapter": false,
             "Name": "INTRODUCTION",
             "Start_Page": "VII",
             "Start_blank": 0
         },
         {
-            "Is_Chapter": false,
             "Name": "TRANSLATOR'S NOTES",
             "Start_Page": "IX",
             "Start_blank": 0
         },
         {
-            "Is_Chapter": false,
             "Name": "PROLOGUE",
             "Start_Page": "1",
             "Start_blank": 0
         },
         {
-            "Is_Chapter": true,
-            "Name": "On the turn of Fortune's wheel and in praise of The Master of the World—may Allab confirm bis sovereignty",
-            "Number": 1,
+            "Name": "Chapter 1, On the turn of Fortune's wheel and in praise of The Master of the World—may Allab confirm bis sovereignty",
             "Start_Page": "9",
             "Start_blank": 0
         },
         {
-            "Is_Chapter": true,
-            "Name": "On recognizing the extent of God's grace towards kings",
-            "Number": 2,
+            "Name": "Chapter 2, On recognizing the extent of God's grace towards kings",
             "Start_Page": "12",
             "Start_blank": 1
         },
         {
-            "Is_Chapter": true,
-            "Name": "On holding court for the redress of wrongs and practising justice and virtue",
-            "Number": 3,
+            "Name": "Chapter 3, On holding court for the redress of wrongs and practising justice and virtue",
             "Start_Page": "14",
             "Start_blank": 0
         },
         {
-            "Is_Chapter": true,
-            "Name": "On Concerning tax-collectors and constant enquiry into the affairs of wazirs",
-            "Number": 4,
+            "Name": "Chapter 4, On Concerning tax-collectors and constant enquiry into the affairs of wazirs",
             "Start_Page": "23",
             "Start_blank": 0
         },
         {
-            "Is_Chapter": true,
-            "Name": "Concerning assignees of land and enquiry into their treatment of the peasantry",
-            "Number": 5,
+            "Name": "Chapter 5, Concerning assignees of land and enquiry into their treatment of the peasantry",
             "Start_Page": "33",
             "Start_blank": 3
         },
         {
-            "Is_Chapter": true,
-            "Name": "Concerning judges, preachers and inspectors (of weights and measures) and the importance of their activities",
-            "Number": 6,
+            "Name": "Chapter 6, Concerning judges, preachers and inspectors (of weights and measures) and the importance of their activities",
             "Start_Page": "43",
             "Start_blank": 4
         },
         {
-            "Is_Chapter": true,
-            "Name": "On obtaining information about the conduct of tax-collectors, judges, perfects of police and mayors, and keeping them in check",
-            "Number": 7,
+            "Name": "Chapter 7, On obtaining information about the conduct of tax-collectors, judges, perfects of police and mayors, and keeping them in check",
             "Start_Page": "49",
             "Start_blank": 0
         },
         {
-            "Is_Chapter": true,
-            "Name": "On enquiry and investigation into matters of religion, religious law and suchlike",
-            "Number": 8,
+            "Name": "Chapter 8, On enquiry and investigation into matters of religion, religious law and suchlike",
             "Start_Page": "62",
             "Start_blank": 3
         },
         {
-            "Is_Chapter": true,
-            "Name": "Concerning overlords and their emoluments",
-            "Number": 9,
+            "Name": "Chapter 9, Concerning overlords and their emoluments",
             "Start_Page": "66",
             "Start_blank": 0
         },
         {
-            "Is_Chapter": true,
-            "Name": "Concerning intelligence agents and reporters and [their importance in] administering the affairs of the country",
-            "Number": 10,
+            "Name": "Chapter 10, Concerning intelligence agents and reporters and [their importance in] administering the affairs of the country",
             "Start_Page": "66",
             "Start_blank": 4
         },
         {
-            "Is_Chapter": true,
-            "Name": "On bonouring the sublime commands and edicts which are issued from the court",
-            "Number": 11,
+            "Name": "Chapter 11, On bonouring the sublime commands and edicts which are issued from the court",
             "Start_Page": "75",
             "Start_blank": 2
         },
         {
-            "Is_Chapter": true,
-            "Name": "On sending pages from the court upon important business",
-            "Number": 12,
+            "Name": "Chapter 12, On sending pages from the court upon important business",
             "Start_Page": "77",
             "Start_blank": 3
         },
         {
-            "Is_Chapter": true,
-            "Name": "On sending spies and using them for the good of the country and the people",
-            "Number": 13,
+            "Name": "Chapter 13, On sending spies and using them for the good of the country and the people",
             "Start_Page": "78",
             "Start_blank": 0
         },
         {
-            "Is_Chapter": true,
-            "Name": "Concerning constant employment of messengers and carriers",
-            "Number": 14,
+            "Name": "Chapter 14, Concerning constant employment of messengers and carriers",
             "Start_Page": "91",
             "Start_blank": 2
         },
         {
-            "Is_Chapter": true,
-            "Name": "On being careful about giving verbal orders in drunkenness and sobriety",
-            "Number": 15,
+            "Name": "Chapter 15, On being careful about giving verbal orders in drunkenness and sobriety",
             "Start_Page": "91",
             "Start_blank": 5
         },
         {
-            "Is_Chapter": true,
-            "Name": "Concerning the steward of the bousebold and the importance of bis post",
-            "Number": 16,
+            "Name": "Chapter 16, Concerning the steward of the bousebold and the importance of bis post",
             "Start_Page": "92",
             "Start_blank": 0
         },
         {
-            "Is_Chapter": true,
-            "Name": "Concerning boon-companions and intimates of the king and the conduct of their affairs",
-            "Number": 17,
+            "Name": "Chapter 17, Concerning boon-companions and intimates of the king and the conduct of their affairs",
             "Start_Page": "92",
             "Start_blank": 3
         },
         {
-            "Is_Chapter": true,
-            "Name": "On having consultation with learned and experienced men",
-            "Number": 18,
+            "Name": "Chapter 18, On having consultation with learned and experienced men",
             "Start_Page": "95",
             "Start_blank": 0
         },
         {
-            "Is_Chapter": true,
-            "Name": "Concerning special [guards] and their equipment and administration",
-            "Number": 19,
+            "Name": "Chapter 19, Concerning special [guards] and their equipment and administration",
             "Start_Page": "96",
             "Start_blank": 3
         },
         {
-            "Is_Chapter": true,
-            "Name": "On the provision and use of special weapons studded with precious stones",
-            "Number": 20,
+            "Name": "Chapter 20, On the provision and use of special weapons studded with precious stones",
             "Start_Page": "97",
             "Start_blank": 3
         },
         {
-            "Is_Chapter": true,
-            "Name": "Concerning ambassadors and their treatment",
-            "Number": 21,
+            "Name": "Chapter 21, Concerning ambassadors and their treatment",
             "Start_Page": "98",
             "Start_blank": 0
         },
         {
-            "Is_Chapter": true,
-            "Name": "On keeping fodder ready at posting houses",
-            "Number": 22,
+            "Name": "Chapter 22, On keeping fodder ready at posting houses",
             "Start_Page": "102",
             "Start_blank": 0
         },
         {
-            "Is_Chapter": true,
-            "Name": "On settling the dues of all the army",
-            "Number": 23,
+            "Name": "Chapter 23, On settling the dues of all the army",
             "Start_Page": "102",
             "Start_blank": 4
         },
         {
-            "Is_Chapter": true,
-            "Name": "On having troops of various races",
-            "Number": 24,
+            "Name": "Chapter 24, On having troops of various races",
             "Start_Page": "103",
             "Start_blank": 4
         },
         {
-            "Is_Chapter": true,
-            "Name": "On taking bostages and keeping them at the court",
-            "Number": 25,
+            "Name": "Chapter 25, On taking bostages and keeping them at the court",
             "Start_Page": "104",
             "Start_blank": 2
         },
         {
-            "Is_Chapter": true,
-            "Name": "On keeping Turkmans in service like pages",
-            "Number": 26,
+            "Name": "Chapter 26, On keeping Turkmans in service like pages",
             "Start_Page": "105",
             "Start_blank": 0
         },
         {
-            "Is_Chapter": true,
-            "Name": "On organizing the work of slaves and not letting them crowd together while serving",
-            "Number": 27,
+            "Name": "Chapter 27, On organizing the work of slaves and not letting them crowd together while serving",
             "Start_Page": "105",
             "Start_blank": 4
         },
         {
-            "Is_Chapter": true,
-            "Name": "Concerning the conduct of private and public audiences",
-            "Number": 28,
+            "Name": "Chapter 28, Concerning the conduct of private and public audiences",
             "Start_Page": "121",
             "Start_blank": 2
         },
         {
-            "Is_Chapter": true,
-            "Name": "Concerning the rules and arrangements for drinking parties",
-            "Number": 29,
+            "Name": "Chapter 29, Concerning the rules and arrangements for drinking parties",
             "Start_Page": "122",
             "Start_blank": 2
         },
         {
-            "Is_Chapter": true,
-            "Name": "On slaves and servants standing in order when they are on duty",
-            "Number": 30,
+            "Name": "Chapter 30, On slaves and servants standing in order when they are on duty",
             "Start_Page": "123",
             "Start_blank": 3
         },
         {
-            "Is_Chapter": true,
-            "Name": "On preparing arms and equipment for wars and expeditions",
-            "Number": 31,
+            "Name": "Chapter 31, On preparing arms and equipment for wars and expeditions",
             "Start_Page": "124",
             "Start_blank": 2
         },
         {
-            "Is_Chapter": true,
-            "Name": "Concerning the requests and petitions of soldiers, servants and retainers",
-            "Number": 32,
+            "Name": "Chapter 32, Concerning the requests and petitions of soldiers, servants and retainers",
             "Start_Page": "124",
             "Start_blank": 5
         },
         {
-            "Is_Chapter": true,
-            "Name": "On reprimanding those in bigh positions when they are guilty of mistakes or wrongs",
-            "Number": 33,
+            "Name": "Chapter 33, On reprimanding those in bigh positions when they are guilty of mistakes or wrongs",
             "Start_Page": "125",
             "Start_blank": 2
         },
         {
-            "Is_Chapter": true,
-            "Name": "With regard to night-watchmen, guards and porters",
-            "Number": 34,
+            "Name": "Chapter 34, With regard to night-watchmen, guards and porters",
             "Start_Page": "127",
             "Start_blank": 2
         },
         {
-            "Is_Chapter": true,
-            "Name": "Concerning the arrangements for setting a good table",
-            "Number": 35,
+            "Name": "Chapter 35, Concerning the arrangements for setting a good table",
             "Start_Page": "127",
             "Start_blank": 5
         },
         {
-            "Is_Chapter": true,
-            "Name": "On acknowledging the merits of worthy servants and slaves",
-            "Number": 36,
+            "Name": "Chapter 36, On acknowledging the merits of worthy servants and slaves",
             "Start_Page": "130",
             "Start_blank": 14
         },
         {
-            "Is_Chapter": true,
-            "Name": "Concerning precautions to be taken with regard to lands held in fief and the condition of the peasants",
-            "Number": 37,
+            "Name": "Chapter 37, Concerning precautions to be taken with regard to lands held in fief and the condition of the peasants",
             "Start_Page": "132",
             "Start_blank": 2
         },
         {
-            "Is_Chapter": true,
-            "Name": "On the inadvisability of bastiness in affairs on the part of kings",
-            "Number": 38,
+            "Name": "Chapter 38, On the inadvisability of bastiness in affairs on the part of kings",
             "Start_Page": "133",
             "Start_blank": 0
         },
         {
-            "Is_Chapter": true,
-            "Name": "Concerning commanders of the guard, mace-bearers, and the instruments of punishment",
-            "Number": 39,
+            "Name": "Chapter 39, Concerning commanders of the guard, mace-bearers, and the instruments of punishment",
             "Start_Page": "135",
             "Start_blank": 0
         },
         {
-            "Is_Chapter": true,
-            "Name": "On shewing mercy to the creatures of God and restoring all the affairs and customs of the state to their proper order",
-            "Number": 40,
+            "Name": "Chapter 40, On shewing mercy to the creatures of God and restoring all the affairs and customs of the state to their proper order",
             "Start_Page": "143",
             "Start_blank": 0
         },
         {
-            "Is_Chapter": true,
-            "Name": "On not giving two appointments to one man; on giving posts to the unemployed and not leaving them destitute; on giving appointments to men of orthodox faith and sufficient merit, and not employing men of perverse sects and evil doctrines; keeping the latter at a distance",
-            "Number": 41,
+            "Name": "Chapter 41, On not giving two appointments to one man; on giving posts to the unemployed and not leaving them destitute; on giving appointments to men of orthodox faith and sufficient merit, and not employing men of perverse sects and evil doctrines; keeping the latter at a distance",
             "Start_Page": "163",
             "Start_blank": 2
         },
         {
-            "Is_Chapter": true,
-            "Name": "On the subject of those who wear the veil, and keeping underlings in their place",
-            "Number": 42,
+            "Name": "Chapter 42, On the subject of those who wear the veil, and keeping underlings in their place",
             "Start_Page": "85",
             "Start_blank": 0
         },
         {
-            "Is_Chapter": true,
-            "Name": "Exposing the facts about heretics who are enemies of the state and of Islam",
-            "Number": 43,
+            "Name": "Chapter 43, Exposing the facts about heretics who are enemies of the state and of Islam",
             "Start_Page": "193",
             "Start_blank": 3
         },
         {
-            "Is_Chapter": true,
-            "Name": "On the revolt of Mazdak, the doctrines of bis sect, and the circumstances of bis death at the bands of Nushirwan The Just",
-            "Number": 44,
+            "Name": "Chapter 44, On the revolt of Mazdak, the doctrines of bis sect, and the circumstances of bis death at the bands of Nushirwan The Just",
             "Start_Page": "195",
             "Start_blank": 3
         },
         {
-            "Is_Chapter": true,
-            "Name": "On the revolt of Sinbad the Magian and the rising of the Kburramdins [Kburramiya]",
-            "Number": 45,
+            "Name": "Chapter 45, On the revolt of Sinbad the Magian and the rising of the Kburramdins [Kburramiya]",
             "Start_Page": "212",
             "Start_blank": 0
         },
         {
-            "Is_Chapter": true,
-            "Name": "On the risings of the Oarmatis [Carmathians] and Batinis in Kuhistan, 'Iraq and Khurasan",
-            "Number": 46,
+            "Name": "Chapter 46, On the risings of the Oarmatis [Carmathians] and Batinis in Kuhistan, 'Iraq and Khurasan",
             "Start_Page": "213",
             "Start_blank": 2
         },
         {
-            "Is_Chapter": true,
-            "Name": "On the rising of the Khurramdins in Isfaban and Adbarbaygan",
-            "Number": 47,
+            "Name": "Chapter 47, On the rising of the Khurramdins in Isfaban and Adbarbaygan",
             "Start_Page": "238",
             "Start_blank": 3
         },
         {
-            "Is_Chapter": true,
-            "Name": "Concerning treasuries and the procedures and arrangements for looking after them",
-            "Number": 48,
+            "Name": "Chapter 48, Concerning treasuries and the procedures and arrangements for looking after them",
             "Start_Page": "246",
             "Start_blank": 0
         },
         {
-            "Is_Chapter": true,
-            "Name": "On dealing with complainants, giving answers and dispensing justice",
-            "Number": 49,
+            "Name": "Chapter 49, On dealing with complainants, giving answers and dispensing justice",
             "Start_Page": "247",
             "Start_blank": 4
         },
         {
-            "Is_Chapter": true,
-            "Name": "On keeping account of the revenue of the provinces and the method of doing it",
-            "Number": 50,
+            "Name": "Chapter 50, On keeping account of the revenue of the provinces and the method of doing it",
             "Start_Page": "250",
             "Start_blank": 3
         },
         {
-            "Is_Chapter": false,
             "Name": "Epilogue",
             "Start_Page": "252",
             "Start_blank": 0

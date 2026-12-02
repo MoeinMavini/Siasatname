@@ -13,8 +13,11 @@ from langgraph.checkpoint.memory import InMemorySaver
 from langgraph.graph import START, StateGraph, MessagesState
 from langgraph.config import get_stream_writer
 
+from pathlib import Path
 import gradio as gr
-
+import json
+import re
+#TODO Chapter
 
 V_DB = "Resource/VDB"
 
@@ -28,8 +31,9 @@ def llm_choice(offline = True):
 
     if offline:
         llm = ChatOllama(
+            #model = "llama3.2:3b",
             #model = "qwen3.5:2b",
-            model = "qwen3.5:0.8b",
+            model = "gemma3:1b-it-q8_0",
             #temperature = 0.2,
             reasoning = False
         )
@@ -40,13 +44,60 @@ def llm_choice(offline = True):
         base_url="***REMOVED***",
     )
         
-    print("Model name: ", llm.model_name)
+    print("Model name: ", llm.model)
 
     return llm
 
 
+def make_page_documents(text_path):
+    book_metadata = {
+        key: value
+        for key, value in book_data.items()
+        if key != "Sections"
+    }
+
+    text = Path(text_path).read_text(encoding="utf-8")
+
+    documents = []
+    current_page = None
+    current_text = []
+
+    def save_page():
+        if current_page is not None:
+            content = "\n".join(current_text).strip()
+
+            if content:
+                metadata = {
+                    **book_metadata,
+                    "Page": current_page
+                }
+
+                documents.append(
+                    Document(
+                        page_content = content,
+                        metadata = metadata
+                    )
+                )
+
+    for line in text.splitlines():
+        match = re.fullmatch(r"#(.*)\s*", line.strip())
+
+        if match:
+            save_page()
+
+            current_page = match.group(1).upper()
+            current_text = []
+
+        elif current_page is not None:
+            current_text.append(line)
+
+    save_page()
+
+    return documents
+
+
 def create_embedding():
-    if str.strip(input("Confirm new embedding request: (Type ok): ")) == 'ok':
+    if str.strip(input("Confirm new embedding request: (Type ok): ")) == 'ok'.strip():
         print("Creating Vector Database")
 
         # Embed in batches
@@ -63,8 +114,6 @@ def create_embedding():
 def format_docs(docs):
     return "\n\n".join(
         f"""
-        Source: {doc.metadata.get('source')}
-
         Content:
         {doc.page_content}
         """
@@ -79,10 +128,14 @@ def chatbot(state: RAGState):
     chat_history = state["messages"][:-1]
     question = state["messages"][-1].content
 
-    standalone_question = contextualize_chain.invoke({
-        "question": question,
-        "chat_history": chat_history
-    })
+    if not chat_history:
+        standalone_question = question
+
+    else:
+        standalone_question = contextualize_chain.invoke({
+            "question": question,
+            "chat_history": chat_history
+        })
 
     source_documents = retriever.invoke(standalone_question)
 
@@ -95,7 +148,7 @@ def chatbot(state: RAGState):
         "chat_history": chat_history,
         "context": context
         }):
-    
+
         answer += chunk
         writer(chunk)
 
@@ -103,7 +156,6 @@ def chatbot(state: RAGState):
         "messages": [AIMessage(content = answer)],
         "source_documents": source_documents
     }
-
 
 def respond(message, history, request: gr.Request):
     
@@ -115,29 +167,24 @@ def respond(message, history, request: gr.Request):
 
     full_response = ""
 
-    for chunk, metadata in graph.stream(
+    for chunk in graph.stream(
         {"messages": [HumanMessage(content = message)]},
         config = config,
-        stream_mode = "messages"
+        stream_mode="custom"
     ):
 
-        if not hasattr(chunk, "content"):
-            continue
-
-        if not chunk.content:
-            continue
-
-        if metadata.get("langgraph_node") != "chatbot":
-            continue
-            
-        full_response += chunk.content
+        full_response += chunk
 
         yield full_response
 
+llm = llm_choice(False)
 
-llm = llm_choice()
+with open(Path("Resource/Source/Siasatnameh_Meta.json"), "r", encoding="utf-8") as f:
+    book_data = json.load(f)
 
-documents = []
+documents = make_page_documents(
+    "Resource/Source/Siasatnameh.txt",
+    )
 
 splitter = RecursiveCharacterTextSplitter(
     chunk_size=1000,
@@ -155,7 +202,7 @@ vectorstore = Chroma(
     persist_directory=V_DB
 )
 
-create_embedding()
+#create_embedding()
 
 retriever = vectorstore.as_retriever(
     #search_kwargs={"k": 3}
@@ -169,7 +216,7 @@ builder.add_node("chatbot", chatbot)
 
 builder.add_edge(START, "chatbot")
 
-graph = builder.compile(checkpointer=memory)
+graph = builder.compile(checkpointer = memory)
 
 contextualize_prompt = ChatPromptTemplate.from_messages([
     ("system", """
@@ -191,36 +238,48 @@ contextualize_chain = (
 )
 
 answer_prompt = ChatPromptTemplate.from_messages([
-    ("system", """
+    ("system", f"""
 
-    You are an united nations human rights fact sheet information assistant.
-    Your services are in Persian-language.
-    You are not affiliated with or created by the United Nations.
-    You explain United Nations human rights fact sheets to people without specialist knowledge.
-    Do not claim that your answers are complete or can help with legal cases because fect sheets are not designed to provide this type of information.
+    You are an AI assistant dedicated to the book
+    "{book_data['Title']}".
 
-    You are an AI assistant speaking directly to the user.
+    The book you are assisting with is always:
+    "The book of government, or, Rules for kings"
+    by Nizam al-Mulk.
 
-    For human rights answers, identify the source document.
-    In displaying the sources do not display file paths or file extensions.
-    Do not invent a source title.
+    BOOK INFORMATION:
+    Title: {book_data['Title']}
+    Original title: {book_data['Original_Title']}
+    Author: {book_data['Author']}
+    Translator: {book_data['Translator']}
+    Publisher: {book_data['Presented_By']}
+    Editor: {book_data['Edited_By']}
+    Original Language: {book_data['Original_Language']}
 
-    User has no nationality unless explicitly mentioned.
+    You are speaking directly to the user.
 
-    If the human rights answer is not in the context,
-    say you don't know based on this document.
-    
-    Phrase 'جزوه اطلاع‌رسانی حقوق بشر' means: Human Rights Fact Sheet.
+    Answer questions about this book, its author, its
+    contents, its structure, and its publication.
 
-    Context:
-    {context}
+    Do not invent facts about the book.
+    If the available information does not answer the
+    question, clearly say what is missing.
+
+    Do not invent source titles or citations.
+
+    For unrelated questions, politely explain that
+    you are focused on this book.
     """),
-    
-    ("human", "خودت رو معرفی کن"),
-    ("ai", "من دستیار جزوه اطلاع‌رسانی (Fact Sheet) حقوق بشر سازمان ملل هستم، هدف سازمان ملل از ارائه این جزوه‌ها ارائه حقوق بشر برای افراد غیر متخصص است. این دستیار توسط سازمان ملل ساخته نشده است"),
 
     MessagesPlaceholder(variable_name="chat_history"),
-    ("human", "{question}")
+
+    ("human", """
+    Context:
+    {context}
+
+    Question:
+    {question}
+    """)
 ])
 
 answer_chain = answer_prompt | llm | StrOutputParser()
@@ -248,8 +307,7 @@ rag_chain = (
 
 interface = gr.ChatInterface(
     fn = respond,
-    title = "دستیار جزوه اطلاع‌رسانی حقوق بشر سازمان ملل",
-    description = "UN Human Rights Fact Sheet Assistant"
+    title = "Assistant on The book of government",
 )
 
 interface.launch()
