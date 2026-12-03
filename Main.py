@@ -17,7 +17,6 @@ from pathlib import Path
 import gradio as gr
 import json
 import re
-#TODO Chapter
 
 V_DB = "Resource/VDB"
 
@@ -31,15 +30,19 @@ def llm_choice(offline = True):
 
     if offline:
         llm = ChatOllama(
-            #model = "llama3.2:3b",
+            model = "llama3.2:3b",
             #model = "qwen3.5:2b",
-            model = "gemma3:1b-it-q8_0",
+            #model = "gemma3:1b-it-q8_0",
             #temperature = 0.2,
             reasoning = False
         )
     else:
         llm = ChatOpenAI(
-        model = "qwen3.8-27b:free",
+        #model = "qwen3.8-27b:free",
+        #model = "k2-horizon:free",
+        #model = "claude-sonnet-5-5:free",
+        model = "nemotron-3.5-lightning-30b-a3b:free",
+
         api_key="***REMOVED***",
         base_url="***REMOVED***",
     )
@@ -50,26 +53,23 @@ def llm_choice(offline = True):
 
 
 def make_page_documents(text_path):
-    book_metadata = {
-        key: value
-        for key, value in book_data.items()
-        if key != "Sections"
-    }
-
     text = Path(text_path).read_text(encoding="utf-8")
-
+    chapters = book_data["Chapters"]
+    
     documents = []
     current_page = None
+    current_chapter = ''
+    chapter_count = 0
     current_text = []
 
     def save_page():
         if current_page is not None:
             content = "\n".join(current_text).strip()
-
+            
             if content:
                 metadata = {
-                    **book_metadata,
-                    "Page": current_page
+                    "Page": current_page,
+                    "Chapter": current_chapter
                 }
 
                 documents.append(
@@ -83,9 +83,34 @@ def make_page_documents(text_path):
         match = re.fullmatch(r"#(.*)\s*", line.strip())
 
         if match:
+            page = match.group(1).upper()
+
+            if chapters[chapter_count].keys().__contains__('Page_List'):
+                if chapters[chapter_count]['Page_List'].__contains__(page):
+                    current_chapter = chapters[chapter_count]["Name"]
+
+                    if chapters[chapter_count]['Page_List'][len(chapters[chapter_count]['Page_List']) - 1] == page:
+                        chapter_count += 1
+
+            else:
+                if chapters[chapter_count]['Last_Page'] == int(page):
+                    while chapters[chapter_count]['Last_Page'] == int(page):
+                        current_chapter += chapters[chapter_count]["Name"]
+                        current_chapter += ", "
+
+                        if int(page) == 252:
+                            break
+
+                        chapter_count += 1
+                        
+
+                if chapters[chapter_count]['First_Page'] <= int(page):
+                    current_chapter += chapters[chapter_count]["Name"]
+
             save_page()
 
-            current_page = match.group(1).upper()
+            current_chapter = ''
+            current_page = page
             current_text = []
 
         elif current_page is not None:
@@ -99,6 +124,17 @@ def make_page_documents(text_path):
 def create_embedding():
     if str.strip(input("Confirm new embedding request: (Type ok): ")) == 'ok'.strip():
         print("Creating Vector Database")
+
+        documents = make_page_documents(
+            "Resource/Source/Siasatnameh.txt",
+            )
+
+        splitter = RecursiveCharacterTextSplitter(
+            chunk_size=1000,
+            chunk_overlap=200
+        )
+
+        chunks = splitter.split_documents(documents)
 
         # Embed in batches
         #from tqdm import tqdm
@@ -114,6 +150,8 @@ def create_embedding():
 def format_docs(docs):
     return "\n\n".join(
         f"""
+        Metadata:
+        {doc.metadata}
         Content:
         {doc.page_content}
         """
@@ -157,6 +195,7 @@ def chatbot(state: RAGState):
         "source_documents": source_documents
     }
 
+
 def respond(message, history, request: gr.Request):
     
     config = {
@@ -177,32 +216,22 @@ def respond(message, history, request: gr.Request):
 
         yield full_response
 
-llm = llm_choice(False)
+
+llm = llm_choice()
 
 with open(Path("Resource/Source/Siasatnameh_Meta.json"), "r", encoding="utf-8") as f:
     book_data = json.load(f)
-
-documents = make_page_documents(
-    "Resource/Source/Siasatnameh.txt",
-    )
-
-splitter = RecursiveCharacterTextSplitter(
-    chunk_size=1000,
-    chunk_overlap=200
-)
-
-chunks = splitter.split_documents(documents)
 
 embeddings = OllamaEmbeddings(
     model="qllama/bge-small-en-v1.5"
 )
 
 vectorstore = Chroma(
-    embedding_function=embeddings,
-    persist_directory=V_DB
+    embedding_function = embeddings,
+    persist_directory = V_DB
 )
 
-#create_embedding()
+create_embedding()
 
 retriever = vectorstore.as_retriever(
     #search_kwargs={"k": 3}
