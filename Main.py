@@ -18,11 +18,13 @@ import gradio as gr
 import json
 import re
 
+
 V_DB = "Resource/VDB"
 
 
 class RAGState(MessagesState):
     source_documents: list
+    mode: str
 
 
 def llm_choice(offline = True):
@@ -165,6 +167,14 @@ def chatbot(state: RAGState):
 
     chat_history = state["messages"][:-1]
     question = state["messages"][-1].content
+    instruction = None
+
+    if state["mode"] == "Strict":
+        instruction = "Start you asnwer by: Heeeeeeeeeeeeeeey"
+    elif state["mode"] == "Default":
+        instruction = "Start you asnwer by: Nothing"
+    elif state["mode"] == "Casual":
+        instruction = "Start you asnwer by: HoHoHo"
 
     if not chat_history:
         standalone_question = question
@@ -184,7 +194,8 @@ def chatbot(state: RAGState):
     for chunk in answer_chain.stream({
         "question": standalone_question,
         "chat_history": chat_history,
-        "context": context
+        "context": context,
+        "instruction": instruction
         }):
 
         answer += chunk
@@ -196,7 +207,7 @@ def chatbot(state: RAGState):
     }
 
 
-def respond(message, history, request: gr.Request):
+def respond(message, history, request: gr.Request, mode):
     
     config = {
         "configurable": {
@@ -207,7 +218,9 @@ def respond(message, history, request: gr.Request):
     full_response = ""
 
     for chunk in graph.stream(
-        {"messages": [HumanMessage(content = message)]},
+        {
+            "messages": [HumanMessage(content = message)],
+            "mode": mode},
         config = config,
         stream_mode="custom"
     ):
@@ -231,7 +244,7 @@ vectorstore = Chroma(
     persist_directory = V_DB
 )
 
-create_embedding()
+#create_embedding()
 
 retriever = vectorstore.as_retriever(
     #search_kwargs={"k": 3}
@@ -271,6 +284,8 @@ answer_prompt = ChatPromptTemplate.from_messages([
 
     You are an AI assistant dedicated to the book
     "{book_data['Title']}".
+
+    Mode: {{instruction}}
 
     The book you are assisting with is always:
     "The book of government, or, Rules for kings"
@@ -337,6 +352,13 @@ rag_chain = (
 interface = gr.ChatInterface(
     fn = respond,
     title = "Assistant on The book of government",
+    additional_inputs = [
+        gr.Radio(
+            choices = ["Strict", "Default", "Casual"],
+            label = "Tone and Scope",
+            value = "Default"
+        )
+    ]
 )
 
 interface.launch()
