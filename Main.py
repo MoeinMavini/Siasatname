@@ -4,7 +4,6 @@ from langchain_chroma import Chroma
 from langchain_openai import ChatOpenAI
 
 from langchain_core.documents import Document
-from langchain_core.runnables import RunnableLambda, RunnablePassthrough
 from langchain_core.output_parsers import StrOutputParser
 from langchain_core.prompts import ChatPromptTemplate, MessagesPlaceholder
 from langchain_core.messages import HumanMessage, AIMessage
@@ -12,6 +11,9 @@ from langchain_core.messages import HumanMessage, AIMessage
 from langgraph.checkpoint.memory import InMemorySaver
 from langgraph.graph import START, StateGraph, MessagesState
 from langgraph.config import get_stream_writer
+
+from pydantic import BaseModel
+from typing import Literal
 
 from pathlib import Path
 import gradio as gr
@@ -21,10 +23,20 @@ import re
 
 V_DB = "Resource/VDB"
 
+# System Prompt Instructions
+STRICT = "Strictly only use document provided and cite source, Use proffesional Tone"
+DEFAULT = ""
+CASUAL = "Your answer is a casual conversion that is about the book"
+
 
 class RAGState(MessagesState):
     source_documents: list
     mode: str
+
+
+class RetrievalScope(BaseModel):
+    scope: Literal["page", "chapter", "general"]
+    target: str | None
 
 
 def llm_choice(offline = True):
@@ -167,15 +179,41 @@ def chatbot(state: RAGState):
 
     chat_history = state["messages"][:-1]
     question = state["messages"][-1].content
-    instruction = None
+    instruction = DEFAULT
 
     if state["mode"] == "Strict":
-        instruction = "Start you asnwer by: Heeeeeeeeeeeeeeey"
-    elif state["mode"] == "Default":
-        instruction = "Start you asnwer by: Nothing"
+        instruction = STRICT
     elif state["mode"] == "Casual":
-        instruction = "Start you asnwer by: HoHoHo"
+        instruction = CASUAL
 
+    scope = retrieval_classifier.invoke({
+        "chat_history": chat_history,
+        "question": question
+    })
+    print(scope)
+    if scope.scope == "page" and scope.target:
+        retriever = vectorstore.as_retriever(
+            search_kwargs={
+                "k": 5,
+                "filter": {"Page": scope.target}
+            }
+        )
+
+    elif scope.scope == "chapter" and scope.target:
+        retriever = vectorstore.as_retriever(
+            search_kwargs={
+                "k": 5,
+                "filter": {"Chapter": scope.target}
+            }
+        )
+
+    else:
+        retriever = vectorstore.as_retriever(
+            search_kwargs={"k": 5}
+        )
+
+    source_documents = retriever.invoke(question)
+        
     if not chat_history:
         standalone_question = question
 
@@ -230,7 +268,7 @@ def respond(message, history, request: gr.Request, mode):
         yield full_response
 
 
-llm = llm_choice()
+llm = llm_choice(False)
 
 with open(Path("Resource/Source/Siasatnameh_Meta.json"), "r", encoding="utf-8") as f:
     book_data = json.load(f)
@@ -245,10 +283,6 @@ vectorstore = Chroma(
 )
 
 #create_embedding()
-
-retriever = vectorstore.as_retriever(
-    #search_kwargs={"k": 3}
-)
 
 memory = InMemorySaver()
 
@@ -279,13 +313,48 @@ contextualize_chain = (
     | StrOutputParser()
 )
 
+retrieval_prompt = ChatPromptTemplate.from_messages([
+    ("system", """
+    Determine whether the user's question refers to a specific
+    page or chapter of the book.
+
+    Consider conversation history.
+
+    Rules:
+    - page: A specific page is requested or referenced.
+    - chapter: A specific chapter, prologue, or other book
+      division is requested or referenced.
+    - general: No specific book location is requested.
+
+    Resolve references such as:
+    - "that page"
+    - "the previous chapter"
+    - "its ending"
+    - "the next one"
+
+    If the target cannot be identified, use null.
+    Do not invent page or chapter numbers.
+
+    For example:
+    "What is on page 34?"
+    scope = page
+    target = "34"
+    """),
+    MessagesPlaceholder(variable_name="chat_history"),
+    ("human", "{question}")
+])
+
+structured_llm = llm.with_structured_output(RetrievalScope)
+
+retrieval_classifier = retrieval_prompt | structured_llm
+
 answer_prompt = ChatPromptTemplate.from_messages([
     ("system", f"""
 
     You are an AI assistant dedicated to the book
     "{book_data['Title']}".
 
-    Mode: {{instruction}}
+    {{instruction}}
 
     The book you are assisting with is always:
     "The book of government, or, Rules for kings"
@@ -327,27 +396,6 @@ answer_prompt = ChatPromptTemplate.from_messages([
 ])
 
 answer_chain = answer_prompt | llm | StrOutputParser()
-
-rag_chain = (
-    RunnablePassthrough.assign(
-        source_documents = RunnableLambda(
-            lambda x: retriever.invoke(
-                x["standalone_question"]
-            )
-        )
-    )
-    | RunnablePassthrough.assign(
-        context = RunnableLambda(
-            lambda x: format_docs(x["source_documents"])
-        )
-    )
-    | {
-        "answer": answer_prompt | llm | StrOutputParser(),
-        "source_documents": RunnableLambda(
-            lambda x: x["source_documents"]
-        )
-    }
-)
 
 interface = gr.ChatInterface(
     fn = respond,
