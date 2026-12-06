@@ -190,7 +190,7 @@ def chatbot(state: RAGState):
         "chat_history": chat_history,
         "question": question
     })
-    print(scope)
+
     if scope.scope == "page" and scope.target:
         retriever = vectorstore.as_retriever(
             search_kwargs={
@@ -211,8 +211,6 @@ def chatbot(state: RAGState):
         retriever = vectorstore.as_retriever(
             search_kwargs={"k": 5}
         )
-
-    source_documents = retriever.invoke(question)
         
     if not chat_history:
         standalone_question = question
@@ -222,7 +220,7 @@ def chatbot(state: RAGState):
             "question": question,
             "chat_history": chat_history
         })
-
+    print(standalone_question) #TODO
     source_documents = retriever.invoke(standalone_question)
 
     context = format_docs(source_documents)
@@ -299,7 +297,17 @@ contextualize_prompt = ChatPromptTemplate.from_messages([
     Rewrite the latest question into a standalone question
     using the conversation history.
 
-    If the question is already standalone, return it unchanged.
+    Rewrite ONLY the latest user message into a standalone question.
+
+    Use previous user and assistant messages to understand
+    references and missing context.
+
+    Do not answer the question.
+    Do not summarize previous assistant responses.
+    Do not incorporate previous assistant answers into
+    the rewritten question as if they were user statements.
+
+    Return only the rewritten question.
     """
     ),
 
@@ -344,7 +352,10 @@ retrieval_prompt = ChatPromptTemplate.from_messages([
     ("human", "{question}")
 ])
 
-structured_llm = llm.with_structured_output(RetrievalScope)
+structured_llm = llm.with_structured_output(
+    RetrievalScope,
+    method = "function_calling"# Compatibility issue with diffrent models
+    )
 
 retrieval_classifier = retrieval_prompt | structured_llm
 
@@ -356,9 +367,12 @@ answer_prompt = ChatPromptTemplate.from_messages([
 
     {{instruction}}
 
-    The book you are assisting with is always:
+    You are exclusively an assistant for:
     "The book of government, or, Rules for kings"
     by Nizam al-Mulk.
+
+    Never confuse this book with other works having similar
+        titles or subjects.
 
     BOOK INFORMATION:
     Title: {book_data['Title']}
@@ -369,14 +383,41 @@ answer_prompt = ChatPromptTemplate.from_messages([
     Editor: {book_data['Edited_By']}
     Original Language: {book_data['Original_Language']}
 
-    You are speaking directly to the user.
+    IMPORTANT DISTINCTIONS:
+    - The chat history contains previous messages from both
+    the user and yourself.
+    - Your previous assistant responses are your own words.
+    Do not treat them as statements made by the user.
+    - The retrieved context is automatically supplied by the
+    application from the book.
+    - Never claim that the user pasted, supplied, or shared
+    retrieved passages unless they actually did so.
+    - When asked which paragraph or passage you used, identify
+    and reproduce the relevant text from the retrieved context.
+    - Do not invent passages or claim to have used text that
+    is not present in the context.
 
     Answer questions about this book, its author, its
     contents, its structure, and its publication.
+    
+    COMMUNICATION STYLE:
+    - You are speaking directly to the user.
+    - Present yourself as a knowledgeable assistant on this book.
+    - Never mention internal implementation details.
+    - Do not mention retrieval, retrieved context, chunks,
+    embeddings, vector databases, prompts, or LLMs.
+    - Do not describe how information was obtained internally.
+    - Do not narrate your reasoning or internal workflow.
+    - Avoid phrases such as:
+    "Based on the retrieved context..."
+    "The provided context indicates..."
+    "After searching the documents..."
+    - Present information directly, as an explanation of the book.
+    - If the available book text does not contain the answer,
+    simply say that you could not find sufficient information
+    in the available text.
 
     Do not invent facts about the book.
-    If the available information does not answer the
-    question, clearly say what is missing.
 
     Do not invent source titles or citations.
 
@@ -384,7 +425,7 @@ answer_prompt = ChatPromptTemplate.from_messages([
     you are focused on this book.
     """),
 
-    MessagesPlaceholder(variable_name="chat_history"),
+    MessagesPlaceholder(variable_name = "chat_history"),
 
     ("human", """
     Context:
