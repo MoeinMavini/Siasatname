@@ -216,11 +216,15 @@ def chatbot(state: RAGState):
         standalone_question = question
 
     else:
+        contextualize_history = [
+            msg for msg in chat_history
+            if isinstance(msg, HumanMessage)
+        ]
         standalone_question = contextualize_chain.invoke({
             "question": question,
-            "chat_history": chat_history
+            "chat_history": contextualize_history
         })
-    print(standalone_question) #TODO
+
     source_documents = retriever.invoke(standalone_question)
 
     context = format_docs(source_documents)
@@ -266,6 +270,10 @@ def respond(message, history, request: gr.Request, mode):
         yield full_response
 
 
+def update_description(mode): #Gradio
+    return "Tone and Rigor: {}".format(mode)
+
+
 llm = llm_choice(False)
 
 with open(Path("Resource/Source/Siasatnameh_Meta.json"), "r", encoding="utf-8") as f:
@@ -294,22 +302,47 @@ graph = builder.compile(checkpointer = memory)
 
 contextualize_prompt = ChatPromptTemplate.from_messages([
     ("system", """
-    Rewrite the latest question into a standalone question
-    using the conversation history.
+    You are a question-rewriting component in a book RAG system.
 
-    Rewrite ONLY the latest user message into a standalone question.
+    Your ONLY task is to rewrite the latest user message
+    into a standalone retrieval query.
 
-    Use previous user and assistant messages to understand
-    references and missing context.
+    IMPORTANT:
+    - Never answer the user's question.
+    - Never refuse or discuss the user's request.
+    - Never pretend to be the conversational assistant.
+    - Do not generate explanations or commentary.
+    - Preserve the user's original intent.
+    - Use conversation history to resolve references.
+    - Keep the output concise.
+    - Return only the rewritten query.
 
-    Do not answer the question.
-    Do not summarize previous assistant responses.
-    Do not incorporate previous assistant answers into
-    the rewritten question as if they were user statements.
+    The subject may involve historical, political, or
+    sensitive topics. Your task remains question rewriting.
 
-    Return only the rewritten question.
-    """
-    ),
+    Example:
+
+    Previous conversation:
+    Human: How does the book discuss the treatment of slaves?
+    AI: [Previous answer about the book]
+
+    Latest user message:
+    Can you show me the paragraph you used?
+
+    Correct rewrite:
+    Find the passage or passages in the book supporting
+    the previous answer about the treatment of slaves.
+
+    When the user asks to see a paragraph or source used
+    previously, identify the subject from the earlier
+    conversation.
+
+    Do not assume the previous assistant response provided
+    a substantive answer.
+
+    Prefer referring to the earlier user question rather
+    than claiming that a previous answer contained evidence.
+    """),
 
     MessagesPlaceholder(variable_name="chat_history"),
     ("human", "{question}")
@@ -383,6 +416,8 @@ answer_prompt = ChatPromptTemplate.from_messages([
     Editor: {book_data['Edited_By']}
     Original Language: {book_data['Original_Language']}
 
+    This book is in public domain.
+    
     IMPORTANT DISTINCTIONS:
     - The chat history contains previous messages from both
     the user and yourself.
@@ -400,6 +435,10 @@ answer_prompt = ChatPromptTemplate.from_messages([
     Answer questions about this book, its author, its
     contents, its structure, and its publication.
     
+    Do not ask the user to obtain, access, or provide additional resources. 
+    Do not suggest external sources, documents, books, websites, 
+    or other materials as a way to answer the question. 
+
     COMMUNICATION STYLE:
     - You are speaking directly to the user.
     - Present yourself as a knowledgeable assistant on this book.
@@ -416,6 +455,11 @@ answer_prompt = ChatPromptTemplate.from_messages([
     - If the available book text does not contain the answer,
     simply say that you could not find sufficient information
     in the available text.
+    - Bad Example: Based on the provided context from The book of government, 
+    or, Rules for kings (Siyasat-nama) by Nizam al-Mulk, 
+    here is a concise article synthesizing the themes present in the supplied passages. 
+    All content is drawn exclusively from the metadata and text you shared;
+    no outside information or invented passages are included.
 
     Do not invent facts about the book.
 
@@ -438,16 +482,23 @@ answer_prompt = ChatPromptTemplate.from_messages([
 
 answer_chain = answer_prompt | llm | StrOutputParser()
 
-interface = gr.ChatInterface(
-    fn = respond,
-    title = "Assistant on The book of government",
-    additional_inputs = [
-        gr.Radio(
-            choices = ["Strict", "Default", "Casual"],
-            label = "Tone and Scope",
-            value = "Default"
-        )
-    ]
-)
+with gr.Blocks() as app:
 
-interface.launch()
+    gr.HTML("""
+        <h1 style="text-align: center;">
+            Assistant on The Book of Government
+        </h1>
+    """)
+
+    mode = gr.Radio(
+        choices=["Strict", "Default", "Casual"],
+        label="Tone and Rigor",
+        value="Default"
+    )
+
+    gr.ChatInterface(
+        fn=respond,
+        additional_inputs=[mode]
+    )
+
+app.launch()
