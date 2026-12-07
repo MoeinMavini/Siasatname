@@ -15,12 +15,15 @@ from langgraph.config import get_stream_writer
 from pydantic import BaseModel
 from typing import Literal
 
+from dotenv import load_dotenv
 from pathlib import Path
 import gradio as gr
 import json
 import re
+import os
 
 
+#TODO Role Confusion in some continues chats, LICENSE.md
 V_DB = "Resource/VDB"
 
 # System Prompt Instructions
@@ -28,6 +31,10 @@ STRICT = "Strictly only use document provided and cite source, Use proffesional 
 DEFAULT = ""
 CASUAL = "Your answer is a casual conversion that is about the book"
 
+load_dotenv()
+
+API_KEY = os.getenv("API_KEY") # llm
+BASE_URL = os.getenv("BASE_URL") # Router
 
 class RAGState(MessagesState):
     source_documents: list
@@ -40,6 +47,9 @@ class RetrievalScope(BaseModel):
 
 
 def llm_choice(offline = True):
+    """
+    To switch between online/offline model
+    """
     llm = None
 
     if offline:
@@ -57,16 +67,20 @@ def llm_choice(offline = True):
         #model = "claude-sonnet-5-5:free",
         model = "nemotron-3.5-lightning-30b-a3b:free",
 
-        api_key="***REMOVED***",
-        base_url="***REMOVED***",
+        api_key=API_KEY,
+        base_url=BASE_URL
     )
         
-    print("Model name: ", llm.model)
+    print("Model name:", llm.model)
 
     return llm
 
 
 def make_page_documents(text_path):
+    """
+    Cut source text to page sized documents
+    """
+
     text = Path(text_path).read_text(encoding="utf-8")
     chapters = book_data["Chapters"]
     
@@ -77,6 +91,7 @@ def make_page_documents(text_path):
     current_text = []
 
     def save_page():
+        # To skip first call as pages are marked at the beginning
         if current_page is not None:
             content = "\n".join(current_text).strip()
             
@@ -94,19 +109,21 @@ def make_page_documents(text_path):
                 )
 
     for line in text.splitlines():
-        match = re.fullmatch(r"#(.*)\s*", line.strip())
+        match = re.fullmatch(r"#(.*)\s*", line.strip()) #Pages marker example in text: #12
 
         if match:
             page = match.group(1).upper()
-
+            # Some chapter numbers are roman and some numerical which are treated diffrently
             if chapters[chapter_count].keys().__contains__('Page_List'):
                 if chapters[chapter_count]['Page_List'].__contains__(page):
                     current_chapter = chapters[chapter_count]["Name"]
 
-                    if chapters[chapter_count]['Page_List'][len(chapters[chapter_count]['Page_List']) - 1] == page:
+                    if chapters[chapter_count]['Page_List'][
+                        len(chapters[chapter_count]['Page_List']) - 1] == page:
                         chapter_count += 1
 
             else:
+                # Some small chapters are in the same page and many are multiple pages long
                 if chapters[chapter_count]['Last_Page'] == int(page):
                     while chapters[chapter_count]['Last_Page'] == int(page):
                         current_chapter += chapters[chapter_count]["Name"]
@@ -162,6 +179,9 @@ def create_embedding():
 
 
 def format_docs(docs):
+    """
+    Making context machine readable
+    """
     return "\n\n".join(
         f"""
         Metadata:
@@ -179,14 +199,14 @@ def chatbot(state: RAGState):
 
     chat_history = state["messages"][:-1]
     question = state["messages"][-1].content
-    instruction = DEFAULT
+    instruction = DEFAULT # User-selected via radio button
 
     if state["mode"] == "Strict":
         instruction = STRICT
     elif state["mode"] == "Casual":
         instruction = CASUAL
 
-    scope = retrieval_classifier.invoke({
+    scope = retrieval_classifier.invoke({ # Is there pages or chapters in question
         "chat_history": chat_history,
         "question": question
     })
@@ -216,7 +236,7 @@ def chatbot(state: RAGState):
         standalone_question = question
 
     else:
-        contextualize_history = [
+        contextualize_history = [ # Standalone question is based on questions only (No ai answer)
             msg for msg in chat_history
             if isinstance(msg, HumanMessage)
         ]
@@ -270,10 +290,6 @@ def respond(message, history, request: gr.Request, mode):
         yield full_response
 
 
-def update_description(mode): #Gradio
-    return "Tone and Rigor: {}".format(mode)
-
-
 llm = llm_choice(False)
 
 with open(Path("Resource/Source/Siasatnameh_Meta.json"), "r", encoding="utf-8") as f:
@@ -300,7 +316,8 @@ builder.add_edge(START, "chatbot")
 
 graph = builder.compile(checkpointer = memory)
 
-contextualize_prompt = ChatPromptTemplate.from_messages([
+contextualize_prompt = ChatPromptTemplate.from_messages([ 
+    # Prompt for creating standalone questions form history
     ("system", """
     You are a question-rewriting component in a book RAG system.
 
@@ -355,6 +372,7 @@ contextualize_chain = (
 )
 
 retrieval_prompt = ChatPromptTemplate.from_messages([
+    # Prompt for finding whether user mentioned pages and chapters
     ("system", """
     Determine whether the user's question refers to a specific
     page or chapter of the book.
@@ -387,12 +405,13 @@ retrieval_prompt = ChatPromptTemplate.from_messages([
 
 structured_llm = llm.with_structured_output(
     RetrievalScope,
-    method = "function_calling"# Compatibility issue with diffrent models
+    method = "function_calling"# Compatibility issue with diffrent llm
     )
 
 retrieval_classifier = retrieval_prompt | structured_llm
 
 answer_prompt = ChatPromptTemplate.from_messages([
+    # Main prompt
     ("system", f"""
 
     You are an AI assistant dedicated to the book
@@ -497,8 +516,8 @@ with gr.Blocks() as app:
     )
 
     gr.ChatInterface(
-        fn=respond,
-        additional_inputs=[mode]
+        fn = respond,
+        additional_inputs = [mode]
     )
 
 app.launch()
