@@ -6,10 +6,6 @@ An AI assistant based on The Book of Government, or, Rules for Kings (Siyāsat-n
 
 ### The Book of Government
 
-rtfolio Project
-
-The Book of Government
-
 The Book of Government is an eleventh-century Persian book written by Nizam al-Mulk, a vizier of the Seljuk dynasty. He played an important role in establishing Persian forms of Islamic government and administration that would influence the region for centuries.
 
 Written as practical advice for rulers, the book discusses how a king should govern, maintain order, administer his territory, and deal with his subjects. It was commissioned by a Seljuk ruler and presented to the royal court.
