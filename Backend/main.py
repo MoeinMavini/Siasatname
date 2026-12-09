@@ -23,8 +23,8 @@ import re
 import os
 
 
-#TODO Role Confusion in some continues chats, LICENSE.md
-V_DB = "Resource/VDB"
+#TODO Role Confusion in some continues chats
+V_DB = "../Resource/VDB"
 
 # System Prompt Instructions
 STRICT = "Strictly only use document provided and cite source, Use proffesional Tone"
@@ -157,7 +157,7 @@ def create_embedding():
         print("Creating Vector Database")
 
         documents = make_page_documents(
-            "Resource/Source/Siasatnameh.txt",
+            "../Resource/Source/Siasatnameh.txt",
             )
 
         splitter = RecursiveCharacterTextSplitter(
@@ -292,7 +292,7 @@ def respond(message, history, request: gr.Request, mode):
 
 llm = llm_choice(False)
 
-with open(Path("Resource/Source/Siasatnameh_Meta.json"), "r", encoding="utf-8") as f:
+with open(Path("../Resource/Source/Siasatnameh_Meta.json"), "r", encoding="utf-8") as f:
     book_data = json.load(f)
 
 embeddings = OllamaEmbeddings(
@@ -520,4 +520,5 @@ with gr.Blocks() as app:
         additional_inputs = [mode]
     )
 
-app.launch()
+if __name__ == "__main__":
+    app.launch()
