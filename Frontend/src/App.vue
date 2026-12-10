@@ -45,6 +45,7 @@ messages.value.push(assistantMessage)
   try {
     const response = await fetch(
       'http://127.0.0.1:8000/api/chat/stream',
+      //'https://fastapi-free.chbkn.dev/api/chat/stream',
       {
         method: 'POST',
         headers: {

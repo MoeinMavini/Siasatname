@@ -1,0 +1,8 @@
+__pycache__
+venv
+.env
+memory.db
+memory.db-shm
+memory.db-war
+Resource/VDB
+Resource/Embedding
