@@ -1,0 +1,28 @@
+
+name: Deploy Frontend to Hugging Face
+
+on:
+  workflow_dispatch:
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v6
+
+      - name: Build Vue frontend
+        working-directory: Frontend
+        run: |
+          npm install
+          npm run build
+
+      - name: Deploy to Hugging Face
+        uses: huggingface/hub-sync@v0.3.0
+        with:
+          github_repo_id: ${{ github.repository }}
+          huggingface_repo_id: MoeinMavini/Siasatname
+          hf_token: ${{ secrets.HF_TOKEN }}
+          subdirectory: Frontend/dist
+          space_sdk: static
