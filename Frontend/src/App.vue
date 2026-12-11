@@ -122,63 +122,60 @@ messages.value.push(assistantMessage)
 </script>
 
 <template>
-  <main class="chat">
-    <h1 class="title">Siasatname Assistant</h1>
+  <main class="assistant">
+    <div class="chat">
+      <h1 class="title">Siasatname Assistant</h1>
 
-    <div class="chat-layout">
+      <div class="chat-layout">
 
-      <!-- Left sidebar -->
-      <aside class="mode-selector">
-        <h2>Tone and Rigor</h2>
+        <!-- Left sidebar -->
+        <aside class="mode-selector">
+          <h2>Tone and Rigor</h2>
 
-        <label>
-          <input type="radio" v-model="mode" value="strict">
-          Strict
-        </label>
+          <label>
+            <input type="radio" v-model="mode" value="strict">
+            Strict
+          </label>
 
-        <label>
-          <input type="radio" v-model="mode" value="default">
-          Default
-        </label>
+          <label>
+            <input type="radio" v-model="mode" value="default">
+            Default
+          </label>
 
-        <label>
-          <input type="radio" v-model="mode" value="casual">
-          Casual
-        </label>
-      </aside>
+          <label>
+            <input type="radio" v-model="mode" value="casual">
+            Casual
+          </label>
+        </aside>
 
-      <!-- Chat area -->
-      <section class="conversation">
-        <ElABubbleList class="messages">
-          <ElABubble
-            v-for="(message, index) in messages"
-            :key="index"
-            :content="message.content"
-            :placement="message.role === 'user' ? 'end' : 'start'"
-            :is-markdown="message.role === 'assistant'"
+        <!-- Chat area -->
+        <section class="conversation">
+          <ElABubbleList class="messages">
+            <ElABubble
+              v-for="(message, index) in messages"
+              :key="index"
+              :content="message.content"
+              :placement="message.role === 'user' ? 'end' : 'start'"
+              :is-markdown="message.role === 'assistant'"
+            />
+          </ElABubbleList>
+
+          <ElASender
+            v-model="input"
+            v-model:loading="loading"
+            placeholder="Ask me anything..."
+            @send="sendMessage"
           />
-        </ElABubbleList>
+        </section>
 
-        <ElASender
-          v-model="input"
-          v-model:loading="loading"
-          placeholder="Ask me anything..."
-          @send="sendMessage"
-        />
-      </section>
-
+      </div>
     </div>
   </main>
 </template>
 
 <style scoped>
-.chat {
+.assistant{
   width: 100%;
-  max-width: 1400px;
-  margin: 0 auto;
-  padding: 20px;
-  box-sizing: border-box;
-
   background-image:
     linear-gradient(rgba(255,255,255,0.45), rgba(255,255,255,0.45)),
     url('/seljuk-background.png');
@@ -186,6 +183,13 @@ messages.value.push(assistantMessage)
   background-size: cover;
   background-position: center;
   background-attachment: fixed;
+}
+
+.chat {
+  width: min(90%, 1600px);
+  margin: 0 auto;
+  padding: 20px;
+  box-sizing: border-box;
 }
 
 .title {
