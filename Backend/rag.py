@@ -1,4 +1,4 @@
-from langchain_ollama import ChatOllama, OllamaEmbeddings
+from langchain_ollama import ChatOllama
 from langchain_text_splitters import RecursiveCharacterTextSplitter
 from langchain_chroma import Chroma
 from langchain_openai import ChatOpenAI
@@ -19,13 +19,11 @@ from typing import Literal
 
 from dotenv import load_dotenv
 from pathlib import Path
-import gradio as gr
 import json
 import re
 import os
 
 
-#TODO Role Confusion in some continues chats
 V_DB = "./Resource/VDB"
 
 # System Prompt Instructions
@@ -202,7 +200,7 @@ def chatbot(state: RAGState):
     chat_history = state["messages"][:-1]
     question = state["messages"][-1].content
     instruction = DEFAULT # User-selected via radio button
-
+    
     if state["mode"] == "Strict":
         instruction = STRICT
     elif state["mode"] == "Casual":
@@ -269,29 +267,6 @@ def chatbot(state: RAGState):
     }
 
 
-def respond(message, history, request: gr.Request, mode):
-    
-    config = {
-        "configurable": {
-            "thread_id": request.session_hash
-        }
-    }
-
-    full_response = ""
-
-    for chunk in graph.stream(
-        {
-            "messages": [HumanMessage(content = message)],
-            "mode": mode},
-        config = config,
-        stream_mode="custom"
-    ):
-
-        full_response += chunk
-
-        yield full_response
-
-
 llm = llm_choice(False)
 
 with open(Path("./Resource/Source/Siasatnameh_Meta.json"), "r", encoding="utf-8") as f:
@@ -308,8 +283,6 @@ vectorstore = Chroma(
 )
 
 #create_embedding()
-
-
 
 memory = InMemorySaver()
 
@@ -506,24 +479,3 @@ answer_prompt = ChatPromptTemplate.from_messages([
 
 answer_chain = answer_prompt | llm | StrOutputParser()
 
-with gr.Blocks() as app:
-
-    gr.HTML("""
-        <h1 style="text-align: center;">
-            Assistant on The Book of Government
-        </h1>
-    """)
-
-    mode = gr.Radio(
-        choices=["Strict", "Default", "Casual"],
-        label="Tone and Rigor",
-        value="Default"
-    )
-
-    gr.ChatInterface(
-        fn = respond,
-        additional_inputs = [mode]
-    )
-
-if __name__ == "__main__":
-    app.launch()

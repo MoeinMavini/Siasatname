@@ -28,6 +28,14 @@ Written as practical advice for rulers, the book discusses how a king should gov
 
     `python main.py`
 
+## TODO
+
+- Good title for TODO here :)
+- Role Confusion in some continues chats
+- Assistant modes are not implemnted, with radio buttons
+- Review frontend
+- Vues welcome projects has files in system
+
 ## License
 
 This project is licensed under the MIT License - see the [License](LICENSE.md) file for details.

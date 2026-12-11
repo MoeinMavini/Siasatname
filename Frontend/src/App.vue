@@ -17,7 +17,7 @@ const messages = ref([
 const input = ref('')
 const loading = ref(false)
 const threadId = crypto.randomUUID()
-
+const mode = ref('default')
 
 async function sendMessage(content) {
   const message = new DOMParser()
@@ -44,8 +44,8 @@ messages.value.push(assistantMessage)
 
   try {
     const response = await fetch(
-      //'http://127.0.0.1:8000/api/chat/stream',
-      'https://fastapi-free.chbkn.dev/api/chat/stream',
+      'http://127.0.0.1:8000/api/chat/stream',
+      //'https://fastapi-free.chbkn.dev/api/chat/stream',
       {
         method: 'POST',
         headers: {
@@ -53,7 +53,8 @@ messages.value.push(assistantMessage)
         },
         body: JSON.stringify({
           message: message,
-          thread_id: threadId
+          thread_id: threadId,
+          mode: mode.value
         })
       }
     )
@@ -122,39 +123,128 @@ messages.value.push(assistantMessage)
 
 <template>
   <main class="chat">
-    <h1>My AI Assistant</h1>
+    <h1 class="title">Siasatname Assistant</h1>
 
-    <ElABubbleList class="messages">
-      <ElABubble
-        v-for="(message, index) in messages"
-        :key="index"
-        :content="message.content"
-        :placement="message.role === 'user' ? 'end' : 'start'"
-        :is-markdown="message.role === 'assistant'"
-      />
-    </ElABubbleList>
+    <div class="chat-layout">
 
-    <ElASender
-      v-model="input"
-      v-model:loading="loading"
-      placeholder="Ask me anything..."
-      @send="sendMessage"
-    />
+      <!-- Left sidebar -->
+      <aside class="mode-selector">
+        <h2>Tone and Rigor</h2>
+
+        <label>
+          <input type="radio" v-model="mode" value="strict">
+          Strict
+        </label>
+
+        <label>
+          <input type="radio" v-model="mode" value="default">
+          Default
+        </label>
+
+        <label>
+          <input type="radio" v-model="mode" value="casual">
+          Casual
+        </label>
+      </aside>
+
+      <!-- Chat area -->
+      <section class="conversation">
+        <ElABubbleList class="messages">
+          <ElABubble
+            v-for="(message, index) in messages"
+            :key="index"
+            :content="message.content"
+            :placement="message.role === 'user' ? 'end' : 'start'"
+            :is-markdown="message.role === 'assistant'"
+          />
+        </ElABubbleList>
+
+        <ElASender
+          v-model="input"
+          v-model:loading="loading"
+          placeholder="Ask me anything..."
+          @send="sendMessage"
+        />
+      </section>
+
+    </div>
   </main>
 </template>
 
 <style scoped>
 .chat {
-  max-width: 850px;
-  height: 90vh;
-  margin: 20px auto;
+  width: 100%;
+  max-width: 1400px;
+  margin: 0 auto;
   padding: 20px;
+  box-sizing: border-box;
+
+  background-image:
+    linear-gradient(rgba(255,255,255,0.45), rgba(255,255,255,0.45)),
+    url('/seljuk-background.png');
+
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+}
+
+.title {
+  text-align: center;
+}
+
+.chat-layout {
+  display: grid;
+  grid-template-columns: 180px minmax(0, 1fr);
+  gap: 24px;
+  min-height: 75vh;
+}
+
+.mode-selector {
   display: flex;
   flex-direction: column;
+  gap: 20px;
+  padding: 15px;
+  border-right: 1px solid #ddd;
+}
+
+.mode-selector h2 {
+  font-size: 16px;
+  margin: 0;
+}
+
+.mode-selector label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+}
+
+.conversation {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
 }
 
 .messages {
   flex: 1;
-  min-height: 0;
+  min-height: 400px;
+  overflow-y: auto;
+}
+
+@media (max-width: 650px) {
+  .chat-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .mode-selector {
+    flex-direction: row;
+    flex-wrap: wrap;
+    border-right: none;
+    border-bottom: 1px solid #ddd;
+  }
+
+  .mode-selector h2 {
+    width: 100%;
+  }
 }
 </style>

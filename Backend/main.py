@@ -4,7 +4,7 @@ import json
 from fastapi.responses import StreamingResponse
 
 from fastapi.middleware.cors import CORSMiddleware
-from fastapi import HTTPException, FastAPI
+from fastapi import FastAPI
 from pydantic import BaseModel
 
 from langchain_core.messages import HumanMessage
@@ -24,7 +24,7 @@ app.add_middleware(
     CORSMiddleware,
     allow_origins=[
         "http://localhost:5173",
-        "http://127.0.0.1:5173",
+        #"https://moeinmavini-siasatname.static.hf.space"
     ],
     allow_credentials=True,
     allow_methods=["*"],
@@ -34,36 +34,6 @@ app.add_middleware(
 @app.get("/health")
 def health():
     return {"status": "ok"}
-
-@app.post("/api/chat")
-def chat(request: ChatRequest):
-    try:
-        result = graph.invoke(
-            {
-                "messages": [
-                    {
-                        "role": "user",
-                        "content": request.message
-                    }
-                ]
-            },
-            config={
-                "configurable": {
-                    "thread_id": request.thread_id
-                }
-            }
-        )
-
-        answer = result["messages"][-1].content
-
-        return {"answer": answer}
-
-    except Exception:
-        logging.exception("RAG request failed")
-        raise HTTPException(
-            status_code=500,
-            detail="The assistant encountered an error."
-        )
 
 
 @app.post("/api/chat/stream")
@@ -80,7 +50,8 @@ def chat_stream(request: ChatRequest):
                 },
                 config={
                     "configurable": {
-                        "thread_id": request.thread_id
+                        "thread_id": request.thread_id,
+                        "mode": request.mode
                     }
                 },
                 stream_mode="custom"
