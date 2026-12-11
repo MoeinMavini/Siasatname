@@ -23,8 +23,8 @@ app = FastAPI()
 app.add_middleware(
     CORSMiddleware,
     allow_origins=[
-        "http://localhost:5173",
-        #"https://moeinmavini-siasatname.static.hf.space"
+        #"http://localhost:5173",
+        "https://moeinmavini-siasatname.static.hf.space"
     ],
     allow_credentials=True,
     allow_methods=["*"],
