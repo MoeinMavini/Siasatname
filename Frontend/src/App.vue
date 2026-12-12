@@ -10,14 +10,14 @@ import {
 const messages = ref([
   {
     role: 'assistant',
-    content: 'Hello! How can I help you today?'
+    content: 'Welcome! Explore the book of Siyāsat-nāma'
   }
 ])
 
 const input = ref('')
 const loading = ref(false)
 const threadId = crypto.randomUUID()
-const mode = ref('default')
+const mode = ref('default')// Assistant Mode
 
 async function sendMessage(content) {
   const message = new DOMParser()
@@ -45,7 +45,7 @@ messages.value.push(assistantMessage)
   try {
     const response = await fetch(
       //'http://127.0.0.1:8000/api/chat/stream',
-      'https://fastapi-free.chbkn.dev/api/chat/stream',
+      'https://fastapi.chbkn.dev/api/chat/stream',
       {
         method: 'POST',
         headers: {
@@ -124,7 +124,7 @@ messages.value.push(assistantMessage)
 <template>
   <main class="assistant">
     <div class="chat">
-      <h1 class="title">Siasatname Assistant</h1>
+      <h1 class="title">Assistant on The Book of Kings</h1>
 
       <div class="chat-layout">
 
@@ -163,7 +163,7 @@ messages.value.push(assistantMessage)
           <ElASender
             v-model="input"
             v-model:loading="loading"
-            placeholder="Ask me anything..."
+            placeholder="Question..."
             @send="sendMessage"
           />
         </section>

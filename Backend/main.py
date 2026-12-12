@@ -1,22 +1,21 @@
-import logging
-
-import json
 from fastapi.responses import StreamingResponse
-
 from fastapi.middleware.cors import CORSMiddleware
+
 from fastapi import FastAPI
+
 from pydantic import BaseModel
 
 from langchain_core.messages import HumanMessage
 
-# Import your compiled LangGraph application
 from rag import graph
 
+import logging
+import json
 
 class ChatRequest(BaseModel):
     message: str
     thread_id: str
-    mode: str = "Default"
+    mode: str = "Default" # Assistant Tone
 
 app = FastAPI()
 
@@ -43,15 +42,12 @@ def chat_stream(request: ChatRequest):
         try:
             for chunk in graph.stream(
                 {
-                    "messages": [
-                        HumanMessage(content=request.message)
-                    ],
+                    "messages": [HumanMessage(content=request.message)],
                     "mode": request.mode
                 },
                 config={
                     "configurable": {
                         "thread_id": request.thread_id,
-                        "mode": request.mode
                     }
                 },
                 stream_mode="custom"
