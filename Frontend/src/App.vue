@@ -1,6 +1,5 @@
-
 <script setup>
-import { ref, reactive } from 'vue'
+import { ref, reactive, watch, nextTick } from 'vue'
 import {
   ElABubble,
   ElABubbleList,
@@ -10,7 +9,7 @@ import {
 const messages = ref([
   {
     role: 'assistant',
-    content: 'Welcome! Explore the book of Siyāsat-nāma'
+    content: "Welcome! Unravel the doctrine of the Seljuk kingdom through Nizam al-Mulk's Siyāsat-nāma."
   }
 ])
 
@@ -118,13 +117,23 @@ messages.value.push(assistantMessage)
   }
 }
 
+//After assistant answers scrolls to the buttom
+watch(loading, async (isLoading, wasLoading) => {
+  if (wasLoading && !isLoading) {
+    await nextTick()
+    window.scrollTo({
+      top: document.documentElement.scrollHeight,
+      behavior: 'smooth'
+    })
+  }
+})
 
 </script>
 
 <template>
   <main class="assistant">
     <div class="chat">
-      <h1 class="title">Assistant on The Book of Kings</h1>
+      <h1>Assistant on The Book of Government</h1>
 
       <div class="chat-layout">
 
@@ -154,7 +163,7 @@ messages.value.push(assistantMessage)
             <ElABubble
               v-for="(message, index) in messages"
               :key="index"
-              :content="message.content"
+              :content="message.content || (loading && message.role === 'assistant' ? '...' : '')"
               :placement="message.role === 'user' ? 'end' : 'start'"
               :is-markdown="message.role === 'assistant'"
             />
@@ -163,7 +172,7 @@ messages.value.push(assistantMessage)
           <ElASender
             v-model="input"
             v-model:loading="loading"
-            placeholder="Question..."
+            placeholder="Ask a Question"
             @send="sendMessage"
           />
         </section>
@@ -174,26 +183,17 @@ messages.value.push(assistantMessage)
 </template>
 
 <style scoped>
-.assistant{
-  width: 100%;
-  background-image:
-    linear-gradient(rgba(255,255,255,0.45), rgba(255,255,255,0.45)),
-    url('/seljuk-background.png');
-
-  background-size: cover;
-  background-position: center;
-  background-attachment: fixed;
-}
 
 .chat {
-  width: min(90%, 1600px);
+  width: min(90%, 1250px);
   margin: 0 auto;
   padding: 20px;
   box-sizing: border-box;
 }
 
-.title {
+.chat h1{
   text-align: center;
+  padding-bottom: 1.5%;
 }
 
 .chat-layout {
@@ -205,15 +205,17 @@ messages.value.push(assistantMessage)
 
 .mode-selector {
   display: flex;
+  align-self: flex-start;
   flex-direction: column;
-  gap: 20px;
+  gap: 12px;
   padding: 15px;
-  border-right: 1px solid #ddd;
+  border-right: 1px solid var(--seljuk-heretige);
 }
 
 .mode-selector h2 {
   font-size: 16px;
   margin: 0;
+  font-weight: bold;
 }
 
 .mode-selector label {
@@ -235,6 +237,12 @@ messages.value.push(assistantMessage)
   overflow-y: auto;
 }
 
+/* Buttom that user clicks to send question*/
+:deep(.el-ai-sender__send-btn) {
+  background-color: var(--seljuk-heretige) !important;
+  border-radius: 15%;
+}
+
 @media (max-width: 650px) {
   .chat-layout {
     grid-template-columns: 1fr;
@@ -244,11 +252,14 @@ messages.value.push(assistantMessage)
     flex-direction: row;
     flex-wrap: wrap;
     border-right: none;
-    border-bottom: 1px solid #ddd;
+    border-bottom: 1px solid var(--seljuk-heretige);
   }
 
   .mode-selector h2 {
     width: 100%;
+    font-size: 16px;
+    font-weight: bold;
   }
+
 }
 </style>

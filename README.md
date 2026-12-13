@@ -54,16 +54,6 @@ Depending on your environment, you may need to adjust the following:
 
 Example questions are provided at [Questions](Questions.txt)
 
-## Known Issues and Future Improvements
-
-- Vue file has css and html, is it optimal?
-- No Background Image, Unstable
-- Description UI
-- Model practical uptime
-- UI Responsivity
-- Loading UI for answer
-- Role Confusion in some continues chats (Example not recorded)
-
 ## License
 
 This project is licensed under the MIT License - see the [License](LICENSE.md) file for details.
