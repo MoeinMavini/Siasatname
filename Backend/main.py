@@ -23,7 +23,8 @@ app.add_middleware(
     CORSMiddleware,
     allow_origins=[
         #"http://localhost:5173",
-        "https://moeinmavini-siasatname.static.hf.space"
+        "https://moeinmavini-siasatname.static.hf.space",
+        "https://huggingface.co/spaces/MoeinMavini/Siasatname"
     ],
     allow_credentials=True,
     allow_methods=["*"],

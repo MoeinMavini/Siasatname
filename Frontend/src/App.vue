@@ -261,11 +261,24 @@ watch(loading, async (isLoading, wasLoading) => {
     grid-template-columns: 1fr;
   }
 
+  .chat h1{
+  text-align: center;
+  padding-bottom: 20px;
+  }
+
+  .conversation{
+    padding-bottom: 10px;
+  }
+
   .mode-selector {
     flex-direction: row;
     flex-wrap: wrap;
+    padding: 0px;
+    padding-top: 10px;
+    padding-bottom: 10px;
     border-right: none;
     border-bottom: 1px solid var(--seljuk-heretige);
+    border-top: 1px solid var(--seljuk-heretige);
   }
 
   .mode-selector h2 {
