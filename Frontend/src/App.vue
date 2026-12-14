@@ -44,7 +44,7 @@ messages.value.push(assistantMessage)
   try {
     const response = await fetch(
       //'http://127.0.0.1:8000/api/chat/stream',
-      'https://fastapi.chbkn.dev/api/chat/stream',
+      'https://siasatname.onrender.com/api/chat/stream',
       {
         method: 'POST',
         headers: {
@@ -185,15 +185,16 @@ watch(loading, async (isLoading, wasLoading) => {
 <style scoped>
 
 .chat {
-  width: min(90%, 1250px);
+  width: min(85%, 1250px);
   margin: 0 auto;
-  padding: 20px;
+  padding-top: 20px;
+  padding-bottom: 20px;
   box-sizing: border-box;
 }
 
 .chat h1{
   text-align: center;
-  padding-bottom: 1.5%;
+  padding-bottom: 30px;
 }
 
 .chat-layout {
@@ -206,9 +207,11 @@ watch(loading, async (isLoading, wasLoading) => {
 .mode-selector {
   display: flex;
   align-self: flex-start;
+  width: fit-content;
   flex-direction: column;
+  align-items: flex-start;
   gap: 12px;
-  padding: 15px;
+  padding: 20px;
   border-right: 1px solid var(--seljuk-heretige);
 }
 
@@ -243,7 +246,17 @@ watch(loading, async (isLoading, wasLoading) => {
   border-radius: 15%;
 }
 
+:deep(.el-ai-sender__send-btn.disabled) {
+  background-color: var(--el-ai-send-btn-bg-disabled-color) !important;
+  border-radius: 15%;
+}
+
 @media (max-width: 650px) {
+  .chat{
+    padding: 4px;
+    padding-top: 15px;
+  }
+
   .chat-layout {
     grid-template-columns: 1fr;
   }

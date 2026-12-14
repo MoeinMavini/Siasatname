@@ -16,6 +16,10 @@ input[type="radio"] {
   font-weight: normal;
 }
 
+.el-ai-bubble{
+  padding-bottom: 20px;
+}
+
 /* Placeholder for user prompt */
 .el-ai-base-sender-input__editor p.is-editor-empty:first-child::before {
     color: #a0afb8 !important;

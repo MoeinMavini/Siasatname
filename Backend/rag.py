@@ -20,6 +20,8 @@ from dotenv import load_dotenv
 from pathlib import Path
 import json
 import os
+import requests
+
 
 # System Prompt Instructions
 STRICT = "Strictly only use document provided and cite source, Use proffesional Tone"
@@ -56,15 +58,40 @@ def llm_choice(offline = True):
             reasoning = False
         )
     else:
-        llm = ChatOpenAI(
-        #model = "qwen3.8-27b:free",
-        #model = "k2-horizon:free",
-        #model = "claude-sonnet-5-5:free",
-        model = "nemotron-3.5-lightning-30b-a3b:free",
+        model = "openai/gpt-6-luna-pro"
 
-        api_key=API_KEY,
-        base_url=BASE_URL
-    )
+        response = requests.post(# Check if model is available
+            BASE_URL + "/chat/completions",
+            headers={
+                "Authorization": f"Bearer {API_KEY}",
+                "Content-Type": "application/json"
+            },
+            json={
+                "model": model,
+                "messages": [
+                    {"role": "user", "content": "Reply with OK"}
+                ],
+                "max_tokens": 10
+            },
+            timeout=30
+        )
+
+        if response.status_code == 200:
+            llm = ChatOpenAI(
+            model = model,
+
+            api_key=API_KEY,
+            base_url=BASE_URL
+            )
+        else:
+            print("Model A not available, response: ", str(response))
+
+            llm = ChatOpenAI(
+                model = "openai/gpt-6-luna",
+
+                api_key=API_KEY,
+                base_url=BASE_URL
+                )
         
     print("Model name:", llm.model)
 
