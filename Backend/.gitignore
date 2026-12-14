@@ -4,5 +4,4 @@ venv
 memory.db
 memory.db-shm
 memory.db-war
-Resource/VDB
 Resource/Embedding
