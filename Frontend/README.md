@@ -1,5 +1,5 @@
 ---
-title: Siasatname
+title: Siyāsat-nāma
 emoji: 📚
 colorFrom: blue
 colorTo: indigo

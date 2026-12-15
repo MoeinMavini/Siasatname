@@ -19,19 +19,19 @@ def make_page_documents(text_path):
     text = Path(text_path).read_text(encoding="utf-8")
     
     documents = []
-    current_page = None
-    current_chapter = ''
+    page = None
+    current_chapter = []
     chapter_count = 0
     current_text = []
 
     def save_page():
         # To skip first call as pages are marked at the beginning
-        if current_page is not None:
+        if page is not None:
             content = "\n".join(current_text).strip()
-            
+
             if content:
                 metadata = {
-                    "Page": current_page,
+                    "Page": page,
                     "Chapter": current_chapter
                 }
 
@@ -50,7 +50,7 @@ def make_page_documents(text_path):
             # Some chapter numbers are roman and some numerical which are treated diffrently
             if chapters[chapter_count].keys().__contains__('Page_List'):
                 if chapters[chapter_count]['Page_List'].__contains__(page):
-                    current_chapter = chapters[chapter_count]["Name"]
+                    current_chapter.append(chapters[chapter_count]["Name"])
 
                     if chapters[chapter_count]['Page_List'][
                         len(chapters[chapter_count]['Page_List']) - 1] == page:
@@ -60,8 +60,7 @@ def make_page_documents(text_path):
                 # Some small chapters are in the same page and many are multiple pages long
                 if chapters[chapter_count]['Last_Page'] == int(page):
                     while chapters[chapter_count]['Last_Page'] == int(page):
-                        current_chapter += chapters[chapter_count]["Name"]
-                        current_chapter += ", "
+                        current_chapter.append(chapters[chapter_count]["Name"])
 
                         if int(page) == 252:
                             break
@@ -70,18 +69,15 @@ def make_page_documents(text_path):
                         
 
                 if chapters[chapter_count]['First_Page'] <= int(page):
-                    current_chapter += chapters[chapter_count]["Name"]
+                    current_chapter.append(chapters[chapter_count]["Name"])
 
             save_page()
 
-            current_chapter = ''
-            current_page = page
+            current_chapter = []
             current_text = []
 
-        elif current_page is not None:
+        elif page is not None:
             current_text.append(line)
-
-    save_page()
 
     return documents
 

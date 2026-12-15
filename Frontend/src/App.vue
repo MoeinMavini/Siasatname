@@ -184,11 +184,15 @@ watch(loading, async (isLoading, wasLoading) => {
 
 <style scoped>
 
+.assistant{
+  background-color: var(--vt-c-white);
+}
+
 .chat {
   width: min(85%, 1250px);
   margin: 0 auto;
   padding-top: 20px;
-  padding-bottom: 20px;
+  padding-bottom: 50px;
   box-sizing: border-box;
 }
 
@@ -240,7 +244,18 @@ watch(loading, async (isLoading, wasLoading) => {
   overflow-y: auto;
 }
 
-/* Buttom that user clicks to send question*/
+.el-ai-sender{
+  position: fixed;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: min(65%, 1110px);
+  padding: 14px;
+  box-sizing: border-box;
+  background-color: var(--vt-c-white);
+  border-radius: 7px;
+}
+
 :deep(.el-ai-sender__send-btn) {
   background-color: var(--seljuk-heretige) !important;
   border-radius: 15%;
@@ -267,7 +282,11 @@ watch(loading, async (isLoading, wasLoading) => {
   }
 
   .conversation{
-    padding-bottom: 10px;
+    padding-bottom: 40px;
+  }
+
+  .el-ai-sender{
+  width: 90%;
   }
 
   .mode-selector {

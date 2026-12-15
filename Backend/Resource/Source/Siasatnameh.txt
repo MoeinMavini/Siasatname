@@ -1,4 +1,3 @@
-#Cover
 Copy Right
 
 This work is in the Public Domain, meaning 
@@ -19,7 +18,7 @@ or used commercially. The images are provided
 for educational, scholarly, non-commercial 
 purposes. 
 
-#III
+#Cover
 No part of this book may be reproduced 
 İn any form without permission from 
 the publisher, except for the quotation 
@@ -31,7 +30,7 @@ Translation Series of the United Nations
 Educational, Scientific and Cultural 
 Organization (UNESCO) 
 
-#VII
+#III
 INTRODUCTION
 
 Tue author of the present work, Nizim al-Mulk, was for over 
@@ -67,7 +66,7 @@ the only governmental task that mattered to them, namely that of
 collecting revenue. 
 
 These dihgāns may have been more literate than persons carrying
-#VIII
+#VII
 out similar duties in other countries at the time, but it is hardly to be 
 expected that they were more considerate to the humble folk under 
 their screw. After years of ill-treatment and extortion, the complaints 
@@ -97,7 +96,7 @@ style of the original Persian.
 REUBEN LEVY 
 
 
-#IX
+#VIII
 TRANSLATOR’S NOTES
 
 THIS translation has been made from a revised Persian text, edited 
@@ -144,7 +143,7 @@ in Persia.
 “Abbas Iqbal, 1320/1942 
 This is an edition for students made from a comparison of the 
 texts of Schefer and Khalkhali.
-#X
+#IX
 Murtadā Mudarrisī Chahārdihī, 1334/1955 
 
 A reprint of Schefer’s text with some corrections and notes 
@@ -195,7 +194,7 @@ Old Series XIV. 2.
 
 Turkestan down to the Mongol Invasion, by W. Barthold. Gibb 
 Memorial, New Series V.
-#XI
+#X
 Reference is also made in the footnotes to an important historical 
 work in Persian: 
 Rahat as Sudūr of ar Rawandi, edited by Muhammad Iqbal. 
@@ -215,7 +214,7 @@ To avoid interrupting the text, diacritical marks have been omitted
 throughout. However, all names have been shown fully pointed in 
 the index. 
 
-#1
+#XI
 PROLOGUE
 
 1. Thanks and praise be to God (to Him be power and glory) 
@@ -243,7 +242,7 @@ further what have been the laws and customs of past kings, make
 a digest of them and present them for our judgment; we shall then 
 reflect upon them, so that hereafter affairs religious and worldly may 
 proceed in accordance with their proper rules, every duty may be
-#2
+#1
 correctly discharged, and all wrong practices may be discontinued; 
 for since God (be He exalted) has given us His consummate grace, 
 and bestowed the world upon us and subdued all our enemies, 
@@ -275,7 +274,7 @@ administering taxes, transacting business and settling the affairs of
 the people and the army will be clear to him; and nothing in the 
 whole realm whether great or small, far or near, will remain concealed 
 (if Allah wills—be He exalted).
-#6
+#2
 5. First of all Nizam al Mulk composed this book ex tempore 
 in thirty-nine chapters and delivered it [to Sultan Malikshah]. Then 
 he revised it, and because of the anxiety that was in his mind on 
@@ -289,7 +288,7 @@ strength from the everlasting reign of The Master of the World (may
 God Almighty preserve this dynasty in perpetuity until the 
 resurrection—through His grace and favour). 
 
-#9
+#6
 Chapter 1, On the turn of Fortune’s wheel and in praise of The Master of the 
 World—may Allab confirm bis sovereignty
 
@@ -324,7 +323,7 @@ and power, and according to his deserts The Truth bestows
 good fortune upon him and gives him wit and wisdom, wherewith 
 he may employ his subordinates every one according to his merits 
 and confer upon each a dignity and a station proportionate to his
-#10
+#9
 powers. He selects ministers and their functionaries from among the 
 people, and giving a rank and post to each, he relies upon them for 
 the efficient conduct of affairs spiritual and temporal. If his subjects 
@@ -362,7 +361,7 @@ as had been lacking in the princes of the world before him, and
 endowed him with all that is needful for a king—such as a comely 
 appearance, a kindly disposition, integrity, manliness, bravery, 
 horsemanship, knowledge, [skill in] the use of various kinds of arms
-#11
+#10
 and accomplishment in several arts, pity and mercy upon the 
 creatures of God, [strictness in] the performance of vows and pro- 
 mises, sound faith and true belief, devotion to the worship of God 
@@ -401,7 +400,7 @@ ing every principle which kings have followed in the past but now
 do not observe, whether praiseworthy or unpraiseworthy, whatever 
 came to the mind of his humble servant that he had seen, learnt, 
 read or heard, was written down, and The Sublime Command was
-#12
+#11
 fulfilled; these few chapters were composed in the manner of an 
 epitome, and what was proper to each chapter was mentioned in 
 that chapter in a simple style, by the grace of Allah. 
@@ -435,7 +434,7 @@ command over God’s creatures, his hands will be bound; if he has
 been just, his justice will loose his hands and send him to paradise; 
 but if he has been unjust, his injustice will cast him into hell as he 
 is, with his hands bound in chains. 
-#13
+#12
 4. There is also a tradition that on resurrection day whoever had 
 any command in this world over God’s creatures, even over the 
 inhabitants of his own house or over his own underlings, will be 
@@ -469,7 +468,7 @@ so that the blessings resulting from those actions may come about in
 the time of his rule, if Allah wills. 
 
 
-#14
+#13
 Chapter 3, On holding court for the redress of wrongs and practising 
 justice and virtue
 
@@ -509,7 +508,7 @@ he gave them justice.
 Men have taken all this care so that they may not be found ignorant 
 when they have to give their answer in the next world.
 
-#15
+#14
 The story of The Just Amir and the Saffarids 
 
 4. One of the kings of the Samanid line was called Isma‘il ibn 
@@ -546,7 +545,7 @@ he turns not. At all events he has some evil design in his heart and
 I think he has sworn allegiance to the Batinis; he will not reveal it 
 until he arrives here. We must not neglect to take precautions against 
 him; what is the best way to deal with this matter?”
-#16
+#15
 They settled on the following plan: that the caliph would not 
 stay in the city, but go into the open country and pitch camp, and 
 the nobles of Baghdad and all of his retinue would be with him; 
@@ -586,7 +585,7 @@ army-commanders of Khurasan.
 8. When the caliph heard the words of the chiefs of Ya'gub's 
 army on this wise, he was glad. The next day in a bold spirit he sent 
 a message to Ya‘qub, saying, “Now that you have openly displayed
-#17
+#16
 your ingratitude and have made an agreement with my adversary, 
 the sword is betwixt me and you; I am not afraid because my forces 
 are few and yours are many. God (to Him be power and glory) is 
@@ -625,7 +624,7 @@ life, we shall wield the sword on your behalf.’
 
 11. When the caliph had thus acquired strength he ordered his 
 total forces to make an assault. Ya‘qub ibn Laith was defeated in
-#18
+#17
 the first charge, and took to Aight in the direction of Khuzistan. His 
 treasury, stores and camp were all plundered, and the caliph’s troops 
 became rich with the spoil. When he reached Khuzistan he sent 
@@ -663,7 +662,7 @@ ance from my father, nor did I get it from you. I shall not rest until
 I have sent your head to Mahdiyya and destroyed your family. 
 Either I shall do as I say or I shall go back even to my barley-bread, 
 fish and leeks. Behold I have opened the doors of my treasuries and
-#19
+#18
 summoned my troops; and I am coming in the tracks of the bearer of 
 this message.’ He despatched the courier. The caliph then sent many 
 couriers and letters but he refused to abandon his project. He 
@@ -704,7 +703,7 @@ counted them with the tip of his whip. They amounted to 2,000
 horsemen; one in two had a shield, out of twenty men one had a coat 
 of mail, and of every fifty men one had a lance; and there were 
 men who, for lack of a mount, were carrying their coats of mail 
-#20
+#19
 themselves, tied on to saddle-straps. Then he moved off from Amuy 
 [Amul] and came to the city of Marv. 
 
@@ -745,7 +744,7 @@ wonders of the world.
 19. In connection with the amir Isma‘il and “Amr ibn Laith, 
 even more remarkable than these two events is the fact that when 
 “Amr was captured, the amir Isma 'il turned to the nobles and chiefs
-#21
+#20
 of his army and said, “God granted me this success, and to no one 
 am I indebted for this favour except to God (His name be 
 magnified).’ Then he said, "Know that this “Amr ibn Laith was a 
@@ -785,7 +784,7 @@ and placed the treasure-list in front of Isma‘il, he turned towards the
 nobles and said, “This “Amr ibn Laith is so cunning that he thinks 
 he can escape from our cunning hands and catch us in the traps and 
 snares of eternal ruin.’ He picked up the treasure-list and threw it in 
-#22
+#21
 front of the confidant, saying, "Take this treasure-list back to him and 
 say: You with your wiles think you can escape from everything. 
 Whence fell treasure to you and your brother, for your father was a 
@@ -827,7 +826,7 @@ here. And all this care has been taken for the sake of the answer in
 the next world. 
 
 
-#23
+#22
 Chapter 4, Concerning tax-collectors and constant enquiry into the 
 affairs of wazirs
 
@@ -865,7 +864,7 @@ will then take warning and give up practising extortion.
 and confidants, especially the wazir, to see if he is fulfilling his 
 function properly or not, for the good or ill of king and kingdom 
 depends on him. When the wazir is of good character and sound 
-#24
+#23
 judgment, the kingdom is prosperous, the army and peasantry are 
 contented, peaceful and well supplied, and the king is free from 
 anxiety. But when the wazir is bad, irreparable harm is done to the 
@@ -906,7 +905,7 @@ anything for fear of the wazir. All day and all night Bahram Gur
 was in meditation; he could not think what was the cause of the 
 trouble. The next day at crack of dawn, worried and alone, he 
 mounted his horse and set out into the desert. Deep in thought he
-#25
+#24
 went along until the day was high. He travelled a distance of seven 
 farsangs without being aware of it. Heat and thirst prevailed over 
 him, and he needed a drink of water. He surveyed the open country; 
@@ -946,7 +945,7 @@ he went into a corner and slept. The wolf ran into the midst of the
 flock. She seized one sheep, tore it to pieces and ate it; and the dog 
 never made a sound. When I saw this commerce of wolf and dog, 
 I realized and knew that the ruin of my affairs was due to the
-#26
+#25
 waywardness of the dog. So I caught him and hanged him on the 
 gibbet because of his treachery.’ 
 
@@ -985,7 +984,7 @@ but if his behaviour has been otherwise, we will punish him.’
 the nobles in attendance and the wazir sitting in his usual place, 
 Bahram Gur turned towards him and said, "What is this confusion 
 which you have spread abroad in the kingdom? You have failed
-#27
+#26
 to keep the troops supplied and you have ruined the peasants. We 
 commanded you to provide the people’s subsistence in due time, 
 continually to promote the prosperity of the country, and to take 
@@ -1026,7 +1025,7 @@ a certificate; and it is five years today that I have been in prison.
 14. Another said: I am a merchant, and it is my occupation to 
 travel on sea and land. I have only a small amount of capital, and 
 such choice things as I find in one city, I buy and take to the next
-#28
+#27
 city to sell them; I am content with a minimum of profit. Perchance 
 I had a pearl necklace; when I came to this city I put it up for sale. 
 Information reached the king’s wazir; he sent someone and sum- 
@@ -1067,7 +1066,7 @@ undergoing the ordeal of incarceration.
 served the king’s father and campaigned with him; and for so many 
 years I have been serving Your Majesty. I have a small salary from 
 the government; last year nothing was paid to me, and this year
-#29
+#28
 I applied to the wazir and said, ‘I am a family man and last year my 
 salary was not paid. Please pay it this year, so that I may use some of 
 it for [paying back] loans and spend the rest on my subsistence.’ 
@@ -1107,7 +1106,7 @@ he said to himself, “The corruption which this man has wrought
 in the country seems to be beyond description; the defiance which he 
 has displayed towards God and the creatures of God (be He 
 exalted) and against me is too great to be imagined. I must look
-#30
+#29
 deeper into this affair.” He ordered men to go to the house of Rast- 
 ravishn and bring his files of papers and seal up all the doors of the 
 house. Trusted men went and did this. They brought the files and 
@@ -1147,7 +1146,7 @@ is the punishment for a man who plots against the king, associates
 with his enemies, prefers treachery to loyalty, oppresses the people, 
 and defies his God and his sovereign.’ 
 
-#31
+#30
 21. On the infliction of this punishment all malefactors became 
 afraid of King Bahram. He removed from office all whom Rast- 
 ravishn had employed, and never engaged them again; and he 
@@ -1188,7 +1187,7 @@ went to the court of King Bahram. Now Bahram Gur had told the
 chamberlains and courtiers, ‘When such-and-such a man comes to 
 the court, and you see my arrow in his hand, bring him quickly to me.’ 
 
-#32
+#31
 23. When the chamberlains saw him with that arrow, they called 
 him and said, "O noble sir, where have you been? We have been 
 expecting you for several days. Sit here and we will take you to the 
@@ -1231,7 +1230,7 @@ one of those who ply their pens in the public service, do not employ
 that person again because he will combine with your enemies and 
 strive for your destruction.’ 
 
-#33
+#32
 28. Parviz the king thus said, “There are four groups of men 
 whose sins a king should not overlook—firstly those who aim at his 
 kingdom, secondly those who have designs on his haram, thirdly 
@@ -1263,7 +1262,7 @@ king is to other peasants [not on feudal lands]. In this way the
 peasants will be contented and the king will be secure from punish- 
 ment and torment in the world to come. 
 
-#34
+#33
 The story of The Just King 
 2. They say that when Qubad the king died Nushirwan (The 
 Just), who was his son, succeeded to the throne; he was only 
@@ -1301,7 +1300,7 @@ and officials were still practising their wonted oppression, and com-
 plainants were clamouring at the king’s threshold. Nushirwan The 
 Just held court for the redress of wrongs and summoned all the 
 nobles; he sat upon the throne and first gave thanks to God; then 
-#35
+#34
 he said, “You know that God (to Him be power and glory) has 
 granted me this kingdom; furthermore I inherited it from my father; 
 and thirdly my uncle rebelled against me and I did battle with him 
@@ -1341,7 +1340,7 @@ civility. So five years passed.
 wealthy and affluent, whom Nushirwan The Just had made governor 
 of Adharbaygan; in all the kingdom there was no more powerful 
 commander, and nobody could match him in arms, horses and
-#36 
+#35
 other paraphernalia. This man was seized with the desire to build 
 a mansion and a garden in the city where he was stationed; in the 
 environs of the city there was a piece of land belonging to an old 
@@ -1380,7 +1379,7 @@ If she spoke to his retainers or companions or chamberlains, they
 said, "Very well; we will speak to him about it” But nobody ever 
 did so. Two years passed after this. 
 
-#37
+#36
 6. The wretched old woman was reduced to extreme destitution; 
 she found no justice and gave up hope of ever getting it from the 
 man. She said to herself, “How long shall I hammer cold iron? 
@@ -1419,7 +1418,7 @@ to her, ‘Do not worry any more; up to now this has been your affair;
 now that we know about it, it has become our responsibility. We 
 shall satisfy your want; then we shall send you home. Rest a few 
 days here as you have come a long way.’ He looked round and saw
-#38
+#37
 one of his grooms coming along mounted on a riding-mule; he said, 
 “Dismount and set this woman on your mule; take her to a village, 
 hand her over to the headman and tell him to look after her; then 
@@ -1459,7 +1458,7 @@ out letting anyone know why I sent you.’ The page said, "I will
 obey your command.” 
 
 9. The next day Nushirwan did thus. The page departed and 
-#39
+#38
 went to that city. He stayed there twenty days, enquiring about 
 the old woman from everyone he talked to. They all said, "That old 
 woman was of good family and gentle manners; formerly we used 
@@ -1499,7 +1498,7 @@ the chamberlain did as Nushirwan had ordered. Nushirwan
 appeared and gave audience. After some time he turned to the nobles 
 and priests and said, ‘I wish to ask you something; answer me truth- 
 fully according to your lights and judgment.’ They said, “We will
-#40
+#39
 obey.’ He said, “This man (of such-and-such a name) who is the 
 army-commander of Adharbaygan, how great is his wealth in gold 
 coin?’ They said, “He probably has 2,000,000 dinars which he does 
@@ -1538,7 +1537,7 @@ baygan he said, “O page, why did I send you to Adharbaygan?”
 He said, “To investigate the case of this old woman and her com- 
 plaint, and to bring Your Majesty a true and exact report.’ Then 
 Nushirwan said to the nobles, “So that you may know that I have 
-#41
+#40
 not inflicted this punishment wantonly, [I warn you that] hereafter 
 I shall not deal with oppressors except by the sword; I shall protect 
 «the ewes and lambs from the wolves, I shall restrain grasping hands, 
@@ -1577,7 +1576,7 @@ harmed in drunkenness and sobriety; we must all stand together in
 this and satisfy our creditors before anyone goes to the court and 
 complains against us.’ So they all set to and politely summoned 
 their creditors or called at their houses and satisfied every one either
-#42
+#41
 with apologies or indemnities; they also took signed statements to 
 the effect that so-and-so had received satisfaction from so-and-so and 
 had no further claim upon him. By this single exercise of his 
@@ -1617,7 +1616,7 @@ asked, they soon went back and informed the king. Nushirwan
 said, ‘Did I not tell you this ass had come to seek redress? Look 
 after it well tonight and tomorrow bring the washerman to me to- 
 gether with four headmen from his quarter, and I will deal with
-#43
+#42
 him as necessary.” The next day the servants did so; they brought 
 the ass and the washerman together with four headmen in front 
 of Nushirwan at the time of audience; Nushirwan said to the 
@@ -1652,7 +1651,7 @@ are not so, should be dismissed, and worthy persons installed in their
 place. Let each one be paid salary and allowances according to merit, 
 so that he will have no excuse for dishonesty. This is a most im- 
 portant and delicate matter, because they have power over the lives
-#44
+#43
 and property of Muslims. If any judge signs an order or records a 
 sentence capriciously or out of avarice or malice, the other judges 
 must inform the king of this wrong sentence, and that judge must 
@@ -1691,7 +1690,7 @@ would be dealt with first.
 
 3. Then the king would say to the mabad, “İn the eyes of God (be 
 He exalted) there is no sin greater than a king’s sin. The right way 
-#45
+#44
 for a king to acknowledge God’s grace is by looking after his 
 subjects, giving them justice, and preserving them from oppressors. 
 When a king is a tyrant all his courtiers begin to practise tyranny; 
@@ -1730,7 +1729,7 @@ He got up and gently approaching the horse, caught it by the mane.
 He stroked the horse’s head and patted its back. The horse never 
 moved, but remained quiet. Yazdijird called for saddle and bridle; 
 he bridled the horse and after putting on the saddle and making
-#46
+#45
 the girth tight, he came to the hind quarters to pass the crupper 
 under its tail. Suddenly the horse kicked him right upon the heart 
 and killed him on the spot. Then it bolted out of the door before 
@@ -1770,7 +1769,7 @@ In every city an inspector must be appointed whose duty is to
 check scales and prices and to see that business is carried on in an 
 orderly and upright manner. He must take particular care in regard 
 to goods which are brought from outlying districts and sold in the 
-#47
+#46
 bazaars to see that there is no fraud or dishonesty, that weights are 
 kept true, and that moral and religious principles are observed. 
 His hand must be strengthened by the king and other officers, for 
@@ -1810,7 +1809,7 @@ ed his horse and with a great crowd of retainers, pages and servants
 set out for his house. 
 
 8. It chanced that in the middle of the bazaar the inspector
-#48
+#47
 appeared with a hundred men, mounted and on foot; when he saw 
 “Ali Nushtgin in such a drunken state he ordered his men to drag 
 him off his horse. Then he dismounted himself and with his own 
@@ -1853,7 +1852,7 @@ By evening prayer there were fifty maunds of bread left over in every
 shop and not enough customers to buy it all. 
 
 
-#49
+#48
 Chapter 7, On obtaining information about the conduct of tax-collectors,
 judges, perfects of police and mayors, and keeping them in check
 
@@ -1887,7 +1886,7 @@ of his high rank was an extremely virtuous man. When Abu "Ali
 Daggag knelt in front of him, Abu "Ali Ilyas said, "Give me good 
 counsel.’ He said, “O amir, I will ask you a question; will you answer 
 me frankly?’ He said, ‘I will.’ He said, “Tell me, which do you love 
-#50
+#49
 more, your gold or your enemy?’ He said, "My gold.’ He said, "Then 
 how is it that that which you love more, you will leave behind you, 
 and your enemy whom you love not, you will take with you to the 
@@ -1926,7 +1925,7 @@ and many noble works and great victories sprang from his hands;
 he went to Somnat and broke the idol and brought it back; he went 
 as far as Samarqand and came also to ‘Iraq. Then one day he said 
 to Ahmad ibn Hasan, ‘Since I renounced gold, both worlds came
-#51
+#50
 into my hand, and when I repudiated worldly things, I became 
 beloved of both worlds.’ 
 
@@ -1964,7 +1963,7 @@ men who being without self-interest, will on every occasion report
 on matters truthfully, as The Commander of the Faithful al 
 Mu “tasim did at Baghdad. 
 
-#52
+#51
 The story of the Turkish amir and the severity of al Mu‘tasim 
 
 9. And that was on this wise. Of the “Abbasid caliphs none had 
@@ -2003,7 +2002,7 @@ not discard ceremony and let me do something for you; I want you
 to regard this house as your own and treat me as a friend and brother.’ 
 The man bowed at each thing the amir said; while the steward kept 
 saying, It is so—a hundred times so.’ After some time trays of food
-#53
+#52
 were brought in; the amir seated the man next to himself and was 
 assiduous in his attentions, constantly plying him with titbits. 
 
@@ -2043,7 +2042,7 @@ a receipt.
 12. Ten days after the expiry of the term the man went to call 
 on the amir. Verbally he made no request; he said to himself, 
 “When the amir sees me, he will know that I have come for the
-#54
+#53
 money. He continued to visit the amir in this way until it was two 
 months after the agreed date, and he had seen the amir ten times. The 
 amir appeared not to understand that the man wanted anything or 
@@ -2079,7 +2078,7 @@ my prayer and restore me to my rights; extract justice from this
 oppressor.’ Now it chanced that a dervish was sitting in the mosque 
 and heard his wailing and moaning. His heart was moved to 
 sympathy; when the man had finished his supplications, he said,
-#55
+#54
 ‘O shaikh what affliction has befallen you that you wail so loud? 
 Tell me what it is” The man said, "My distress is such that it will 
 not avail to speak to any mortal; only God (be He exalted) can 
@@ -2119,7 +2118,7 @@ man was doing some sewing. After putting it down he said, “Is
 there anything I can do for you?” The man told him his story from 
 first to last.
 
-#56
+#55
 15. After hearing all the circumstances the old tailor said, ‘It is 
 God (to Him be power and glory) who orders the affairs of His 
 servants. We can do no more than speak; so let me also speak to 
@@ -2157,7 +2156,7 @@ and fetch an assayer with a balance from the bazaar.’ He went and
 brought an assayer. The gold was assayed and weighed. It came to 
 five hundred dinars (kbalifati). The amir said, “He will have to take 
 these five hundred dinars today, and tomorrow when I return from 
-#57
+#56
 the court I will summon him and hand over the other two hundred 
 dinars, asking pardon and trying to satisfy him. And I will arrange 
 for an encomiast to call on you tomorrow before the morning 
@@ -2196,7 +2195,7 @@ servant went out and came back with a robe of honour. The amir
 said, ‘Invest him.’ So they invested me with a cloak of great price 
 and put a turban of fine linen on my head. Then the amir said to 
 me, “Are you now genuinely satisfied ?” I said, “Yes, He said, ‘Then 
-#58
+#57
 give me back my receipt and go this very hour to the old man and 
 tell him that you have received your rights and obtained satisfaction 
 from me.’ I said, “Certainly, and in any case he told me to report to 
@@ -2236,7 +2235,7 @@ dragging her by force and she was crying for help and saying, "O
 Muslims, rescue me; I am not a woman of this sort; I am the daughter 
 of such-and-such and the wife of so-and-so, and my house is in a 
 certain quarter; everyone knows of my chastity and virtue. This Turk 
-#59
+#58
 is presumptuously and forcibly carrying me off with mischievous 
 intent. Moreover my husband has sworn to divorce me if I am ever 
 away from the house at night.’ She was weeping and nobody went 
@@ -2276,7 +2275,7 @@ matronage.
 21. So I did all this. I went up the minaret and uttered the call 
 to prayer. Now The Commander of the Faithful al Mu‘tasim was 
 awake. When he heard the call to prayer at the wrong time he was 
-#60
+#59
 very angry, and said, “A man who sounds the call to prayer in the 
 middle of the night is a miscreant, for whoever hears it will think it 
 is daytime; and as soon as he goes out into the street he will be 
@@ -2315,7 +2314,7 @@ sends his greeting and wishes to intercede on the woman's behalf
 and says that she was not at all at fault in what happened; he ought 
 to look after his wife better in future; then bring the amir to me at 
 once. To me he said, “Remain here for a while” An hour later 
-#61
+#60
 they brought the amir to al Mu tasim, al Mu tasim looked at him 
 and said, “Wherefore do you suppose that I lack zeal for the Islamic 
 faith? Have you seen me oppress my people? Or is there something 
@@ -2354,7 +2353,7 @@ missed me. Now all the nobles and courtiers are aware of this story,
 so it was not out of respect for me that the amir gave back your 
 money but rather for fear of that sack and the plaster-pounders and 
 the river. For if he had failed, I would immediately have sounded
-#62
+#61
 the call to prayer and the same would have happened to him as 
 happened to that Turk. 
 
@@ -2388,7 +2387,7 @@ After this has gone on for some time it will become a habit, and it
 will not be long before he has learnt and memorized most of the 
 precepts of divine law, the meanings of the Quran and the traditions 
 of The Prophet (upon him be peace). Then the way of prudence 
-#63
+#62
 and rectitude in both spiritual and temporal affairs will be open to 
 him; no heretic or innovator will be able to turn him from that path. 
 His judgment will be strengthened and he will increase in justice 
@@ -2431,7 +2430,7 @@ officers and tax-collectors, for when they know that the king is
 accessible they will not dare to practise oppression and extortion on 
 the peasants.’ 
 
-#64
+#63
 7. Luqman The Wise said, “Man has no better friend in this 
 world than knowledge, and knowledge is better than wealth, 
 because you must take care of wealth but knowledge takes care of 
@@ -2468,7 +2467,7 @@ The story of 'Umar ibn “Abd al “Aziz and the famine
 10. They say that in the days of ‘Umar ibn ‘Abd al ‘Aziz 
 (Allah’s mercy be upon him) there was a famine and the people 
 were in distress. A party of Arabs approached him and complained
-#65
+#64
 saying, O Commander of the Faithful, we have consumed our own 
 Aesh and blood in the famine (that is, we have become thin), and 
 our cheeks have turned yellow because we have not enough to eat. 
@@ -2501,7 +2500,7 @@ it. They looked at it and there was written upon it [in Arabic],
 12. There are many stories on this subject; but what has been 
 related in this chapter will suffice. 
 
-#66
+#65
 Chapter 9, Concerning overlords and their emoluments
 
 
@@ -2535,7 +2534,7 @@ he is negligent and ignorant.’ Neither of these imputations is desir-
 able. Inevitably therefore he must have postmasters; and in every 
 age in the time of ignorance and of Islam, kings have had post- 
 masters, through whom they have learnt everything that goes on, 
-#67
+#66
 good and bad. For instance if anybody wrongly took so much as a 
 chicken or a bag of straw from another—and that five hundred 
 farsangs away—the king would know about it and have the offender 
@@ -2572,7 +2571,7 @@ you can know the extent of, and be responsible for, and look after
 properly.” He said, “You are right, but do you know of what tribe 
 these robbers were and whence they came?’ She said, “They were of 
 the Kuch Baluch and had come from the neighbourhood of 
-#68
+#67
 Kirman. He said, "That place is far distant and outside my territory; 
 I cannot do anything to them.” The woman said, “What sort of 
 administrator of the world are you who cannot administer your own 
@@ -2610,7 +2609,7 @@ of the assignees; both parties were equally steeped in iniquity.
 decided to attend to the matter and give it priority over the war in 
 Hindustan. I detailed Turkish forces, who were all pure Muslims 
 of the Hanafi sect, to oppose the Dailamites and the atheists and the
-#69
+#68
 Batinis, and they were all exterminated ; some fell by the sword, some 
 were taken into bondage, and others were driven into exile. I dis- 
 missed all the officials in ‘Iraq and gave their posts to civil servants 
@@ -2650,7 +2649,7 @@ difficult roads: I am driven to exasperation by these people as most
 of them are robbers and criminals, and they render two hundred 
 farsangs of road unsafe by their activities; moreover they are very 
 numerous and 1 cannot cope with them. The Sultan of the World
-#70
+#69
 is more powerful; in all the world no one but he can deal with 
 them; my loins are girt for any service he may require of me.’ 
 
@@ -2691,7 +2690,7 @@ tent and strew them on the ground; plunge a packing-needle into
 each apple, sharpen a stick like a needle, dip it into the poison and 
 put it into the hole in the apple; carry on until all the apples are 
 poisoned; then arrange them back in the baskets with their cotton 
-#71
+#70
 packing; next day disperse these camels among the others and set out. 
 When the robbers come out and attack the caravan, do not attempt 
 to fight with them as they will be many and you few; retreat im- 
@@ -2731,7 +2730,7 @@ place where they were. They said it was five farsangs. When the
 people in the caravan heard this they were very anxious. They dis- 
 mounted there. In the afternoon the amir called all the caravan 
 leaders and men in charge of the freight and reassured them, saying, 
-#72
+#71
 “Tell me, which is better, life or wealth?’ They all said, “Life.” He 
 said, “You are rich men; we are ready to risk our lives for your sakes 
 but we are not worried; so why do you worry about riches which can 
@@ -2771,7 +2770,7 @@ departed.
 poisoned them all and put them back in their baskets; he appointed 
 five of his own men to look after these ten camel-loads of apples 
 and said, ‘When we run away and the robbers fall upon the caravan 
-#73
+#72
 and begin to break open the merchandise, cut the fastenings of the 
 loads of apples, tear off the tops of the baskets and turn them upside 
 down; then get yourselves gone.” 
@@ -2812,7 +2811,7 @@ contain themselves for joy. It was twelve farsangs from there to the
 place where Abu "Ali Ilyas was. The amir sent ten pages to him 
 post-haste with Mahmud’sring and informed him what had happened. 
 
-#74
+#73
 16. When Abu "Ali received the ring he immediately set out for 
 the province of Kuch Baluch with troops who were ready and 
 rested. The amir joined forces with him and together they killed 
@@ -2851,7 +2850,7 @@ when we look [we shall find that] all our favourites are estranged
 and their places taken by our enemies. By that time irreparable harm 
 will have been done.’ 
 
-#75
+#74
 19. All the same it is better that there should be intelligencers, 
 because having intelligencers is one of the rules of state-craft; and 
 when they can be relied upon sufficiently to perform the function 
@@ -2887,7 +2886,7 @@ Ghaznain a second time and stated her grievance. A page was sent
 to bring the tax-collector from Nishapur to Ghaznain. The sultan 
 ordered him to be given a thousand strokes at the palace gate. Before 
 they beat him, the tax-collector presented the title-deeds, brought 
-#76
+#75
 intercessors, and tried to buy off the thousand strokes with a thousand 
 dinars of Nishapur; but it was no use and he suffered the thousand 
 strokes. They rebuked him saying, “Even if the farm was rightfully 
@@ -2928,7 +2927,7 @@ the choicest of these you have chosen.’ Bahram picked out ten
 swords. King Parviz said, ‘Out of these ten swords choose two.’ He 
 selected two. He said, “Now tell them to put these two swords into 
 one scabbard.” Bahram said, “O king, two swords will not go into 
-#77
+#76
 one scabbard.” Parviz said, “And how will two commanders be 
 contained in one city?” When Bahram heard this he immediately 
 fell on the ground and did obeisance and asked for pardon, knowing 
@@ -2962,7 +2961,7 @@ they are not to take any more than this by way of perquisite. Then
 everything will be in order. 
 
 
-#78
+#77
 Chapter 13, On sending spies and using them for the good of the 
 country and the people
 
@@ -2999,7 +2998,7 @@ to a city where there is a righteous king and a just judge.’ I said,
 king than “Adud ad Daula, or a more learned judge than the gadi 
 of the city?’ He said, “If the king were righteous and awake to affairs, 
 the judge would be honest: since the judge is not honest the king 
-#79
+#78
 must be negligent.’ I said, “What negligence have you seen on the 
 part of the king, or dishonesty on the part of the judge?’ He said, 
 “My story was a long one, but now that I have left this city it is cut 
@@ -3038,7 +3037,7 @@ in holy war; in one battle I was caught in the midst of the infidels
 and was wounded on face, thigh and hand; I was taken prisoner by 
 the Rumis and remained four years in bondage, until at length the 
 Caesar of Rum fell ill and they set all prisoners free." On gaining 
-#80
+#79
 my freedom I once more fell in with the irregulars and served with 
 them long enough to save up my travelling expenses. All the time 
 I was fortified by the knowledge that I had 20,000 dinars deposited 
@@ -3077,7 +3076,7 @@ He made no reply. I said, "O gadi, I will give you one of the ewers
 for yourself, freely and willingly, but please give me back the other 
 one, for I am in sore distress. Furthermore I am ready to sign a 
 disclaimer, witnessed by honourable men, to say that I have no 
-#81
+#80
 claim upon you.” The qadi said, “You are mentally deranged, 
 verging on the point where I shall have to certify you as insane and 
 send you to a lunatic asylum, where you will be put in fetters and 
@@ -3117,7 +3116,7 @@ to the city; “Adud ad Daula is calling for both of us.’ The man said,
 “Is that a good thing?” He said, "It is sure to be a good thing; maybe 
 the wind heard what you were telling me on the road and brought 
 it to the hearing of “Adud ad Daula. I am hopeful that you will 
-#82
+#81
 soon get what you want, and find release from your troubles.’ He set 
 out and took the man to “Adud ad Daula. The king made a place 
 for the youth to sit down and asked him about his troubles. He 
@@ -3156,7 +3155,7 @@ would spread to the farthest borders of the kingdom. I must devise
 some method of exposing the qadi’s villainy so that this man will 
 get back his money.’ 
 
-#83
+#82
 8. A month or two passed after this and the gadi saw no more 
 sign of the owner of the gold. He said to himself, ‘I have won 20,000 
 dinars; but I will wait for another year; maybe I shall hear news of 
@@ -3195,7 +3194,7 @@ believe that in all the kingdom there is nobody more chaste, more
 lenient, more religious, and more trustworthy than you; therefore 
 I wish to hand over a sum of 2,000,000 dinars in gold currency and 
 jewels to you for safe keeping, so that nobody knows but you and I 
-#84
+#83
 and God. Then tomorrow if something were to happen to me and 
 my womenfolk were reduced to poverty and privation you would 
 call them secretly, divide the money amongst them and espouse 
@@ -3234,7 +3233,7 @@ One night about the hour of bedtime prayer he got up and went to
 “Adud ad Daula’s palace. “Adud ad Daula gave him a private 
 audience and said, ‘What brings you here at this hour?’ He said, 
 ‘I wanted to inform Your Majesty that what you commanded has 
-#85
+#84
 been finished.’ “Adud ad Daula said, ‘I am glad to hear it; I knew 
 you were zealous in all things; praise be to Allah that my opinion 
 of you was not mistaken; you have saved me a lot of trouble in this 
@@ -3273,7 +3272,7 @@ everyone can vouch for your claim; if he gives back your money,
 well and good, but if not, you will go straight to “Adud ad Daula 
 to lodge a complaint against him, and you will bring such a dis- 
 grace upon his head as will serve as a warning to the whole world. 
-#86
+#85
 See what answer he gives; if he gives the gold back, bring it to me 
 as it is; if not, let me know quickly.’ 
 
@@ -3314,7 +3313,7 @@ two ewers, he said, ‘Woe I am ruined’ and he realized that all that
 “Adud ad Daula had said and done was aimed only at the recovery 
 of those two ewers. “Adud ad Daula then bellowed forth at him, 
 saying, ‘You are an old man, a scholar and a judge, on the brink 
-#87
+#86
 of the grave, and you dare to commit such treachery and cheat a 
 man out of his deposit. What then are we to expect of other men? 
 It is now clear that all the wealth which you possess has come from 
@@ -3353,7 +3352,7 @@ been opened. He said to the man, “Leave this purse with me, and
 take three maunds of bread and one of meat daily and one dinar 
 every month from my steward, so that you will not be without 
 provision while I see about your gold” Then one day about the
-#88 
+#87
 time of the siesta Sultan Mahmud laid the purse in front of him and 
 began to ponder how it could have happened. At last he came to 
 the conclusion that it was possible for the purse to have been cut 
@@ -3393,7 +3392,7 @@ and spread it over the mattress.
 
 17. When the sultan returned from hunting he went into the 
 summer-house; he looked and saw the coverlet intact. He said, 
-#89
+#88
 “Call the cleaner” The cleaner came. The sultan said, ‘This coverlet 
 was torn; who has repaired it?’ He said, “O master, it was never 
 torn; they are telling a lie” He said, “O fool, have no fear, for it was 
@@ -3432,7 +3431,7 @@ thousand men who are more learned than you but unemployed ?—
 is it fair then, that you should deal falsely and disregard the duties 
 of a trustee, by unjustly appropriating a Muslim’s property and 
 depriving him of it?’ The qadi said, “O master, what words are these 
-#90
+#89
 and who is saying them?’ He said, “Thou hypocrite dog, these deeds 
 are thine, and these words are mine:’ and he shewed him the purse 
 and said, "Do you recognize this purse? This is the one which was 
@@ -3471,7 +3470,7 @@ care they have taken that the oppressed should receive their rights;
 and what measures they have adopted to remove evil-doers from the 
 face of the earth. Sound judgment is a better thing for a king to have 
 than a powerful army; praise be to Allah that The Master of the 
-#91
+#90
 World possesses both these things. This chapter has dealt with spies; 
 and this work must be in the hands of trustworthy people. Let such 
 men continually be procured and sent to all parts. 
@@ -3503,7 +3502,7 @@ executed or acted upon until its substance has been referred by the
 divan back to The Sublime Intellect [for confirmation ]. 
 
 
-#92
+#91
 Chapter 16, Concerning the steward of the bousebold and the 
 importance of bis post
 
@@ -3535,7 +3534,7 @@ Officers should always be in a state of fear of the king, while
 boon-companions need to be familiar. If an officer is familiar he tends to 
 oppress the peasantry; but if a boon-companion is not familiar the 
 King will not find any pleasure or relaxation in his company. 
-#93
+#92
 Boon-companions should have a fixed time for their appearance; after the 
 king has given audience and the nobles have retired, then comes the 
 time for their turn. 
@@ -3577,7 +3576,7 @@ course.
 
 4. Some kings have in the past made their physicians or their 
 astrologers boon-companions, so that their opinions could always 
-#94
+#93
 be sought about what was advisable and what was inadvisable. The 
 physician looked after the king’s health, and the astrologer gave 
 warning of good and bad auguries; he kept watch on the time and 
@@ -3614,7 +3613,7 @@ they must know how to control themselves, be polite and shew
 affection for the king. 
 
 
-#95
+#94
 Chapter 18, On having consultation with learned and experienced men
 
 
@@ -3652,7 +3651,7 @@ needed counsel, it is obvious that nobody can need it less than he.
 
 2. Thus when the king does any work or is confronted with
 urgent business, it is his duty to take counsel with wise and loyal 
-#96
+#95
 friends. Each person will say what comes to his mind and the king’s 
 opinions will be compared with what everyone else says. When 
 they all hear one another’s words and thoughts and discuss them, 
@@ -3685,7 +3684,7 @@ of silver, together with spears of Khat. They should be paid
 adequate salaries and allowances. There should be a sergeant to 
 every fifty men and his job is to know all about his men and to give 
 them their orders. They must all be good horsemen and be provided 
-#97
+#96
 with the necessary trappings, so that upon all important occasions 
 they will not fail to perform their special functions. 
 
@@ -3716,7 +3715,7 @@ and material resources, coupled with a sound judgment. In fact he
 lacks nothing of majesty and dominion. 
 
 
-#98
+#97
 Chapter 21, Concerning ambassadors and their treatment
 
 
@@ -3754,7 +3753,7 @@ which they communicate openly, but secretly they have a hundred
 other points and objects in view. In fact they want to know about 
 the state of roads, mountain-passes, rivers and grazing grounds, to 
 see whether an army can pass or not; where fodder is available and 
-#99
+#98
 where not; who are the officers in every place; what is the size of that 
 king’s army and how well it is armed and equipped; what is the 
 standard of his table and his company; what is the organization and 
@@ -3790,7 +3789,7 @@ Shafi'i religion I lived in constant fear of him.
 4. Now it chanced that the sultan decided on [an expedition to] 
 Transoxiana because the khan of Samarqand, Shams al Mulk 
 Nasr ibn Ibrahim,® was being refractory. He called his troops and 
-#100
+#99
 sent an envoy to Shams al Mulk; and I sent Danishumand Ashtar 
 on my own behalf with the sultan’s envoy to let me know what 
 happened. The envoy went there and delivered his message. The 
@@ -3828,7 +3827,7 @@ have one fault; if it were not for that, there would be no other.’
 Shams al Mulk said, “What is that fault?’ He said, “The sultan s 
 wazir is a Rafidi” ' He said, ‘How do you know? He said, "Because 
 one day, after the morning prayer I went to his tent to speak to him. 
-#101
+#100
 There I saw him with a ring on his right hand and he was turning it 
 on his finger as he spoke to me.’ Danishumand Ashtar wrote to me 
 immediately saying, “Such-and-such was said about you in front of 
@@ -3869,7 +3868,7 @@ sense of an ambassador are a guide to the conduct and wisdom of
 his king. 
 
 
-#102
+#101
 Chapter 22, On keeping fodder ready at posting houses
 
 
@@ -3902,7 +3901,7 @@ the money should be put into a special fund until the whole sum is
 in hand, and it must always be paid to them at the proper time. 
 Alternatively the king may summon the men before him twice a 
 year, and command that they be paid, not in such a way that the 
-#103
+#102
 task be delegated to the treasury and they receive their money from 
 there without seeing the king; rather the king should with his own 
 hands put it into their hands (and skirts), for this increases their 
@@ -3939,7 +3938,7 @@ Gurjistan [Georgia] and Shabankara (in Pars), it will be suitable
 because men such as these are all good. 
 
 2. It was the custom of Sultan Mahmud (Allah’s mercy be upon 
-#104
+#103
 him) to have troops of various races such as Turks, Khurasanis, 
 Arabs, Hindus, men of Ghur and Dailam. When he was on an 
 expedition, every night he used to detail several men of each group 
@@ -3975,7 +3974,7 @@ should reside at the court, and then if any need arises the court will
 never be lacking in useful men. 
 
 
-#105
+#104
 Chapter 26, On keeping Turkmans in service like pages
 
 
@@ -4004,7 +4003,7 @@ the performance of their tasks [both in the palace] and on hunting
 expeditions; and when they promptly disperse [to perform a task ], 
 they just as promptly come back [in a crowd]. But when orders 
 are given in decisive terms and they are told once or twice how they 
-#106
+#105
 are to behave, then they will act accordingly and there will be no 
 need for this inconvenience. Alternatively [pages should be em- 
 ployed and] clear orders should be given how many water-bearers, 
@@ -4040,7 +4039,7 @@ gird on his waist. In the fourth year they gave him a quiver and bow-
 case which he fastened on when he mounted. In his fifth year he 
 got a better saddle and a bridle with stars on it, together with a 
 handsome cloak and a club which he hung on the club-ring. In 
-#107
+#106
 the sixth year he was made a cup-bearer and had a goblet to hang 
 from his waist. In the seventh year he was a robe-bearer. In the eighth 
 year they gave him a single-apex, sixteen-peg tent and put three 
@@ -4079,7 +4078,7 @@ seven years’ service was his. Alptigin thought to himself, ‘It is
 possible that this page is of high birth, of noble family in Turkistan; 
 maybe he will be favoured by fortune and will have a great career.’ 
 Then he began to test him, sending him with messages for all and 
-#108
+#107
 sundry, and saying, “Now repeat what I have told you.’ Sabuktigin 
 would repeat it all without a mistake. Then Alptigin would say, 
 "Go and bring back the answer.’ He would go and bring back the 
@@ -4117,7 +4116,7 @@ said this, most of the pages agreed that it was right; there was some
 argument amongst them, but in the end they gave up the idea of 
 fighting and returned home. When they reported to Alptigin and 
 told him that the people had resisted and refused to pay the money, 
-#109
+#108
 Alptigin said, “Why did you not take up arms and seize the money 
 from them by force?’ The pages said, "We buckled on our armour 
 and were going to fight, but Sabuktigin would not let us; there was 
@@ -4153,7 +4152,7 @@ other hand the king’s son is an inexperienced boy; I fear he could
 not control the people nor could he give effective commands on 
 every subject. Perhaps it would be better to put the brother on the 
 throne.’ The next day he sent another letter in the same terms. Five 
-#110
+#109
 days later a messenger arrived bearing the news that the king’s son 
 had been enthroned. Alptigin then felt uneasy about the two letters 
 which he had sent; he said, “İgnoble wretches when all along they 
@@ -4193,7 +4192,7 @@ that went on in the capital.
 8. Then the mischief-makers said to Mansur ibn Nuh, ‘Until 
 you kill Alptigin you will not become the real ruler of this kingdom; 
 for fifty years he has exercised sovereignty in Khurasan and amassed 
-#111
+#110
 great wealth and treasure; all the troops are obedient to his word; 
 when you capture him you will have peace of mind and your 
 treasuries will be filled with his riches. The best plan is to summon 
@@ -4232,7 +4231,7 @@ destroy me he does not even know this much, that his kingdom is
 like a body and I am its head; when the head has gone how will 
 the body survive? What then do you see fit to do? By what means 
 can we deal with this threat?” All the amirs said, “There is no means 
-#112
+#111
 but the sword. If he esteems you thus, what can we expect of him? 
 If anyone else had been in your position he would have snatched 
 the kingship from their hands fifty years ago. We all recognize you, 
@@ -4271,7 +4270,7 @@ friends; while he tries to do away with me. I could depose him and
 put his uncle on the throne, or even take the kingship myself; but 
 I think people would say that for sixty years Alptigin protected the 
 house of the Samanids who were his original masters, and in the 
-#113
+#112
 end when he was eighty years old he revolted against them and 
 snatched the kingship from their hands by the sword, putting himself 
 in place of his masters and scorning the duty of gratitude. I have 
@@ -4310,7 +4309,7 @@ pavilion. In spite of all this nobody believed that Alptigin would
 leave Khurasan and go to Hindustan, because in Khurasan and 
 Transoxiana he possessed estates amounting to five hundred villages, 
 nor was there a city where he did not own houses, gardens and inns; 
-#114
+#113
 in addition he had 1,000,000 sheep and 100,000 horses, mules and 
 camels. Then one day the sound of drums was heard and Alptigin 
 was seen to depart with his pages and followers and proceed in the 
@@ -4350,7 +4349,7 @@ they are the oppressors and we are the oppressed.’ He turned to the
 pages who were in his troop and said, "Now our turn has come for 
 action; if they win, not one of us will remain alive. Let us try our 
 hand today and see what happens. Whether our master approves or 
-#115
+#114
 not, let fate decide.’ So saying, he and his three hundred pages 
 attacked the enemy advanced guard, overpowered them at once and 
 fell upon their camp. By the time they had put on their armour and 
@@ -4390,7 +4389,7 @@ seize the booty.’
 15. This plan was followed. The next day Mansur’s troops put 
 on their armour and went to the head of the pass, ready for battle. 
 They saw nobody there. They went into the pass for a distance of 
-#116
+#115
 about one farsang. They saw no sign of Alptigin’s camp; they were 
 convinced that Alptigin had fled. The troops were told, ‘Make haste 
 Let us pursue him. When we get out of the pass on to the plain, 
@@ -4429,7 +4428,7 @@ went to Sarakhs. When Alptigin arrived at the gates of Ghaznain,
 Lavik came out and did battle with him. The amir of Kabul’s 
 son was taken prisoner a second time. Lavik was defeated and 
 retired within the city. Alptigin then encamped at the gates and lay 
-#117
+#116
 siege to the city. He issued a proclamation [to his own troops] 
 forbidding them to take anything from the people without payment 
 in gold and threatening to punish anyone who was found to have 
@@ -4470,7 +4469,7 @@ that Alptigin had broken open the doors of Hindustan and found so
 much wealth there, in gold and silver, animals and slaves, that God 
 alone knew the amount thereof. From right and left men came to 
 join Alptigin so that the number of his followers rose to 6,000 
-#118
+#117
 horsemen. He captured several provinces and subdued the country 
 as far as Peshawar. The king of Hindustan put into the field a force 
 of 150,000 horse and foot and 5oo elephants, with the object of 
@@ -4509,7 +4508,7 @@ war and performed several valiant deeds. The king of Hindustan was
 in a hopeless position; he could not go forward and it was impossible 
 for him to go back without accomplishing his purpose or reaching 
 a settlement. Eventually the king of Hindustan made a proposal in 
-#119
+#118
 these words: “You have come here from Khurasan through lack of 
 bread; let me give you grants of land, let me provide you with 
 fortresses, and you become part of my army.’ Alptigin’s troops agreed 
@@ -4548,7 +4547,7 @@ and he well knows the measure of our worth and rank. I have said
 what I know. You do what you think best.’ For some time they 
 discussed the pros and cons; at last they agreed to make Sabuktigin 
 their commander. Sabuktigin would not raise his head until they 
-#120
+#119
 pressed him; then he said, “If it is inevitable, I accept this duty on 
 condition that if anyone opposes me, or disobeys me, or neglects to 
 carry out my command, you will support me and put him to death.’ 
@@ -4582,7 +4581,7 @@ the empire; nor should he listen to the words of those who seek
 to incriminate him; rather he should trust him more and more 
 every day, for dynasties, kingdoms and cities may at any time be 
 dependent upon one man, and when that man is removed from his 
-#121
+#120
 place, the dynasty crumbles, or the city is destroyed, or the country 
 is thrown into confusion. For instance Alptigin was a good slave 
 and he was a pillar of the Samanid kingdom; but they did not 
@@ -4616,7 +4615,7 @@ If they come several times and fail to gain audience, they form a bad
 opinion of the king and begin to plot mischief. When the king is 
 difficult of access the affairs of the people are put into suspense, evil- 
 doers are encouraged, facts remain concealed, the army suffers harm 
-#122
+#121
 and the peasants fall into trouble. There is no better rule for a king 
 than to hold frequent audiences. When he gives audience, margraves, 
 amirs, lords and imams should bow as they come in; with regard to 
@@ -4650,7 +4649,7 @@ and is extremely reprehensible; for in all ages people have taken away
 eatables, sweetmeats and wines from kings’ palaces to their homes, 
 not from their own homes to royal parties, because the sultan is the 
 paterfamilias of the world, and all the human race are his children 
-#123
+#122
 and slaves. It is not right that those who are his family and his 
 dependents should take their own wine and food to his parties, for 
 his housekeeping ought to be better, more lavish and cleaner than 
@@ -4685,7 +4684,7 @@ Chapter 30, On slaves and servants standing in order when they are on duty
 
 1. The order in which slaves and servants stand must be laid 
 down. Each one must have a definite place, for standing and sitting 
-#124
+#123
 in the presence of kings are both alike [in having different degrees ]; 
 the same order must be observed in standing as in sitting. The princi- 
 pal members of his private staff stand near and around the throne, 
@@ -4715,7 +4714,7 @@ that if a favourable answer is given, it will be received from their
 hands. By this means they will gain the respect of the men, for when 
 the men state their wants themselves, there is no need for an inter- 
 mediary and so the troop-leader loses respect. If any member of a 
-#125
+#124
 troop is insolent to his superior officer or fails to give him due respect 
 and oversteps his bounds, he must be punished so that the proper 
 distinction between superiors and subordinates is maintained. 
@@ -4751,7 +4750,7 @@ prevail over his common sense, if he becomes distraught, his passion
 veils the eye of wisdom, and he does and says things which are 
 characteristic of madmen; but when a man lets wisdom restrain his 
 lusts, in the time of wrath wisdom will overcome his selfish desires 
-#126
+#125
 and he will do and say nothing that is not acceptable to all the sages, 
 nor will anyone know that he has been in anger. 
 
@@ -4792,7 +4791,7 @@ I am certainly the best procurer for your purpose.” Mu'awiya shewed
 no sign of agitation and remained completely unmoved. All agreed 
 that there was none more forbearing than he. 
 
-#127
+#126
 6. Wise men have said that forbearance is good, but it is better 
 still in time of success; knowledge is good, but with skill better; 
 wealth is good but with gratitude and happiness better; worship is 
@@ -4823,7 +4822,7 @@ spread in the mornings.
 
 2. Sultan Tughril paid the utmost attention to having good tables 
 and various kinds of eatables. If he mounted his horse in the early 
-#128
+#127
 morning to go for a ride or to hunt, food was prepared, and when 
 it was served out in the country, there was so much that all the nobles 
 and amirs were astonished. [Almost] the whole system of govern- 
@@ -4863,7 +4862,7 @@ destroy Pharaoh,’ God answered his prayer and said, ‘I shall destroy
 him in water, and I shall make all his riches and his soldiers your 
 portion.’ Several years passed by after this promise, and Pharaoh, 
 doomed to ruin, continued to live in all his magnificence. Moses 
-#129
+#128
 became impatient in his desire that God should destroy Pharaoh 
 quickly, and he could not endure to wait any longer. So he fasted 
 for forty days and went to Mount Sinai, and in his communing with 
@@ -4903,7 +4902,7 @@ several hungry persons; The Truth has mentioned him in several
 passages in the Quran and praised him, and until the resurrection 
 people will speak of his valour and generosity. 
 
-#130
+#129
 9. Nothing is better than generosity, kindness and hospitality. The 
 provision of bread is the beginning of all charity and the substance
 of all generosity, as “Unsuri says: 
@@ -4941,7 +4940,7 @@ going to punish him, but the boy said, “O father, I committed a
 fault and I was foolish; do not you punish me when you are wise.’ 
 This pleased the father and he pardoned him. 
 
-#131
+#130
 3. [Ibn] Khurdadbih relates that King Parviz was angry with 
 one of his courtiers and confined him. Nobody dared to go near him 
 except Barbud the minstrel who every day took him food and drink. 
@@ -4982,7 +4981,7 @@ another 2,000 dirams because Nushirwan had twice uttered the
 word ‘Bravo’. 
 
 6. One day al Ma’mun was holding court for the redress of 
-#132
+#131
 wrongs. He received a petition concerning some need. Al Ma’mun 
 gave the petition to Fadl ibn Sahl who was his wazir, and said, 
 ‘Fulfil this man’s want soon, for this sphere turns too quickly to stay 
@@ -5013,7 +5012,7 @@ of decline in population; the peasants are becoming impoverished
 and uprooted, and taxes are being unfairly levied. 
 
 
-#133
+#132
 Chapter 38, On the inadvisability of bastiness in affairs on the part of kings
 
 1. One should not be over-hasty in matters, and when one hears 
@@ -5045,7 +5044,7 @@ brought the jar of wine and the brazen idol with him. This “Abd ar
 Rahman knew that if he told this story in front of the sultan, the 
 sultan would order the man to be put to death that very hour. The 
 sultan sent a page to look for the old man, and another page to 
-#134
+#133
 me telling me to send someone and call the scholar. I did not know 
 why he was asking for him. But within the hour the messenger came 
 back and said, “Dont call him. 
@@ -5080,7 +5079,7 @@ him) says, ‘Slowness is to be praised in all actions, except works of
 charity.’ 
 
 
-#135
+#134
 Chapter 39, Concerning commanders of the guard, mace-bearers, 
 and the instruments of punishment
 
@@ -5117,7 +5116,7 @@ is reviled; people curse when they hear his name, and they are
 constantly complaining about him. I do not know what is the reason 
 for this. I wish I had someone to inform me why, these two men 
 being alike, people praise one and complain of the other.’ A certain 
-#136
+#135
 companion said, ‘If my lord gives me three days, I will inform him 
 about this matter.’ The caliph said, “Very well.’ 
 
@@ -5157,7 +5156,7 @@ the man? They said, "Yes. He said, “This man has not the counten-
 ance of a sinner; rather does the lustre of humanity and the light of 
 Islam shine forth from him. It is unlikely that his hands should com- 
 mit such a crime. I think people are lying. I will not hear a word 
-#137
+#136
 against him. Never would this youth do such a deed. See, his whole 
 face testifies to his innocence.’ He said these words so that the youth 
 could hear. Then someone said, "O amir, he himself confesses his 
@@ -5196,7 +5195,7 @@ your [book of ] deeds from God; repent and ask forgiveness. Then
 come and I will execute God’s judgment upon you.’ The youth 
 went and bathed, and came back and asked for a prayer mat to be 
 spread. He performed two rak'ats of prayer, made his repentance and 
-#138
+#137
 asked forgiveness. Then he came and stood in front of the amir, who 
 said, "It seems that this youth will even now look upon [Muhammad] 
 The Elect (upon him be peace) and will go to paradise.’ By this 
@@ -5235,7 +5234,7 @@ of him for some time.’ After all that he had said, the youth was ready
 for them to cut off his head, in order to escape from his abuses. Then 
 the amir ordered several whips to be brought, and said, ‘Strike him 
 down and sit on his head and feet, and give him forty lashes, so that 
-#139
+#138
 he bites the dust with his teeth.’ When they had finished beating him 
 and were going to take him off to prison, more than fifty heads of 
 well-known families came and gave evidence of his honesty, 
@@ -5260,7 +5259,7 @@ was to be confirmed in his appointment and decorated afresh with a
 robe of honour, 
 
 
-#143
+#139
 Chapter 40, On shewing mercy to the creatures of God and restoring all the affairs 
 and customs of the state to their proper order
 
@@ -5295,7 +5294,7 @@ away, and days of peace and security follow, God (be He exalted)
 will bring forth a just and wise king from princely stock, and will 
 give him the power to vanquish his enemies, and the wisdom and 
 intelligence to judge matters aright—a king who will enquire from 
-#144
+#143
 people and read books to learn what were the rules by which former 
 kings directed affairs, so that he may restore all the proper forms and 
 rules of government. He will test the merit and estimate the rank of 
@@ -5334,7 +5333,7 @@ in the treasury under your control because you are the administrator
 of the world and The Commander of the Faithful. If that money 
 belongs to the faithful, then spend it on us for we have a right to it. 
 Not more than a tenth of it belongs to you as your portion by virtue 
-#145
+#144
 of your kingship and treasurership; every day you spend so many 
 thousand dinars on salaries, rations and lustful objects, while we 
 cannot get a loaf of bread to eat.’ The extraordinary thing was, [they 
@@ -5374,7 +5373,7 @@ not let them be brought before me, or I shall be ashamed and unable
 to say anything about them, because they considered the property of 
 Muslims to be their own and deprived them of their rights—and this 
 when they were my lieutenants.’ They both woke up as if in a frenzy. 
-#146
+#145
 Harun said to Zubaida, “What has happened to you?’ She told him 
 what she had seen in the dream and that she had been afraid. Harun 
 said, "I too had the same dream.” Then they praised God that it was 
@@ -5415,7 +5414,7 @@ required for one or two thousand warriors.
 
 9. When all this had been done much money still remained. So 
 on the borders of Kashgar, Bulur and Shuknan they built a city with 
-#147
+#146
 a strong wall and named it Badakhshan; it is still in existence and 
 flourishing today. Opposite Rasht they built another fortress called 
 .........; and on the borders of Khutlan they built a fortress 
@@ -5453,7 +5452,7 @@ here into the fields, so that the neighbours should not know why
 they are crying. Every time they cry because of hunger and ask for 
 food I put this cauldron on the fire and say, "You go to sleep and by 
 the time you wake up the pot will be ready.”.By this means I set 
-#148
+#147
 them at rest; they think that I am cooking something, and in 
 expectation of it they go to sleep; when they wake up and find nothing 
 they start howling again. At the moment I have put them to sleep 
@@ -5494,7 +5493,7 @@ by God that you are 'Umar.’ He said, “Yes, I am.’ The poor
 helpless woman said, “May God forgive you as you saved us from 
 starvation.’ 
 
-#149
+#148
 The story of Moses and the lost sheep 
 
 13. They say that when Moses (upon him be peace) was still the 
@@ -5533,7 +5532,7 @@ gave clothes to orphans and widows, he provided money and neces-
 saries for pilgrims and holy-warriors, he built the Cathedral Mosque 
 at Nishapur, and lastly after performing all these charitable acts he 
 went on the pilgrimage in the time of Chughri (Allah’s mercy be 
-#150
+#149
 upon him). When he reached Baghdad he remained there for a 
 period of one month. One day he left his house to go to the bazaar. 
 On the way he saw an extremely mangy dog; all its hair had fallen 
@@ -5572,7 +5571,7 @@ one of the gardens of paradise. The ascetic ran towards him and
 greeted him; he drew rein and returned the salutation. The ascetic 
 said to him, "O Sir, you were once a tyrant, merciless and oppressive; 
 after you found enlightenment you not only desisted from tyranny, 
-#151
+#150
 but also did more good works and gave more charity than anyone 
 before you; you performed the pilgrimage, you constructed bridges 
 and inns, and you built schools and mosques. Tell me what were 
@@ -5611,7 +5610,7 @@ perity, and the king will find reward in both worlds.
 respect for old and experienced men, and to keep [in office] those 
 who are skilled in affairs and tried in battle, giving each a position 
 and rank; and whenever any matter important for the welfare of the 
-#152
+#151
 state required to be executed, such as arranging an alliance, getting 
 information about a [foreign ] king, enquiring into religious affairs, 
 and suchlike, they discussed it thoroughly with men of wisdom and 
@@ -5651,7 +5650,7 @@ Empire], Amin ad Daula [Trustee of the Empire ], Shams ad Daula
 [Sun of the Empire], and suchlike; while civil dignitaries, civil 
 governors and officials have received titles like “Amid al Mulk 
 ]Pillar of the Kingdom], Zahir al Mulk [Protector of the Kingdom], 
-#153
+#152
 Qiwam al Mulk [Support of the Kingdom], and Nizam al Mulk 
 [Harmony of the Kingdom ]. Nowadays all discretion has vanished 
 and Turks give themselves the titles of civil officials, and Taziks take 
@@ -5690,7 +5689,7 @@ chooses for himself, and his title is that which the king gives him.
 Anything beyond these three is superfluous and a mockery, and no 
 wise man submits himself to mockery and vanity. When a person 
 is small, he is called by his first name and this pleases his mother and 
-#154
+#153
 father because they chose that name for him; when he grows up and 
 acquires discretion he chooses a kunya for himself in keeping with his 
 intelligence and wisdom, as the saying is [in Arabic ], “Appellations 
@@ -5729,7 +5728,7 @@ I want.’ He said, ‘T will.’ The woman said, "I have not enough money
 to devote to the attainment of The Master’s desire; if you will give 
 me some assistance from the treasury I will do all in my power to 
 achieve your object.’ The sultan said, “Ask for whatever you need 
-#155
+#154
 and I will give it” So he supplied her with whatever she demanded 
 in the way of money, jewels, robes, ornaments, animals and pro- 
 visions. This woman had a son fourteen years old who was being 
@@ -5768,7 +5767,7 @@ lordship over my head, then I will settle down here, sell the orna-
 ments which I possess and buy a house and farm large enough to 
 provide me with subsistence; then I will constantly wait upon you 
 and continue the education of this boy, in the hope that with the 
-#156
+#155
 aid of your blessings God (to Him be power and glory) will prosper 
 him.’ 
 
@@ -5808,7 +5807,7 @@ accept. Every few days she left the house in which she was lodging
 and went three or four farsangs outside the city ostensibly for the 
 purpose of buying a farm and estate; she would stay out for three or 
 four days inspecting a farm; then she would find some fault with it, 
-#157
+#156
 excuse herself from buying it, and return home. When the khatun 
 and khagan sent someone to find out why she had forsaken them 
 and ceased coming to see them, they were told that she was buying an 
@@ -5847,7 +5846,7 @@ my master and mistress he will be fortunate. Now after the writ of
 God and The Prophet there is nothing on the face of the earth more 
 venerable than the writs of The Commander of the Faithful which 
 are received by kings; the person who composes these documents is 
-#158
+#157
 the most learned of all secretaries; so the language and purport which 
 they contain should surely be of the most exquisite. If Your Excel- 
 lencies think it fit, vvould you kindly allow your humble servant for 
@@ -5887,7 +5886,7 @@ scholar to The Commander of the Faithful al Qadir bi İlah together
 with many presents; he also sent a letter in which he wrote as follows: 
 "One of my servants was walking in the bazaar at Samargand, and 
 he passed by a school; there he saw this writ of The Commander of 
-#159
+#158
 the Faithful in the hands of some small boys; without the slightest 
 respect or regard they were passing it from one to the other and 
 rolling it in the dust. My servant recognized that illustrious document 
@@ -5926,7 +5925,7 @@ ment, and enclosed it with a petition which he wrote to the caliph,
 saying, Your humble servant’s stay has become protracted; Mahmud 
 with a hundred thousand acts of devotion and service entreats the 
 favour of one or two titles; but The Master of the World withholds 
-#160
+#159
 them from him, disappointing The Warrior King’s hopes and 
 cruelly wounding his feelings. If hereafter Mahmud acts in accordance 
 with the chief judge’s decree, will he be excused, or not?” 
@@ -5966,7 +5965,7 @@ to countenance it, and that person should be punished so that every-
 one observes his station. Likewise the titles of army-commanders, 
 amirs, assignees and commissioners have been distinguished by the 
 word daula [empire], for instance, Saif ad Daula [Sabre of the 
-#161
+#160
 Empire], Husam ad Daula [Sword of the Empire], Zahir ad Daula 
 [Protector of the Empire], Jamal ad Daula [Grace of the Empire]
 and suchlike; while civil governors, tax-collectors and officials have 
@@ -6003,7 +6002,7 @@ Ghiyath ad Dunya wa 'd Din [Rescuer . . .]. The words dunyd and
 din are also written in the titles of the wives of kings, and the same 
 decoration was extended to the titles of kings’ sons. For them this 
 title is suitable because the welfare of the faith and of the world 
-#162
+#161
 depends on their welfare, and the excellence of the kingdom and 
 empire is bound up with the permanence of the dynasty. 
 
@@ -6046,7 +6045,7 @@ Master], Ustad Khatir [Honoured Master], and Ustad Tagin
 [Brave Master] and the like; thus the degrees and ranks of high and 
 low, great and small, nobles and commons will be distinct, and the 
 prestige of the administration will remain undiminished. When 
-#163
+#162
 there is stability in the country, when the king is just and vigilant, 
 when he gives diligent attention to affairs, and seeks to learn about 
 the customs and manners of his predecessors, and when he has a 
@@ -6080,7 +6079,7 @@ diligent and patient efforts.” The other one has the same idea and
 thinks, “Why should I take trouble for nothing when it will go 
 without praise or thanks? Whatever efforts and exertions I make, my 
 master will suppose that my partner has done it.’ Actually there will 
-#164
+#163
 be constant confusion in the work, and if the manager says, “What 
 is the cause of this inefficiency?’ each man will say that it is the 
 other’s fault. 
@@ -6120,7 +6119,7 @@ and knows not where this state of affairs will lead.
 
 2. In the days of Mahmud, Mas‘ud, Tughril and Alp Arslan 
 (may Allah have mercy on them) no Zoroastrian or Jew or Rafidi 
-#165
+#164
 would have had the audacity to appear in a public place or to 
 present himself before a great man. Those who administered the 
 affairs of the Turks were all professional civil servants and secretaries 
@@ -6158,7 +6157,7 @@ it, because the headman was known to be of the Batini sect. He
 spoke to Ardam in the audience-hall and said, “Are you my enemy 
 and the foe of the state?” When Ardam heard this, he fell on the 
 ground and said, "O Master, what is this you say? I am the least 
-#166
+#165
 of your slaves; what fault have I committed in service and loyalty 
 to my lord?’ The sultan said, "If you are not my enemy why have 
 you taken my enemy into service?’ Ardam said, ‘Who is that?’ He 
@@ -6197,7 +6196,7 @@ destroy the Turks. You are a Turk, and an officer of the Khurasan
 army; your administrators, secretaries and officials should all be 
 Khurasanis; and the same should apply to all the Turks, if their 
 interests are not to be damaged. When you make an alliance with 
-#167
+#166
 your enemy, it is a treason committed against your person and against 
 the king; and even if it is permissible to do what you like to your 
 own person, it is impossible for the king to relax his vigilance and 
@@ -6236,7 +6235,7 @@ unbeliever, on the authority of this verse which has been quoted.
 And The Prophet (upon him be peace) said [in Arabic], “Allah 
 (be He blessed and exalted) has given me companions and ministers 
 and kinsmen; whoever abuses them, upon him be the curses of 
-#168
+#167
 Allah, of the angels, and of all the human race. Allah will not accept 
 their requital nor their repentance.’ (The Persian translation . . .) 
 God says [in the Quran 9. 40] concerning Abu Bakr (may Allah 
@@ -6280,7 +6279,7 @@ with them) came to him to ask after his health. The Prophet (upon
 him be peace) raised his head and said, "O ‘Ali, greeting to you, 
 for you and your kinsmen will be in paradise. But after you a people 
 will rise up and they will be called Rafidi. If you overtake them kill 
-#169
+#168
 them for they are unbelievers.’ “Ali said, “O Prophet of Allah, what 
 shall be their sign?’ The Prophet said, “They will not be present at 
 the Friday prayers; they will not congregate [for worship ]; neither 
@@ -6321,7 +6320,7 @@ Now let us return to our discourse.
 
 18. Whenever appointments are given to ignoble, unknown and 
 untalented persons, while famous men, learned scholars and Sunnis 
-#170
+#169
 are left unemployed—when five or six posts are vested in a single 
 man while another receives none at all, this is a sign of the ignorance 
 and incompetence of the wazir. He is one of the worst of enemies 
@@ -6358,7 +6357,7 @@ aware that if he keeps 70,000 men in place of 400,000 the names
 of 330,000 must be erased from the register. Obviously 330,000 men 
 are more than 70,000, and those 330,000 are all men of the sword. 
 When they have nothing more to hope for from this empire, they 
-#171
+#170
 will get out of control. They will find some other master and make 
 him their leader. Then they will attack on every side and cause such 
 confusion that the riches of many years will all be dissipated and 
@@ -6396,7 +6395,7 @@ put at their head, and they will cause disturbances and rise against
 the king, throwing the country into confusion, just as they did in the 
 time of Fakhr ad Daula. 
 
-#172
+#171
 The story of Fakbr ad Daula 
 
 21. They say that in the city of Rayy in the time of Fakhr ad 
@@ -6432,7 +6431,7 @@ brought in front of the king; The Sahib was present. Fakhr ad
 Daula asked them who they were and why they went up the tower 
 every day. They said they were having an outing. The king said, 
 “An outing may be for one or two days; you have been carrying on 
-#173
+#172
 this secret business for a long time. Tell me the truth.’ They said, 
 “There is no secret about the fact that we are not robbers, or murderers, 
 or highwaymen, or seducers of women and children; nor has any- 
@@ -6472,7 +6471,7 @@ house and leave them there. The chamberlain did so and came back
 to Fakhr ad Daula’s palace. Meanwhile the men were quaking in 
 fright for their lives, wondering what punishment he would give 
 them. When The Sahib returned from the palace he took a look at 
-#174
+#173
 them. Some time elapsed; then a servant entered and led them all 
 into another room decked out like paradise and strewn with costly 
 carpets. The servant said, “Go and sit wherever you like.’ So they 
@@ -6512,7 +6511,7 @@ men, so when 1 sent them back home they had all become govern-
 ment officials.’ Fakhr ad Daula was pleased and approved his action, 
 saying, ‘If you had done otherwise it would not have been right; 
 would that what you have done this year you had done several years 
-#175
+#174
 ago, and then they would not have had recourse to our enemies. 
 Hereafter one man is not to be given two posts; everyone is to have 
 one post only, so that all potential civil servants may be employed 
@@ -6549,7 +6548,7 @@ be heeded; it is imperative to change that man for another, as The
 Commander of the Faithful 'Umar once did (may Allah be pleased 
 with him). 
 
-#176
+#175
 The story of 'Umar and the Jewish tax-collector 
 
 28. It so happened that in the days of Sa‘d [ibn Abi] Waggas 
@@ -6588,7 +6587,7 @@ there was nobody among the Arabs who was acquainted with »
 Persian affairs, and no one at all who understood the duties of tax- 
 collection and administration as well as the Jew. I was obliged 
 to keep him at his post to prevent disorganization of business 
-#177
+#176
 and breakdown in the collection of taxes. What is your command?” 
 
 30. When the letter reached 'Umar (may Allah be pleased with 
@@ -6627,7 +6626,7 @@ his Companions dared to say that The Prophet was dead; after
 Abu Bakr (may Allah be pleased with him) was installed in the 
 caliphate, he mounted the pulpit to preach, and said [in Arabic], 
 “Whoever used to worship Muhammad, verily Muhammad is 
-#178
+#177
 dead; whoever used to worship Muhammad’s Lord, verily He is 
 living and immortal.’ (The interpretation is as follows: If you are 
 worshipping Muhammad, Muhammad is dead; and if you are 
@@ -6665,7 +6664,7 @@ more like these.
 33. Now a wazir needs to have sound faith and to belong to a 
 pure sect—either Hanafi or Shafi‘i, and he must be efficient, shrewd, 
 a good pen-man, and loyal to his king; if he also be the son of a 
-#179
+#178
 wazir so much the better, for from the time of Ardashir Babakan 
 to Yazdijird ibn Shahryar (the last of the kings of Persia) wazirs 
 needed to be sons of wazirs just as kings had to be sons of kings. 
@@ -6698,7 +6697,7 @@ world a wazir such as you have described?’ He said, "Yes. He said,
 “Ta far ibn Barmak, whose ancestors back to the time of Ardashir 
 Babakan have been wazirs and sons of wazirs; the ancient fire- 
 temple at Nau-bahar [near] Balkh is a pious foundation vested in 
-#180
+#179
 that family. When Islam spread and fortune deserted the dynasty of 
 the kings of Persia, Barmak’s ancestors settled at Balkh, and remained 
 there. Wazirship is hereditary in their family and they possess books 
@@ -6738,7 +6737,7 @@ companions; several rounds were drunk and there was general
 merriment. 
 
 36. When it was seen that Sulaiman had recovered his temper,
-#181
+#180
 one of the courtiers said, "Your Majesty commanded Ja‘far to be 
 brought from Balkh with all this dignity and ceremony for a high 
 office. When he appeared before Your Majesty for the very first time 
@@ -6777,7 +6776,7 @@ Sulaiman held out his hand to him, enquired about his journey,
 and welcomed him warmly; he made him sit down and invested 
 him there and then with the robe of the wazir’s office; then he placed 
 the inkpot in front of him for him to sign a few official documents 
-#182
+#181
 in his presence. Sulaiman had never been seen in such a good humour 
 as he was on that day; after the audience was over, he held a drinking 
 party and the presence-chamber was decorated with gold, jewels and 
@@ -6817,7 +6816,7 @@ journey and bent my steps towards your presence. From Nishapur
 I took the road to Tabaristan because I had some goods there. 
 When I reached Tabaristan, the king of Tabaristan came out to 
 meet me and escorted me to his palace in the city of Amul where I 
-#183
+#182
 was entertained. Every day the king and I used to eat and sit together, 
 and we made daily excursions to different places. One day in a 
 jovial mood he said to me, “Have you ever taken a trip on the sea? 
@@ -6856,7 +6855,7 @@ back for you.’ He said to a page, "Get into a small boat and go back
 to the shore; when you land take a horse and gallop back to the 
 palace; tell the treasurer that you want a certain silver casket; take 
 it and bring it here with haste.’ Before sending the page he told the 
-#184
+#183
 boatman to drop anchor and keep the boat in the same place until 
 he had further instructions; he did so. Meanwhile we carried on 
 drinking until the page arrived with the casket and laid it in front 
@@ -6896,7 +6895,7 @@ to this is permitted and all things great and small are regulated by
 the balance of justice and the sword of governance. 
 
 
-#185
+#184
 Chapter 42, On the subject of those who wear the veil, 
 and keeping underlings in their place
 
@@ -6931,7 +6930,7 @@ The story of Saudaba, wife of Kai Kavus and ber domination over bim
 3. When Kai Kavus sent messengers to Rustam asking for the 
 return of Siyavush because he longed to see him,—Siyavush was his 
 son and Rustam had fostered him until he reached the age of 
-#186
+#185
 manhood—Rustam sent Siyavush to him. Now Siyavush was ex- 
 ceedingly handsome. Saudaba saw him from behind the curtain 
 and was enamoured of him. She said to Kai Kavus, "Tell Siyavush to 
@@ -6971,7 +6970,7 @@ vush’s secret intent. He presented himself to Siyavush and paid him
 compliments on behalf of Afrasiyab. Siyavush welcomed him and 
 entered into a covenant with him. Piran Wisa said that their house 
 was one, and their two families were one; Afrasiyab would hold 
-#187
+#186
 him dearer than all his own sons; and if he ever wished to be reconciled 
 with his father and return to Iran, Afrasiyab would intercede 
 for him, and make a firm treaty with Kai Kavus, and then send 
@@ -7011,7 +7010,7 @@ heeded them not, and went not into Darius’s night-quarters.
 
 8. Another well-known story is that of Khusrau and Shirin and 
 Farhad. Since Khusrau so loved Shirin that he put the reins into her 
-#188
+#187
 hands and did everything that she said, then inevitably she grew 
 bold, and though she was queen to such a great king, she began to 
 prefer Farhad. 
@@ -7052,7 +7051,7 @@ should stand up to pray and see The Prophet’s place empty, he
 would be overcome with weeping and that would spoil his own and 
 all the others’ prayers. 'Umar ibn al Khattab is strong and stout of 
 heart; if he be told to do it, nothing will go amiss.’ So Hafsa spoke 
-#189
+#188
 in this wise to The Prophet; his face flushed with anger and he 
 said, “You are like Yusuf and Kirsuf in the story; I shall not do 
 what you want; I shall do what is good for the Muslims; go and 
@@ -7093,7 +7092,7 @@ the sight of me, and your life is sweet with me as companion. Ask
 God to give me beauty such as he has given to no other woman, and 
 then whenever you come in at the door and see me so fair and charming, 
 your heart will be glad; as long as we are vouchsafed to remain 
-#190
+#189
 in this world, we will live in joy and happiness.” The man was 
 pleased at his wife’s words. He prayed saying, "O Lord, give this 
 woman grace and beauty such as Thou hast given to no other 
@@ -7132,7 +7131,7 @@ into a woman just as she was before; give her a contented mind, so
 that she will watch over her children and care for them; then I, Thy 
 servant, will devote myself to worshipping Thee.’ Straight away the 
 woman resumed her original form, and proceeded to attend to her
-#191
+#190
 children. She never remembered what had happened, and only 
 thought that she had been dreaming. So the forty years’ devotion of 
 Yusuf was [as the Quran 25.25 says] ‘blown dust’—all because of 
@@ -7174,7 +7173,7 @@ of the veil to have any say except in matters concerning their own
 underlings and servants. In this way they will preserve the ancient 
 custom and keep themselves free from all anxieties. 
 
-#192
+#191
 On underlings 
 
 19. ‘Umar ibn al Khattab (may Allah be pleased with him) 
@@ -7216,7 +7215,7 @@ on, ‘If the king wishes to have glory and virtue above all other
 kings, then let him refine and polish his morals.’ The king said, 
 “How shall I do that.’ He said, “Banish the bad qualities from yourself, 
 and take hold of the good qualities and exercise them. The good 
-#193
+#192
 qualities are these: modesty, good temper, clemency, forgiveness, 
 humility, generosity, truthfulness, patience, gratitude, mercy, know- 
 ledge, intelligence and justice. And the bad qualities are these: 
@@ -7252,7 +7251,7 @@ Mighty strengthen it) these dogs will emerge from their hiding
 places, and will revolt against this empire and support the claims of 
 the Shi‘a. The greatest reinforcement of their strength comes from 
 the Rafidis and Khurramdins, and as far as they can they will leave 
-#194
+#193
 nothing undone in the pursuit of mischief, murder and heresy. In 
 their speech they claim to be Muslims, but in reality they act like 
 unbelievers; their inward purposes are at variance with their outward 
@@ -7292,7 +7291,7 @@ Master of the Kingdom and the Faith. For this same accursed faction
 has broken out and perpetrated massacres even in the lands of Syria, 
 Yemen and Spain. I will only relate, in the manner of an epitome, 
 what they have done in Persia. Whoever wishes to learn all the 
-#195
+#194
 facts about them and all the disasters which they have caused to the 
 kingdom and the faith should study the histories, especially the 
 History of Isfahan. 
@@ -7326,7 +7325,7 @@ his word was supreme among all the nobles; never had he been
 heard to utter a vain word—until he laid claim to prophethood. 
 What he did was to tell his minions to make a tunnel in a certain 
 place; they gradually bored a hole so that the end of it came up in 
-#196
+#195
 the fire-temple, just at the spot where the fire was made; it was only 
 a small opening. Then he began to state his claim to be a prophet, 
 and said, “I have been sent to renew the faith of Zoroaster because 
@@ -7364,7 +7363,7 @@ of our worship—this is a marvel which is not within the power of
 a man. More than this the king knows best.” Then Qubad said to 
 Mazdak, “If you make the fire speak I will bear witness that you are 
 a prophet.” Mazdak said, ‘Let the king appoint a time when he will 
-#197
+#196
 come to the fire-temple with his priests and nobles, and at my 
 bidding God (to Him be power and glory) will make the fire speak. 
 If he wills, let it be this very day or this very hour.’ Qubad said, 
@@ -7404,7 +7403,7 @@ communal funds, so that no man suffers neediness and privation
 in any respect. After he had convinced Qubad and his other 
 adherents on this point and they had agreed to the sharing of wealth, 
 then he said, “Your wives are like your other possessions; they too
-#198
+#197
 should be regarded as common property. If any man feels desire for 
 a woman let him come together with her. There is no jealousy or 
 anger in our religion and nobody is deprived of the pleasures and 
@@ -7444,7 +7443,7 @@ you in the future.’
 
 6. The nobles were frightened at Nushirwan’s words and threats, 
 and although some of them had intended to go over to Mazdak’s 
-#199
+#198
 religion, on account of Nushirwan they withdrew, saying, “Let us 
 see where Mazdak’s affairs lead and what are the grounds for 
 Nushirwan’s assertion.” Nushirwan at this time was eighteen years 
@@ -7484,7 +7483,7 @@ and earth speak as he did the fire, and then I will believe in him.’
 Qubad said, “But all that he says comes from interpretation of the 
 Avesta and Zend.” Nushirwan said, “He who composed the Avesta 
 and Zend did not say that wealth and wives were free to be shared, 
-#200
+#199
 and in all these years no scholar has produced such an interpretation. 
 Religion exists for the protection of wealth and wives; if these two 
 become free, then what will be the difference between beasts and 
@@ -7522,7 +7521,7 @@ and said to his father, “Why are you in such haste to ruin your own
 house? The term has not yet expired.’ They said, “How so? He said, 
 “I asked for forty days entire, and today is included in the forty until 
 it is over. After that you know best; do whatever you will” The 
-#201
+#200
 commanders and priests shouted their assent and said, "He speaks 
 true; the term was forty days, not forty less one.” Qubad said, “Let 
 him go for today,’ and they released him. 
@@ -7561,7 +7560,7 @@ mistaken. It is foretold that at the coming conjunction a man will
 appear who will lay claim to prophethood; he will produce a new 
 book, and perform wonderful miracles, and cut the moon into two 
 halves in the sky; he will call the people to The Good One, and 
-#202
+#201
 found a holy religion to abolish the Magian religion and all other 
 religions; he will promise paradise and threaten purgatory; he will 
 protect people’s property and wives by divine ordinances; he will 
@@ -7600,7 +7599,7 @@ reward?’ Mazdak was unable to answer. Again he said, "You make
 wives common property; suppose twenty men lie with one woman, 
 and the woman becomes pregnant; when she gives birth, whose will 
 the child be? Mazdak failed to reply. Then he said, “Your purpose 
-#203
+#202
 is to ruin utterly the pedigrees and possessions of the people. 
 Consider the king who sits upon this throne and is our ruler; he is the 
 son of King Firuz and he inherited the throne from his father, just 
@@ -7639,7 +7638,7 @@ come into the fire-temple armed.’ They said, “We obey.’ The next
 day the nobles and priests went to the fire-temple, and Qubad like- 
 wise. Now the priest [of Pars] had told Nushirwan, ‘Tell ten of 
 your retainers to conceal swords beneath their clothes when they go 
-#204
+#203
 with you to the fire-temple, in case Mazdak attempts some treachery.’ 
 Nushirwan did so, and went to the fire-temple. Whenever Mazdak 
 intended to go to the fire-temple, he instructed his minion beforehand 
@@ -7679,7 +7678,7 @@ course he decides upon, do not swerve from it, if you want the throne
 to remain in your house; and do not reveal your secrets to Mazdak.’ 
 
 16. Then the priest said to Nushirwan, ‘I want you to try to 
-#205
+#204
 allure one of Mazdak’s servants, and tempt him with money to tell 
 us the truth about the fire, so that I may remove all doubts from your 
 father’s mind” Nushirwan induced someone to strike up a friendship
@@ -7718,7 +7717,7 @@ hold another meeting, and I will dispute with him in front of every-
 body. In the end I will abandon the contest and confess defeat, and 
 return to Pars. Thereafter you should do whatever Nushirwan sees 
 fit so that this matter may be settled.’ After a few days King Qubad 
-#206
+#205
 commanded the priests and nobles to present themselves, and taking 
 the side of the priest of Pars to dispute with Mazdak and look more 
 closely into his claims. 
@@ -7758,7 +7757,7 @@ and the Mazdakites from the world.’ Qubad said, ‘I shall not speak
 of this matter with anyone but you; the secret will remain with us 
 alone.’ Then Nushirwan said, ‘Know that the priest of Pars has 
 ostensibly confessed his defeat, and left for Pars, while Mazdak and 
-#207
+#206
 the Mazdakites are encouraged and emboldened: so we have them 
 in our net [lit: sack ]. Hereafter whatever we decide to do with them, 
 it will be admissible. It is easy to kill Mazdak, but his followers are 
@@ -7798,7 +7797,7 @@ say: Last night Nushirwan had a dream and he was afraid; in the
 early morning he came to me and said he had dreamed that a great 
 fire was attacking him and that he was seeking refuge; a handsome 
 person appeared before him and he asked him what the fire wanted 
-#208
+#207
 from him. He said the fire was angry with him because he had called 
 it a liar. He asked him how he knew. He said that the angel was 
 aware of all things. Then he woke up. Now he is going to the fire- 
@@ -7838,7 +7837,7 @@ drums, you will know that Nushirwan has accepted our religion.’
 23. When Mazdak had gone away and night had come on, 
 Qubad called Nushirwan and shewed him the register, and told 
 him of the signal he had arranged with Mazdak. Nushirwan said, 
-#209
+#208
 "Excellent; now have them sound the trumpets and drums, and 
 tomorrow when you see Mazdak tell him that Nushirwan responded 
 favourably and came over to our religion by virtue of his seeing the 
@@ -7877,7 +7876,7 @@ twenty or thirty at a time we will invest them with robes of honour
 until all are invested , and if any man is not completely armed we will 
 tell him to take what he needs from the armoury, and gird it on. 
 That same night we shall go forth and proclaim the religion. Those 
-#210
+#209
 who accept it will be safe; if anybody refuses we shall kill him.’ 
 Qubad and Mazdak said, "There is nothing to add to this.’ Having 
 agreed on this they rose. Mazdak sent letters everywhere and warned 
@@ -7916,7 +7915,7 @@ pits in this field, each one a yard and a half deep, and keep the spoil
 at the side of the pits.” He ordered the watchmen to detain them all 
 when they had finished digging the pits and prevent any of them from 
 going out. On the night [of the feast] he concealed four hundred 
-#211
+#210
 armed men in the [robing-]hall and instructed them as follows, 
 “Take each party of twenty or thirty men as I send them from the 
 assembly-room to the [robing- ]hall, and lead them on to the field; 
@@ -7957,7 +7956,7 @@ which was devoted to justice and generosity. This story has come
 down as a memorial of him. 
 
 
-#212
+#211
 Chapter 45, On the revolt of Sinbad the Magian and the rising 
 of the Kburramdins [Kburramiya]
 
@@ -7992,7 +7991,7 @@ and Mazdak; soon all three would appear and their chief would be
 Abu Muslim with Mazdak as his wazir. He professed to have letters 
 from Abu Muslim. 
 
-#213
+#212
 2. When the Rafidis heard mention of the Mahdi, and the Maz- 
 dakites the name of Mazdak, a great multitude gathered at Rayy, 
 and Sinbad’s affair grew in magnitude until eventually 100,000 
@@ -8026,7 +8025,7 @@ and Batinis in Kuhistan, 'Iraq and Khurasan
 1. The origin of the Qarmati religion was as follows. Ja far as 
 Sadiq had a son whose name was Ismail, he died before his father 
 leaving a son named Muhammad; and this Muhammad lived until 
-#214
+#213
 the time of Harun ar Rashid. Now one of the Zubairis suggested to 
 Harun ar Rashid that Muhammad was plotting a revolt and preach- 
 ing in secret with the intention of seizing the caliphate. Harun ar 
@@ -8064,7 +8063,7 @@ the people are all Rafidis, professing Shi‘a beliefs; so they will accept
 your teaching. “Abd Allah himself departed in fear towards Basra. 
 So Khalaf went to Rayy. In the district of Fashabuya there is a 
 village which they call Kilin. There he stayed and practised 
-#215
+#214
 embroidery at which craft he was expert. He remained there some time 
 without being able to reveal his secrets to anybody, till at last by dint 
 of great efforts he managed to find a suitable person, and instructed 
@@ -8103,7 +8102,7 @@ learn the new religion. Eventually the jurist “Abd Allah Za farani
 was informed of this, and he knew that the religion was a heresy. 
 So he urged the people of Rayy to attack the heretics; some of the 
 latter were known by the people of the Sunna as Khalafis, and others 
-#216
+#215
 as Batinis. By the year 200 (from the hijra) the religion was widespread. 
 This was the year in which a man called Sahib al Hal [The 
 Master of the Situation] led a revolt in Syria and captured most of 
@@ -8143,7 +8142,7 @@ had taken over the leadership. So the leadership passed from Khalaf”s
 family. This Abu Hatim sent missionaries abroad into the districts 
 on all sides of Rayy, such as Tabaristan, Gurgan, Isfahan and 
 Adharbaygan, and proceeded to convert the people. The amir of 
-#217
+#216
 Rayy, Ahmad ibn ‘Ali, accepted his invitation and became a 
 Batini. 
 
@@ -8183,7 +8182,7 @@ promised that the imam would appear, they said, ‘This religion is
 baseless; it seems to be the scheme of a petty impostor.’ They renounced 
 him altogether, and renewed their devotion to the members 
 of The Prophet’s family (Allah pray for him and give him peace). 
-#218
+#217
 They attacked Abu Hatim with intent to kill him, but he fled, and 
 in that Aight he died. Whereupon the affairs of the sect of the 
 Shi‘ites degenerated into disorder and decay. Many of its adherents 
@@ -8220,7 +8219,7 @@ who was a boon-companion of the amir of Khurasan and one of his
 relations. He also converted Ash‘ath who was the amir” private 
 secretary and ranked as a boon-companion. Other converts were 
 Abu Mansur Chaghani who was head of the military department 
-#219
+#218
 and had married Ash ath's sister, and Aitash who was the amir's 
 private chamberlain and the friend of those just named. 
 
@@ -8260,7 +8259,7 @@ army and said, “Come to the rescue, for Islam has been corrupted
 in Transoxiana, and this wretched Nakhshabi has led the king astray 
 and made him a Qarmati; now he is preaching openly and misleading 
 the people.’ The commander said, "I will keep watch; you 
-#220
+#219
 go back and keep quiet; I hope that God will put matters right.’ 
 The next day he mentioned this subject to Nasr ibn Ahmad; but it 
 did no good. Murmurs then arose amongst the troops and they said, 
@@ -8299,7 +8298,7 @@ which you can find in the king’s treasury, cellars and furniture store,
 and take them to your house. On the appointed day when all the 
 army has arrived at your house, close the house door on the excuse 
 that it is getting crowded; then take the officers into one of the rooms 
-#221
+#220
 to drink sherbet, and lay this matter before them. Those who are at 
 the root of the movement—that is we—will of course be with you; 
 those that are the branches will agree with us unanimously as soon as 
@@ -8339,7 +8338,7 @@ one of them got out of the house by way of the roof and straightaway
 informed Nuh ibn Nasr what the officers had just done. Nuh 
 mounted immediately and rode at the gallop to his father’s palace, 
 and said, “Why are you sitting there, when the officers of your army 
-#222
+#221
 have this very hour sworn oaths and entered into a conspiracy with 
 the commander-in-chief; as soon as they have finished eating they 
 will go to the drinking-hall, and when each one has drunk three 
@@ -8378,7 +8377,7 @@ mounted and rode swiftly to the commander-in-chief’s house. The
 officers looked and saw the king come in at the door with his son. 
 They all rose and went to greet him, and not one of them knew what 
 was happening. They said, “Perchance the king desired to join in 
-#223
+#222
 the feast.’ Nasr ibn Ahmad went and sat in his rightful place, with 
 arms-bearers standing behind him; Nuh sat on his father’s right hand 
 and said, “Pray be seated; finish the food and enjoy the feast.’ 
@@ -8418,7 +8417,7 @@ to each according to his station so that everyone receives a share.’
 So they picked up all the things and put them into sacks, which they 
 sealed and handed over to a trusted person. Then Nuh said, ‘If the 
 commander-in-chief plotted mischief against us, he met with his 
-#224
+#223
 just reward; and if my father deviated from the right path, he is now 
 suffering his punishment. As for you, your scheme was that after 
 enjoying this feast you would go to Balasaghun to wage war against 
@@ -8457,7 +8456,7 @@ On the appearance of the Batinis in the lands of Syria and the West
 
 18. Now we come to the story of Syria. When ‘Abd Allah ibn 
 Maimun went to Basra, where he carried on his teaching secretly 
-#225
+#224
 and also where he died, his son Ahmad departed and went to Syria, 
 and from Syria to the West [N. Africa]. There his affairs prospered 
 and his teaching was accepted. Then he returned to Syria and dwelt 
@@ -8492,7 +8491,7 @@ a house, and the Bani Aghlab used to send him alms. When he died
 his son succeeded him. The state of affairs in that part then remained 
 unchanged for long periods. 
 
-#226
+#225
 On the appearance of the Batinis in the district of Herat 
 and Ghur, and their destruction 
 
@@ -8529,7 +8528,7 @@ him from Muhammad ibn Harthama that he, Bighish, had success-
 fully accomplished his mission, he would give him a province. And 
 to the rest of the pages he said, “This is not the campaign against “Ali 
 ibn Sharwin, or “Amr ibn Laith, or Muhammad ibn Harun, for in 
-#227
+#226
 those cases we had large and well equipped forces. For this operation 
 I am relying on you. In the foot-hills of Herat some rebels have 
 appeared and have spread the doctrines of the Qarmatis; the majority 
@@ -8565,7 +8564,7 @@ secretly in Khurasan and Bukhara, and again led the people astray.
 The majority of those who were converted were persons whose 
 fathers and grandfathers had lost their lives because of this religion. 
 Mansur was known in his time as The Righteous Amir. His wazir 
-#228
+#227
 was Abu “Ali Bal‘ami; his commander-in-chief of Khurasan was 
 Alptigin, Sabuktigin’s master; Mansur ibn Bayqara was his great 
 chamberlain; Abu Yahya ibn Ash‘ath was governor of Farghana; 
@@ -8602,7 +8601,7 @@ king. Then we will join forces and conquer all the provinces on this
 23. The Batinis then united and with the co-operation of [Mansur] 
 ibn Baygara they proceeded to vilify Abu ‘Ali Bal‘ami the wazir 
 and the amir Baktuzun in front of the king. Both these men were 
-#229
+#228
 [orthodox] Muslims, and all the pages were under the control of 
 Baktuzun. Mansur ordered them both to be imprisoned in Kuhundiz 
 and fettered. This caused serious confusion in the affairs of the 
@@ -8641,7 +8640,7 @@ Balkh.’ He sent a similar letter to the judge of Bukhara and the
 religious leaders saying, "The Qarmatis have become powerful; at 
 any time they may revolt; and the king is heedless; give him due 
 counsel so that the faith and the kingdom may be saved.” And he went 
-#230
+#229
 to Balkh. The letters arrived. The judge Abu Ahmad and the 
 religious leaders of Bukhara were aware of the situation but dared not 
 say anything about it because the majority of the Qarmati company 
@@ -8681,7 +8680,7 @@ a wazir, who is not only capable and worthy, but is a good Muslim
 and the son of a wazir as well.’ He said, ‘Where?’ He said, "He is a 
 prisoner in Kuhundiz.’ Mansur gave the command and Abu ‘Ali 
 Bal‘ami and Baktuzun were released from Kuhundiz; and on the 
-#231
+#230
 same day they were féted and reinstated in their posts with the utmost 
 dignity and ceremony. The next day the king, the wazir, the judge 
 and Baktuzun had a private meeting, and the king was made aware 
@@ -8720,7 +8719,7 @@ them were hanged and others were imprisoned for life.
 28. When they had finished their operations in Taliqan, Mansur 
 appointed Ishaq Balkhi to go with Bik Arslan to Farghana, and 
 he also sent the scholar Abu Muhammad with them to teach the 
-#232
+#231
 rebels the religious law. So these men took an army to Farghana and 
 they defeated the rebels. Some were fined; others confessed their folly 
 and repented, and when they were introduced to Islam they accepted 
@@ -8760,7 +8759,7 @@ with him and surround Tus, capture Abu Mansur, and kill all the
 Qarmatis they could find. 
 
 30. Abu Mansur was sick; when he saw that the armies had 
-#233
+#232
 surrounded Tus, he made a sortie in the direction of Gurgan; 
 VVashmgir intercepted him on the road, and from breakfast time until 
 afternoon prayer a very fierce battle was fought. Abu Mansur was 
@@ -8795,7 +8794,7 @@ to Baghdad and put to death. His religion was in all respects the
 same as that of Mazdak, Babak, Abu Zakariyya, the Khurramdins 
 and the Qarmatis. 
 
-#234
+#233
 On the revolt of Abu Sa'id Jannabi and bis son 
 Abu Tabir in Babrain and al Absa 
 
@@ -8834,7 +8833,7 @@ about the world, that the people of Mecca are arming themselves and
 killing pilgrims, nobody will be eager to do the pilgrimage any more. 
 The pilgrims’ road will then be closed and you will get a bad name. 
 Do not spoil the pilgrimage for us. Allow us to proceed.’ The people 
-#235
+#234
 of Mecca thought that perhaps he was telling the truth; it was possible 
 that someone had quarrelled with their party, and drawn a weapon 
 and hurt one of them. They agreed that both parties should sheathe 
@@ -8874,7 +8873,7 @@ al Ahsa he sent portions of the loot as gifts to his missionaries in
 various places. This catastrophe for Islam took place in the time of 
 al Mudtadir in the year 317 from the hijra. 
 
-#236
+#235
 35. Abu Tahir sent some gifts to Abu Sa‘id in the West, who 
 was a Jewish boy; one of the sons of “Abd Allah ibn Maimun al 
 Qaddah called Ahmad had married his mother, and brought up the 
@@ -8912,7 +8911,7 @@ immeasurable number of people. But when the Muslims of Khurasan
 and ‘Iraq decided to travel by sea as well as land, the bandits were 
 afraid and sent back The Black Stone; one day on entering the 
 Cathedral Mosque at Kufa people unexpectedly saw The Black 
-#237
+#236
 Stone lying there. They picked it up and having mended it with an 
 iron rivet, took it back to Mecca and put it in its place. Then Abu 
 Tahir brought Rakibra the Zoroastrian secretly from Isfahan to al 
@@ -8950,7 +8949,7 @@ districts to support him, and for several years the Muslims were
 engaged in wars against him. If I were to narrate it all, it would 
 come to twice as much as this; and the history of each one of these 
 dogs that I have mentioned would make a large book of itself. This 
-#238
+#237
 much has been told of the story of Muqanna" in order that mention 
 of him should not be omitted from our compendium. 
 
@@ -8985,7 +8984,7 @@ gained great strength and joined forces with the Khurramdins, saying,
 “Abu Muslim is alive Let us seize the kingdom and give it back to 
 him’ They made his son Abu '1 Ghara (ibn Abi Muslim) their 
 leader and advanced as far as Rayy. Every unlawful thing they considered 
-#239
+#238
 lawful; and they shared their wives with one another. Then 
 al Mahdi wrote letters to the governors of the frontier provinces, 
 ordering them to join forces with 'Umar ibn al ‘Ala, governor of 
@@ -9022,7 +9021,7 @@ to engage with Zarir ibn “Ali ibn Sadaga, who had revolted and
 was wandering through Kuhistan and ‘Traq, pillaging the country 
 and robbing caravans. Muhammad ibn Hamid went with speed. 
 He asked for nothing from al Ma’mun’s treasury but equipped his 
-#240
+#239
 troops from his own resources. He attacked Zarir, captured him and 
 destroyed his followers. For this al Ma’mun gave him Qazwin, 
 Maragha and most of Adharbaygan. Then he made war on Babak 
@@ -9062,7 +9061,7 @@ Kuhistan and Adharbaygan. There Babak joined them.
 5. Then al Mutasim sent Ishaq with 40,000 horsemen to fight 
 them; he attacked them suddenly and a battle ensued. In the end 
 he defeated them and Babak fled. Ishaq’s army then laid about the 
-#241
+#240
 Khurramdins with their swords. When they counted the casualties, 
 those actually killed, apart from those who surrendered, came to 
 100,000 men. A group [of survivors] made for Isfahan and about 
@@ -9102,7 +9101,7 @@ ambush as if they were fugitives. The envoy returned to Babak, gave
 the message, and reported on [what he had seen of] the quantity 
 and quality of the enemy’s forces; spies brought back the same report. 
 So they agreed to fight a (fierce) battle after three days. Afshin then 
-#242
+#241
 sent a messenger to his troops in hiding, saying, "On the night before 
 the battle, come and conceal yourselves in the mountains and valleys 
 on the left and on the right at a distance of one and a half farsangs. 
@@ -9142,7 +9141,7 @@ manded his hands and feet to be cut off. When they had cut off one
 hand, he put the other one in the blood and rubbed it on his face 
 making it all red with blood. Al Mu tasim said, "Dog, what sign 
 is this?’ Babak said, “There is wisdom in it. You are going to cut off 
-#243
+#242
 my hands and feet. Now it is blood that makes men’s faces red. 
 When the body loses blood, the face becomes yellow. I am making 
 my face red so that when my body loses blood, people will not say 
@@ -9182,7 +9181,7 @@ the Faithful, what benefit was that? If you see fit, please tell us that
 we too may rejoice. He said, "In this hour I have deflowered the 
 maidenhood of three maidens, all of whom were daughters of my 
 enemies; one was the daughter of the king of Rum, the second the 
-#244
+#243
 daughter of Babak, and the third the daughter of Mazyar the 
 Zoroastrian.'
 
@@ -9219,7 +9218,7 @@ made plain, and their identity with the doctrines of the Khurram-
 dins and Batinis has been demonstrated; the constant object of them 
 all is to overthrow Islam. At first, in order to lure the Muslims, they 
 display themselves as truthful, virtuous and faithful to. The Prophet’s 
-#245
+#244
 family (upon him be peace). Having gained power and acquired 
 followers, they try to overthrow the divine law. Even infidels shew 
 greater mercy to Muhammad’s people (upon him be peace) than 
@@ -9253,7 +9252,7 @@ porters of the dynasty; and may He every day grant new victories,
 new successes and new glories. 
 
 
-#246
+#245
 Chapter 48, Concerning treasuries and the procedures and arrangements 
 for looking after them
 
@@ -9289,7 +9288,7 @@ Mahmud in any respect. Let him take the money which he has
 collected in taxes, and bring it to the sultan’s treasury; having had 
 the gold assayed and weighed let him deliver it and take a receipt. 
 Only then let him ask for the salaries for himself and his troops, and 
-#247
+#246
 he will be given drafts upon Bust and Sistan; he will then send 
 persons to go and collect the money and bring it to Khwarazm. 
 Thus will be maintained the difference between master and slave, 
@@ -9323,7 +9322,7 @@ answers and dispensing justice
 
 1. There is always a large crowd of complainants frequenting the 
 court, and even when they receive the answers to their petitions they  
-#248
+#247
 do not go away. Any stranger or envoy, arriving at the capital and 
 seeing this clamorous tumult, will think that at this court gross 
 injustice is done to the people. These doors must be closed to such 
@@ -9363,7 +9362,7 @@ desire you either to pay this man his due, or else to go with him to
 court so that judgment may be given according to the provisions of 
 Muslim law.’ The merchant went to the judge’s house and a mes- 
 senger went to Mas‘ud and delivered the message. Mas‘ud was at a 
-#249
+#248
 loss to know what to do. He said to his treasurer, "See how much 
 money there is in the treasury.’ The treasurer counted it, and said, 
 “20,000 dinars.” He said, “Take it to the merchant, and for the rest 
@@ -9404,7 +9403,7 @@ Allah suffice His slave?’
 peace) says [in Arabic], ‘He who appoints a governor over the 
 Muslims, knowing that there is amongst the people a better man 
 than that, has betrayed Allah, His prophet and the whole body of 
-#250
+#249
 Muslims.’ (Which being translated means: Good, pious and honest 
 men should be put in charge of affairs, so that they will not trouble 
 God’s servants, but rather have compassion upon them; if a man is 
@@ -9439,7 +9438,7 @@ follow the laws and institutions which good kings have laid down;
 he must not initiate evil laws, nor assent to heresy. It is obligatory 
 for the king to investigate the actions and transactions of governors, 
 to know about income and expenditure, to look after the revenue, 
-#251
+#250
 to build treasuries and storehouses for the purpose of strengthening 
 the state and resisting enemy attack. He should not be so close- 
 fisted that people will brand him as miserly or worldly; on the other 
@@ -9473,7 +9472,7 @@ strength for his religious and secular tasks, and cause him to gain
 his ends in both worlds and attain all his desires. 
 
 
-#252
+#251
 Epilogue
 
 So ends this book of Rules for Kings. Your humble servant was 
@@ -9501,3 +9500,4 @@ And Allah knoweth best what is right.
 
 
 THE END OF RULES FOR KINGS 
+#252

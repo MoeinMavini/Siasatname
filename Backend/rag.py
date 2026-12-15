@@ -20,7 +20,6 @@ from dotenv import load_dotenv
 from pathlib import Path
 import json
 import os
-import requests
 
 
 # System Prompt Instructions
@@ -57,41 +56,20 @@ def llm_choice(offline = True):
             #temperature = 0.2,
             reasoning = False
         )
-    else:
-        model = "openai/gpt-6-luna-pro"
-
-        response = requests.post(# Check if model is available
-            BASE_URL + "/chat/completions",
-            headers={
-                "Authorization": f"Bearer {API_KEY}",
-                "Content-Type": "application/json"
-            },
-            json={
-                "model": model,
-                "messages": [
-                    {"role": "user", "content": "Reply with OK"}
-                ],
-                "max_tokens": 10
-            },
-            timeout=30
-        )
-
-        if response.status_code == 200:
-            llm = ChatOpenAI(
-            model = model,
+    else: 
+        llm = ChatOpenAI(
+            model = "qwen/qwen4-35b-a3b",
 
             api_key=API_KEY,
-            base_url=BASE_URL
-            )
-        else:
-            print("Model A not available, response: ", str(response))
+            base_url=BASE_URL,
 
-            llm = ChatOpenAI(
-                model = "openai/gpt-6-luna",
-
-                api_key=API_KEY,
-                base_url=BASE_URL
-                )
+            extra_body={
+                "models": [
+                    "openai/gpt-6-luna-pro",
+                    "qwen/qwen3.8-27b"
+                ]
+            }
+        )
         
     print("Model name:", llm.model)
 
@@ -128,6 +106,7 @@ def chatbot(state: RAGState):
 
     scope = retrieval_classifier.invoke({ # Is there pages or chapters in question
         "chat_history": chat_history,
+        "chapters_joined": chapters_joined,
         "question": question
     })
 
@@ -138,12 +117,12 @@ def chatbot(state: RAGState):
                 "filter": {"Page": scope.target}
             }
         )
-
+    
     elif scope.scope == "chapter" and scope.target:
         retriever = vectorstore.as_retriever(
             search_kwargs={
-                "k": 5,
-                "filter": {"Chapter": scope.target}
+                "k": 10,
+                "filter": {"Chapter": {"$contains": scope.target}}
             }
         )
 
@@ -192,6 +171,10 @@ llm = llm_choice(False)
 with open(Path("./Resource/Source/Siasatnameh_Meta.json"), "r", encoding="utf-8") as f:
     book_data = json.load(f)
 
+chapters_joined = "\n".join(
+    Chapter["Name"] for Chapter in book_data["Chapters"]
+)
+
 embeddings = FastEmbedEmbeddings(
     model_name = "BAAI/bge-small-en-v1.5",
     cache_dir = "./Resource/Embedding"
@@ -201,7 +184,7 @@ vectorstore = Chroma(
     embedding_function = embeddings,
     persist_directory = "./Resource/VDB"
 )
-
+        
 memory = InMemorySaver()
 
 builder = StateGraph(RAGState)
@@ -235,17 +218,18 @@ contextualize_prompt = ChatPromptTemplate.from_messages([
 
     Example:
 
-    Previous conversation:
-    Human: How does the book discuss the treatment of slaves?
-    AI: [Previous answer about the book]
+        Previous conversation:
+        Human: How does the book discuss the treatment of slaves?
+        AI: [Previous answer about the book]
 
-    Latest user message:
-    Can you show me the paragraph you used?
+        Latest user message:
+        Can you show me the paragraph you used?
 
-    Correct rewrite:
-    Find the passage or passages in the book supporting
-    the previous answer about the treatment of slaves.
+        Correct rewrite:
+        Find the passage or passages in the book supporting
+        the previous answer about the treatment of slaves.
 
+        
     When the user asks to see a paragraph or source used
     previously, identify the subject from the earlier
     conversation.
@@ -281,6 +265,17 @@ retrieval_prompt = ChatPromptTemplate.from_messages([
       division is requested or referenced.
     - general: No specific book location is requested.
 
+    When scope is "chapter":
+    - The target must correspond to one of the chapter names
+    provided in the available chapter metadata.
+    - Users may refer to chapters using partial titles,
+    keywords, descriptions, or chapter numbers.
+    - Identify the best matching chapter.
+    - Return its complete, exact metadata value as the target.
+    - Never invent or modify chapter names.
+    - If no chapter can be confidently identified, 
+    return chapter as "Unknown".
+
     Resolve references such as:
     - "that page"
     - "the previous chapter"
@@ -296,7 +291,13 @@ retrieval_prompt = ChatPromptTemplate.from_messages([
     target = "34"
     """),
     MessagesPlaceholder(variable_name="chat_history"),
-    ("human", "{question}")
+    ("human", """
+        Available chapters:
+        {chapters_joined}
+
+        User question:
+        {question}
+        """)
 ])
 
 structured_llm = llm.with_structured_output(
@@ -382,6 +383,8 @@ answer_prompt = ChatPromptTemplate.from_messages([
 
     For unrelated questions, politely explain that
     you are focused on this book.
+
+    If question is not in english just apologize in their language.
     """),
 
     MessagesPlaceholder(variable_name = "chat_history"),
