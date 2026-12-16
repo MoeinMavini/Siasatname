@@ -161,7 +161,7 @@ conversationEl.value?.scrollIntoView({
             <ElABubble
               v-for="(message, index) in messages"
               :key="index"
-              :content="message.content || (loading && message.role === 'assistant' ? 'Thinking...' : '')"
+              :content="message.content || (loading && message.role === 'assistant' ? 'Thinking' : '')"
               :placement="message.role === 'user' ? 'end' : 'start'"
               :is-markdown="message.role === 'assistant'"
             />

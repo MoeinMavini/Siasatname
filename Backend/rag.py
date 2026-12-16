@@ -23,9 +23,9 @@ import os
 
 
 # System Prompt Instructions
-STRICT = "Strictly only use document provided and cite source, Use proffesional Tone"
+STRICT = "Strictly only use document provided and cite source, Use proffesional Tone."
 DEFAULT = ""
-CASUAL = "Your answer is a casual conversion that is about the book"
+CASUAL = "Your answer is a casual conversion that is about the book, Use friendly tone."
 
 load_dotenv()
 
