@@ -1,5 +1,5 @@
 <script setup>
-import { ref, reactive, watch, nextTick } from 'vue'
+import { ref, reactive, nextTick} from 'vue'
 import {
   ElABubble,
   ElABubbleList,
@@ -17,6 +17,7 @@ const input = ref('')
 const loading = ref(false)
 const threadId = crypto.randomUUID()
 const mode = ref('default')// Assistant Mode
+const conversationEl = ref(null)
 
 async function sendMessage(content) {
   const message = new DOMParser()
@@ -40,6 +41,13 @@ async function sendMessage(content) {
 })
 
 messages.value.push(assistantMessage)
+
+await nextTick()
+
+conversationEl.value?.scrollIntoView({
+  behavior: 'smooth',
+  block: 'end'
+})
 
   try {
     const response = await fetch(
@@ -117,17 +125,6 @@ messages.value.push(assistantMessage)
   }
 }
 
-//After assistant answers scrolls to the buttom
-watch(loading, async (isLoading, wasLoading) => {
-  if (wasLoading && !isLoading) {
-    await nextTick()
-    window.scrollTo({
-      top: document.documentElement.scrollHeight,
-      behavior: 'smooth'
-    })
-  }
-})
-
 </script>
 
 <template>
@@ -158,7 +155,7 @@ watch(loading, async (isLoading, wasLoading) => {
         </aside>
 
         <!-- Chat area -->
-        <section class="conversation">
+        <section ref="conversationEl" class="conversation">
           <ElABubbleList class="messages">
             <ElABubble
               v-for="(message, index) in messages"
@@ -192,7 +189,7 @@ watch(loading, async (isLoading, wasLoading) => {
   width: min(85%, 1250px);
   margin: 0 auto;
   padding-top: 20px;
-  padding-bottom: 50px;
+  padding-bottom: 100px;
   box-sizing: border-box;
 }
 
@@ -236,6 +233,7 @@ watch(loading, async (isLoading, wasLoading) => {
   display: flex;
   flex-direction: column;
   min-width: 0;
+  scroll-margin-bottom: 150px;
 }
 
 .messages {
@@ -282,7 +280,7 @@ watch(loading, async (isLoading, wasLoading) => {
   }
 
   .conversation{
-    padding-bottom: 40px;
+    padding-bottom: 100px;
   }
 
   .el-ai-sender{
