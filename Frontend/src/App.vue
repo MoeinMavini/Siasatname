@@ -52,7 +52,8 @@ conversationEl.value?.scrollIntoView({
   try {
     const response = await fetch(
       //'http://127.0.0.1:8000/api/chat/stream',
-      'https://siasatname.onrender.com/api/chat/stream',
+      //'https://siasatname.onrender.com/api/chat/stream',
+      'https://fastapi.chbkn.dev/api/chat/stream',
       {
         method: 'POST',
         headers: {
@@ -160,7 +161,7 @@ conversationEl.value?.scrollIntoView({
             <ElABubble
               v-for="(message, index) in messages"
               :key="index"
-              :content="message.content || (loading && message.role === 'assistant' ? '...' : '')"
+              :content="message.content || (loading && message.role === 'assistant' ? 'Thinking...' : '')"
               :placement="message.role === 'user' ? 'end' : 'start'"
               :is-markdown="message.role === 'assistant'"
             />
