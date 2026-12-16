@@ -12,6 +12,11 @@ Written as practical advice for rulers, the book discusses how a king should gov
 
 [Wikipedia - Siyāsat-nāma](https://en.wikipedia.org/wiki/Siyasatnama)
 
+## Huggingface
+[Use the Assistant](https://moeinmavini-siasatname.static.hf.space/)
+
+[Visit Huggingface Space](https://huggingface.co/spaces/MoeinMavini/Siasatname)
+
 ## Getting Started
 
 ### Prerequisites
