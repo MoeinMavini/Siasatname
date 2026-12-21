@@ -12,6 +12,14 @@ Written as practical advice for rulers, the book discusses how a king should gov
 
 [Wikipedia - Siyāsat-nāma](https://en.wikipedia.org/wiki/Siyasatnama)
 
+### Development Challenges
+
+- **OCR and Text Reconstruction:** The book's age and the quality of its digitized version resulted in unreliable OCR output. I had to rely on the `.djvu.txt` document, manually review and correct the text, and address numerous OCR-related errors, including page and chapter boundaries.
+
+- **Metadata and Retrieval Accuracy:** I initially assumed that LLMs would be able to interpret chapter and page references from retrieved passages with assistance from metadata. In practice, I learned that providing metadata alone was not enough. Through repeated testing, I discovered the importance of precise retrieval guidance, including leading whitespace, character case sensitivity, and exact text matching.
+
+- **Technology and Infrastructure Constraints:** With a small expected user base and limited hosting resources, I had to experiment with different technologies and deployment approaches. This involved considerable trial and error in finding solutions that balanced functionality, reliability, and resource consumption.
+
 ## Huggingface
 [Use the Assistant](https://moeinmavini-siasatname.static.hf.space/)
 
