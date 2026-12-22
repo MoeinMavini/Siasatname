@@ -119,7 +119,7 @@ shellingham==1.5.4
 sniffio==1.3.1
 SQLAlchemy==2.1.8
 sqlite-vec==0.1.9
-sqlite3>=3.35.0
+pysqlite3-binary>=3.35.0
 starlette==1.10.0
 tabulate==0.10.0
 tenacity==9.2.1
