@@ -52,8 +52,7 @@ conversationEl.value?.scrollIntoView({
   try {
     const response = await fetch(
       //'http://127.0.0.1:8000/api/chat/stream',
-      //'https://siasatname.onrender.com/api/chat/stream',
-      'https://fastapi.chbkn.dev/api/chat/stream',
+      'https://siasatname.onrender.com/api/chat/stream',
       {
         method: 'POST',
         headers: {
