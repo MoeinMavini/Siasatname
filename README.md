@@ -55,7 +55,7 @@ Depending on your environment, you may need to adjust the following:
 #### Run
 - Start the backend from the Backend directory:
 
-    `uvicorn main:app --reload --port 8000`
+    `uvicorn main:app --reload --port 7860`
 
 - Start the frontend from the Frontend directory in a seprate terminal by running:
 
