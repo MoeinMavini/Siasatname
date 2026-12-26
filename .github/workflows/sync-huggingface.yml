@@ -16,7 +16,7 @@ jobs:
 
       - name: Prepare Space
         run: |
-          cp requirements.txt HuggingFace/requirements.txt
+          cp Backend/requirements.txt HuggingFace/requirements.txt
           echo "spaces" >> HuggingFace/requirements.txt
         
       - name: Setup Node
