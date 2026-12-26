@@ -11,13 +11,13 @@ from main import app
 def build_demo() -> gr.Blocks:
     """Minimal Gradio UI so the Space has a landing page. All real
     functionality stays on the existing FastAPI routes."""
-    with gr.Blocks(title="Siasat-name Assistant API") as demo:
+    with gr.Blocks(title="Siyasatnama Assistant API") as demo:
         gr.Markdown(
             """
-            # Siasat-name Assistant API
+            # Siyasatnama Assistant API
 
             Backend for the assistant on *The Book of Government*
-            (Siyasat-name) by Nizam al-Mulk.
+            (siyasatnama) by Nizam al-Mulk.
 
             - `GET /health` — health check
             - `POST /api/chat/stream` — streaming chat endpoint

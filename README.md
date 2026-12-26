@@ -19,9 +19,9 @@ Written as practical advice for rulers, the book discusses how a king should gov
 - **Technology and Infrastructure Constraints:** Since I anticipated only a small number of users, and limited hosting resources, I had to experiment with different technologies and deployment approaches. This involved considerable trial and error in finding solutions that balanced functionality, reliability, and resource consumption.
 
 ## Huggingface
-[Use the Assistant](https://moeinmavini-siasatname.static.hf.space/)
+[Use the Assistant](https://moeinmavini-siyasatnama.static.hf.space/)
 
-[Visit Huggingface Space](https://huggingface.co/spaces/MoeinMavini/Siasatname)
+[Visit Huggingface Space](https://huggingface.co/spaces/MoeinMavini/siyasatnama)
 
 ## Getting Started
 
