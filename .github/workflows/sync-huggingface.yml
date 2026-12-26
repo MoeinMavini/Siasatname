@@ -2,8 +2,6 @@
 name: Deploy to Hugging Face
 
 on:
-  push:
-    branches: [master]
   workflow_dispatch:
 
 jobs:
