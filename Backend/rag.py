@@ -1,13 +1,12 @@
 from langchain_ollama import ChatOllama
 
-from langchain_chroma import Chroma
 from langchain_openai import ChatOpenAI
 
 from langchain_core.output_parsers import StrOutputParser
 from langchain_core.prompts import ChatPromptTemplate, MessagesPlaceholder
 from langchain_core.messages import HumanMessage, AIMessage
 
-from langchain_community.embeddings import FastEmbedEmbeddings
+from db import get_vectorstore
 
 from langgraph.checkpoint.memory import InMemorySaver
 from langgraph.graph import START, StateGraph, MessagesState
@@ -50,9 +49,9 @@ def llm_choice(offline = True):
 
     if offline:
         llm = ChatOllama(
-            model = "llama3.2:3b",
+            #model = "llama3.2:3b",
             #model = "qwen3.5:2b",
-            #model = "gemma3:1b-it-q8_0",
+            model = "qwen3:1.7b ",
             #temperature = 0.2,
             reasoning = False
         )
@@ -99,9 +98,9 @@ def chatbot(state: RAGState):
     question = state["messages"][-1].content
     instruction = DEFAULT # User-selected via radio button
     
-    if state["mode"] == "Strict":
+    if state["mode"] == "strict":
         instruction = STRICT
-    elif state["mode"] == "Casual":
+    elif state["mode"] == "casual":
         instruction = CASUAL
 
     scope = retrieval_classifier.invoke({ # Is there pages or chapters in question
@@ -175,15 +174,7 @@ chapters_joined = "\n".join(
     Chapter["Name"] for Chapter in book_data["Chapters"]
 )
 
-embeddings = FastEmbedEmbeddings(
-    model_name = "BAAI/bge-small-en-v1.5",
-    cache_dir = "./Resource/Embedding"
-)
-
-vectorstore = Chroma(
-    embedding_function = embeddings,
-    persist_directory = "./Resource/VDB"
-)
+vectorstore = get_vectorstore()
         
 memory = InMemorySaver()
 

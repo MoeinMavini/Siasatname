@@ -6,6 +6,7 @@ from langchain_community.embeddings import FastEmbedEmbeddings
 from pathlib import Path
 
 import json
+import os
 import re
 
 def make_page_documents(text_path):
@@ -84,6 +85,15 @@ def make_page_documents(text_path):
 
 if input("Confirm new embedding request (Type ok): ").strip().lower() == 'ok':
     print("Creating Vector Database")
+
+    # The runtime locks the seed database as read-only; restore write
+    # permission before regenerating it here.
+    seed_vdb = Path("./Resource/VDB")
+    if seed_vdb.exists():
+        for dirpath, dirnames, filenames in os.walk(seed_vdb):
+            os.chmod(dirpath, 0o755)
+            for name in filenames:
+                os.chmod(Path(dirpath) / name, 0o644)
 
     embeddings = FastEmbedEmbeddings(
         model_name = "BAAI/bge-small-en-v1.5",

@@ -51,7 +51,7 @@ conversationEl.value?.scrollIntoView({
 
   try {
     const response = await fetch(
-      //'http://127.0.0.1:8000/api/chat/stream',
+      //'http://127.0.0.1:7860/api/chat/stream',
       'https://siasatname.onrender.com/api/chat/stream',
       {
         method: 'POST',
