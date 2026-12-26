@@ -11,10 +11,28 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-      - name: Checkout repository
+      - name: Checkout
         uses: actions/checkout@v4
 
-      - name: Sync to Hugging Face
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Build Vue
+        working-directory: Frontend
+        run: |
+          npm ci
+          npm run build
+
+      - name: Prepare Space
+        run: |
+          mkdir -p HuggingFace/Backend
+          mkdir -p HuggingFace/Frontend
+          cp -a Backend/. HuggingFace/Backend/
+          cp -a Frontend/dist/. HuggingFace/Frontend/dist/
+
+      - name: Deploy to Hugging Face
         uses: huggingface/hub-sync@v0.4.0
         with:
           github_repo_id: ${{ github.repository }}

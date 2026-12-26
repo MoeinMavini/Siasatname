@@ -5,7 +5,7 @@ import uvicorn
 
 # Importing main also initializes the RAG pipeline (vectorstore recovery,
 # embeddings, LangGraph) via rag.py/db.py.
-from main import app
+from Backend.main import app
 
 
 def build_demo() -> gr.Blocks:
