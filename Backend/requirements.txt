@@ -72,12 +72,6 @@ mdurl==0.1.2
 meteorjson==3.13.0
 mmh3==5.3.1
 multidict==7.2.1
-nab-candidates==0.0.35
-nab-index==0.0.35
-nab-markersets==0.0.35
-nab-project==0.0.35
-nab-provider==0.0.35
-nab-resolver==0.0.35
 numpy==2.5.5
 oauthlib==4.0.1
 ollama==0.6.3
