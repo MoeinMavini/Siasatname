@@ -5,3 +5,4 @@ memory.db
 memory.db-shm
 memory.db-war
 Resource/Embedding
+Resource/VDB_runtime

@@ -1,13 +1,12 @@
 from langchain_ollama import ChatOllama
 
-from langchain_chroma import Chroma
 from langchain_openai import ChatOpenAI
 
 from langchain_core.output_parsers import StrOutputParser
 from langchain_core.prompts import ChatPromptTemplate, MessagesPlaceholder
 from langchain_core.messages import HumanMessage, AIMessage
 
-from langchain_community.embeddings import FastEmbedEmbeddings
+from .db import get_vectorstore
 
 from langgraph.checkpoint.memory import InMemorySaver
 from langgraph.graph import START, StateGraph, MessagesState
@@ -21,6 +20,7 @@ from pathlib import Path
 import json
 import os
 
+BASE_DIR = Path(__file__).resolve().parent
 
 # System Prompt Instructions
 STRICT = "Strictly only use document provided and cite source, Use proffesional Tone."
@@ -50,9 +50,9 @@ def llm_choice(offline = True):
 
     if offline:
         llm = ChatOllama(
-            model = "llama3.2:3b",
+            #model = "llama3.2:3b",
             #model = "qwen3.5:2b",
-            #model = "gemma3:1b-it-q8_0",
+            model = "qwen3:1.7b ",
             #temperature = 0.2,
             reasoning = False
         )
@@ -168,22 +168,16 @@ def chatbot(state: RAGState):
 
 llm = llm_choice(False)
 
-with open(Path("./Resource/Source/Siasatnameh_Meta.json"), "r", encoding="utf-8") as f:
+with open(BASE_DIR / "Resource" / "Source" / "Siasatnameh_Meta.json",
+          "r", 
+          encoding="utf-8") as f:
     book_data = json.load(f)
 
 chapters_joined = "\n".join(
     Chapter["Name"] for Chapter in book_data["Chapters"]
 )
 
-embeddings = FastEmbedEmbeddings(
-    model_name = "BAAI/bge-small-en-v1.5",
-    cache_dir = "./Resource/Embedding"
-)
-
-vectorstore = Chroma(
-    embedding_function = embeddings,
-    persist_directory = "./Resource/VDB"
-)
+vectorstore = get_vectorstore()
         
 memory = InMemorySaver()
 

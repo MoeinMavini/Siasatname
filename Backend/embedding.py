@@ -6,14 +6,19 @@ from langchain_community.embeddings import FastEmbedEmbeddings
 from pathlib import Path
 
 import json
+import os
 import re
+
+BASE_DIR = Path(__file__).resolve().parent
 
 def make_page_documents(text_path):
     """
     Cut source text to page sized documents
     """
 
-    with open(Path("./Resource/Source/Siasatnameh_Meta.json"), "r", encoding="utf-8") as f:
+    with open(BASE_DIR / "Resource" / "Source" / "Siasatnameh_Meta.json",
+              "r", 
+              encoding="utf-8") as f:
         chapters = json.load(f)["Chapters"]
 
     text = Path(text_path).read_text(encoding="utf-8")
@@ -85,18 +90,27 @@ def make_page_documents(text_path):
 if input("Confirm new embedding request (Type ok): ").strip().lower() == 'ok':
     print("Creating Vector Database")
 
+    # The runtime locks the seed database as read-only; restore write
+    # permission before regenerating it here.
+    seed_vdb = BASE_DIR / "Resource" /" VDB"
+    if seed_vdb.exists():
+        for dirpath, dirnames, filenames in os.walk(seed_vdb):
+            os.chmod(dirpath, 0o755)
+            for name in filenames:
+                os.chmod(Path(dirpath) / name, 0o644)
+
     embeddings = FastEmbedEmbeddings(
         model_name = "BAAI/bge-small-en-v1.5",
-        cache_dir = "./Resource/Embedding"
+        cache_dir = BASE_DIR / "Resource" / "Embedding"
     )
 
     vectorstore = Chroma(
         embedding_function = embeddings,
-        persist_directory = "./Resource/VDB"
+        persist_directory = BASE_DIR / "Resource" / "VDB"
     )
 
     documents = make_page_documents(
-        "./Resource/Source/Siasatnameh.txt",
+        BASE_DIR / "Resource" / "Source" / "Siasatnameh.txt",
         )
 
     splitter = RecursiveCharacterTextSplitter(
