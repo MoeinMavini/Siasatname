@@ -7,7 +7,7 @@ from pydantic import BaseModel
 
 from langchain_core.messages import HumanMessage
 
-from rag import graph
+from .rag import graph
 
 import logging
 import json
