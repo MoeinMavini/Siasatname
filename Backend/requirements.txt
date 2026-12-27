@@ -72,7 +72,6 @@ mdurl==0.1.2
 meteorjson==3.13.0
 mmh3==5.3.1
 multidict==7.2.1
-nab==0.0.35
 nab-candidates==0.0.35
 nab-index==0.0.35
 nab-markersets==0.0.35
@@ -98,7 +97,6 @@ ormsgpack==1.13.1
 overrides==7.7.0
 packaging==26.3
 pillow==13.0.0
-pipdeptree==4.2.23
 propcache==0.5.4
 protobuf==7.36.2
 py_rust_stemmers==0.1.8
