@@ -99,9 +99,9 @@ def chatbot(state: RAGState):
     question = state["messages"][-1].content
     instruction = DEFAULT # User-selected via radio button
     
-    if state["mode"] == "Strict":
+    if state["mode"] == "strict":
         instruction = STRICT
-    elif state["mode"] == "Casual":
+    elif state["mode"] == "casual":
         instruction = CASUAL
 
     scope = retrieval_classifier.invoke({ # Is there pages or chapters in question
