@@ -58,15 +58,15 @@ def llm_choice(offline = True):
         )
     else: 
         llm = ChatOpenAI(
-            model = "qwen/qwen4-35b-a3b",
+            model = "qwen4-35b-a3b",
 
             api_key=API_KEY,
             base_url=BASE_URL,
 
             extra_body={
                 "models": [
-                    "openai/gpt-6-luna-pro",
-                    "qwen/qwen3.8-27b"
+                    "gpt-6-luna-pro",
+                    "qwen3.8-27b"
                 ]
             }
         )
